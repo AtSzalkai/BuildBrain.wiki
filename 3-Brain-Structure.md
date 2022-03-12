@@ -47,4 +47,23 @@ Corcol layers
 
 Hidden layer a trigger, az IF
 Out layer a pattern gyarto, a THEN.
-Oi out cellen or-olodnak azok a hidden IF cellek, akik ot 1-be allitjak.
+Oi out cell performs OR operation on the hidden IF cells, which activates this cell.
+
+## Subcortical modules
+
+### ERC Grid cells
+Grid cells are used in representing location of the animal. <br>
+These cells have bell activation curves around a grid point.<br>
+There are more grid cell groups <br>
+Cells of a group are active on one size grid with one rotation.<br>
+In general, cells of group_i are active by size_i with rotation_i.<br>
+
+### HC Place cells
+Grid cells are the input to place cells.<br>
+Place cells detect constellation of grid cells.<br>
+One cell of each group is active on one location of the room.<br>
+The room is covered by constellations of one cell from each group.<br>
+
+Place cells can even integrate other info, such as weather or social or mental conditions.
+
+
