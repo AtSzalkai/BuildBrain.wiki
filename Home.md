@@ -35,7 +35,7 @@ Pattern auto completion does not work well to patterns with high overlap.
 This interference shall be avoided.
 
 **How does Dental Gyrrus perform it**
-Lot of neurons with lot of inputs and high firing treshold.
+Lot of neurons with lot of inputs and high firing treshold.<br>
 It can learn assigning separate neuron to different combinations of the same input.E.g. 
 * input:  red, blue, rectangle, circle, 
 * output: redRectangle, blueRectangle, redCircle, blueCircle
