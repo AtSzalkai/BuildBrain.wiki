@@ -34,7 +34,7 @@ Each neuron has a dendrite to each other neuron: FCNN.
 Pattern auto completion does not work well to patterns with high overlap.
 This interference shall be avoided.
 
-**How does Dental Gyrrus perform it**
+**How does Dental Gyrrus perform it** <br>
 Lot of neurons with lot of inputs and high firing treshold.<br>
 It can learn assigning separate neuron to different combinations of the same input.E.g. 
 * input:  red, blue, rectangle, circle, 
@@ -42,8 +42,8 @@ It can learn assigning separate neuron to different combinations of the same inp
 
 ## Recurrency
 
-Holds info alive
-Constraint satisfaction
+Recurrency maintains information in a recurrent network.<br>
+It is useful for multiple constraint satisfaction also.
 
 ### Inhibition
 
