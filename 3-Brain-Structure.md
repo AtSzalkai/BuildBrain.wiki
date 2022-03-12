@@ -4,17 +4,21 @@ which are needed to understand what the functional model shall cover. <br>
 Neurons habe synapses, which are charging, and when the threshold exceeded, it bursts
 
 Network consists of neurons.<br>
-Cooperatoin of neurons lead to learning by Hebbian fire together wire together rule., reward, reentrancy
+Cooperatoin of neurons lead to learning by Hebbian 'fire together wire together' rule <br> 
 
-- Ccols, layers
-- Ctx modules: 
-  .DLPFC, VLPFC, OFC, Vn, An, PreM, M1 ..
-- Organs: Neocortex, Thal, BG, HCampus, ERC, Stem, HThal ..  
+Dopamine level is proportional to the prediction error.<br>
+Reward learning is based on dopamine level.<br> 
+Reentrancy can also form memory.<br>
+
+- Cortical columns 
+- Layers in cortical columns
+- Neocortex is composed of modules such as DLPFC, VLPFC, OFC, Vn, An, PreM, M1, etc.
+- Brain has organs: Neocortex, Thalamus, BasalGanglia, HippoCampus, ERC, Stem, HThal ..  
 - Lobes: 
->   Temporal
->   Optic
->   Lateral
->   Frontal
+-- Temporal
+-- Optic
+-- Lateral
+-- Frontal
 - Hemisphere roles: 
   left:  Interpret, explain, speak, understand, history
   right: present, stick to world
