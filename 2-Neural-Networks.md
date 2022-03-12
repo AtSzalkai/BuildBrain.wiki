@@ -19,20 +19,30 @@ It can learn assigning separate neuron to different combinations of the same inp
 
 ## Recurrency
 
-Recurrency maintains information in a recurrent network.<br>
-It is useful for multiple constraint satisfaction also.
+### Memory
+One benefit of recurrent connections in neural network is to maintain information.<br>
+It is a quick way of learning without synaps change.<br>
 
-### Inhibition
+### Multiple constraint satisfaction
+Neurons which are 
+- active at once, learn to excite each other,
+- not active at once, inhibit each other
 
-Most salient pattern matches surpress less salients.
-Win top N
-- Feedback inhibit by output level
-- Feedfwd inhibit to keep cool.
 
-### Disihibition
-Eg. BG activates by inhibition of inhibition.
+## Inhibition
+Inhibition has a lot of functions in the Brain
+- It balances the excitation tzunami
+- Most salient pattern matches surpress less salients.
+- Win top N
+> Feedback inhibit by output level
+> Feedfwd inhibit to keep cool.
 
-### Convolutional neural network
+## Disihibition
+It happens when inhibitatory connection inhibits the post synaptic cell, which would inhibit a 3rd cell. <br>
+By 1st inhibition the 2nd inhibition weakens, and the 3rd cell remains more active.<br>
+BG performs Thalamus activation by disinhibition.
 
-### Brain modules and abstraction
+## Convolutional neural network
+
+## Brain modules and abstraction
 E.g. V1,V2,V4,IT,MT
