@@ -23,12 +23,12 @@ Each neuron has a dendrite to each other neuron: FCNN.
 
 ## Princliples by R. O'Reiley
 
-1 Biological realism
-2 Distributed representation
-3 Inhibitory competition
-4 Bidirectiaonal activation
-5 Hebb learning
-6 Reward based learning
+1. Biological realism
+1. Distributed representation
+1. Inhibitory competition
+1. Bidirectiaonal activation
+1. Hebb learning
+1. Reward based learning
 
 ## Pattern separation
 Pattern auto completion does not work well to patterns with high overlap.
