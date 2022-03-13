@@ -27,7 +27,8 @@ Brain calculations are based on actions and detected results of actions as propo
 
 ## Active Inference
 
-## [Call tree theory)[https://www.ruf.rice.edu/~lngbrain/Farh/col.html]
+## Call tree theory
+Details about [Call tree theory](https://www.ruf.rice.edu/~lngbrain/Farh/col.html)<br>
 
 Each cortical column has 3 group of layers.
 L1,2,3 represents the goal
