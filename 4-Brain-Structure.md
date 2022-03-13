@@ -1,5 +1,9 @@
 We don't review each published biological details, just some core facts which are relevant to a functional model. <br>
 
+## Neuron
+Neurons are cells, the fundamental calculation units.
+have synapses, which are charging , and when the threshold exceeded, it bursts
+
 Network consists of neurons.<br>
 Cooperation of neurons lead to learning by Hebbian 'fire together wire together' rule <br> 
 
@@ -9,6 +13,7 @@ Re-entrancy can also form memory.<br>
 
 Brain structure from single cells to lobes:<br>
 
+- Neurons are the fundamental calculation units. 
 - Cortical columns 
 - Layers in cortical columns
 - Neocortex is composed of modules such as DLPFC, VLPFC, OFC, Vn, An, PreM, M1, etc.
