@@ -13,7 +13,7 @@ Each hemisphere has more Lobes:
 - Lateral: for multi modal integration of inputs
 - Frontal: for action execution.
 
-## Brain has organs: 
+## Important Brain organs
 - Neocortex
 - Thalamus
 - BasalGanglia
@@ -24,6 +24,7 @@ Each hemisphere has more Lobes:
 
 ## Neocortex
 
+It contains regions of different responsibilities:
 - TC Temporal Cortex: 1st order detect, high order modal abstraction.
 - PC Pariteal Cortec: Performs multimodal integration and stores scene in recurrent thalamo-cortical loop.
 - FC Frontal Cortex: First order motor control, high order behavior parameter recurrent store
