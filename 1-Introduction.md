@@ -1,5 +1,6 @@
 I think it is as important to write enough details as not writing too much.<br>
 There are hundreds of pages in this topic, however when developing a model, that cannot be kept in mind at once.<br>
+This book more intends helping to overview the whole than digging deep into many scientific details.
 
 ## Functional model
 Functional model does almost the same job as the original system, but
