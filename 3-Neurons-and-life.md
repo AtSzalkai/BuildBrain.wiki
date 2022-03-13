@@ -23,6 +23,6 @@ In such cases the members of this population starts producing molecule P.<br>
 
 Neurons advanced this effect to build computations.<br>
 The molecule M and P can be the same. 
-If enough dendrite reports M, then the axon produces M.<br>
+If enough dendrite reports M, then the axon produces M: a film, or an attacking fluid, etc. <br>
 Due to close synapses, it only effects connected neurons, building a computation network.<br>
 
