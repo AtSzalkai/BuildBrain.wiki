@@ -1,9 +1,9 @@
 ## Functional model
 Functional model does almost the same job as the original system, but
-- on different substrate
-- different way
-The procedural computer is more effective when calulating in its own way.
-However, we try to keep each benifit of neural network's way of representing and counting.
+- can be run on different substrate
+- can perform the same calculations even different way
+The CPU in your device is more efficient when performing the calulatsions in its own way.
+However, we try to keep each benifit of neural network's way of representation and calculation.
 
 Such functional brain models:
 Act-R
