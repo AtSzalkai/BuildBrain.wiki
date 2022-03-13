@@ -1,11 +1,12 @@
 ## Neuron anatomy
 
-For neuron anatomy details, [check Wiki](https://en.wikipedia.org/wiki/Neuron)
+For neuron anatomy details, [check Wiki](https://en.wikipedia.org/wiki/Neuron)<br>
 Important parts are:
-- Cell body
-- Dendrite tree
-- Axon tree
-- Synapses between the pre-synaptic axons and post synaptic dendrites
+
+- Cell body for summarizing inputs
+- Dendrite tree for triggering to pattern in a common input space
+- Axon tree to publish results to form higher level input space
+- Synapses between the pre-synaptic axons and post synaptic dendrites to connect and implement learning
 
 ## Function 
 
