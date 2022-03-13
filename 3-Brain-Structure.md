@@ -1,14 +1,13 @@
-We don't review each published biologival details, just some core facts
-which are needed to understand what the functional model shall cover. <br>
-
-Neurons habe synapses, which are charging, and when the threshold exceeded, it bursts
+We don't review each published biological details, just some core facts which are relevant to a functional model. <br>
 
 Network consists of neurons.<br>
-Cooperatoin of neurons lead to learning by Hebbian 'fire together wire together' rule <br> 
+Cooperation of neurons lead to learning by Hebbian 'fire together wire together' rule <br> 
 
 Dopamine level is proportional to the prediction error.<br>
 Reward learning is based on dopamine level.<br> 
-Reentrancy can also form memory.<br>
+Re-entrancy can also form memory.<br>
+
+Brain structure from single cells to lobes:<br>
 
 - Cortical columns 
 - Layers in cortical columns
