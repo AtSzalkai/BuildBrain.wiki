@@ -6,11 +6,12 @@
 - reward processing and motivational systems (from the medial frontal cortex down to the brainstem)
 
 ## Module specific representation
+Based on puplicatons of 
 
-PC and FC uses same Cortical Columnt - Thalamic loop.
+PC and FC uses the same Cortical Column - Thalamic loop.<br>
 PC: semantic knowledge accumulated over time<br>
     overlapping, distributed, embedded in modality spec areas<br>
 HC: distributed, sparse, separated, 1 unit active at a time <br>
      = conjunction of all active features <br>
-FC: isolated, combinatorial, each feature is separate active unit<br>
+FC: uses isolated, combinatorial representation, each feature is separate active unit<br>
      recurrent, self maintain<br>
