@@ -38,6 +38,12 @@ The action outcome is measured, and compared to the original prediction.<br>
 The dopamine level is proportional to the 'surprise': the prediction error.<br>
 The dopamine sensitive synapses change weights.<br> 
 
+### Competitive learning
+
+Competitive learning is combination of Hebbian learning and inhibition. It results e.g. detectors of different shapes.<br>
+When detecting a shape, some neurons are more active then the others. The set of active neurons is a population code. 
+This active set represents the current shape. The learning performs adjustment of the detector synapses of the most active detector toward this current shape.
+
 ### Reentrancy
 
 Re-entrancy can very fast store temporal patterns, without any synapse change.<br>
