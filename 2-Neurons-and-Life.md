@@ -18,6 +18,17 @@ For neuron anatomy details, [check Wiki](https://en.wikipedia.org/wiki/Neuron)<b
 
 - Excitatory synapses uses GABA and other neuro transmitters to decrease the post synaptic cell soma potential.
 
+## Dendrite types
+
+There are differences between 2 kind of dentrites:
+- Distal, or context dendrites are far from the the soma, and helps just preparing for the burst.
+- Basal, or direct dendrites are near to soma, and can cause burst.
+If distal dendrites prepared the cell for bursting, then for the direct input the cell can bursts sooner than the others, and inhibit the other cells.
+
+## Calculation via dendrites
+
+Dendrite tree branches can collect information and the junction can perform OR operation.
+
 ## Pattern detection 
 
 - Many neurons share a common input space.<br>
