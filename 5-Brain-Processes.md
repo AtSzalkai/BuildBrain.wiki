@@ -26,3 +26,22 @@ FC: uses isolated, combinatorial representation, each feature is separate active
 Brain calculations are based on actions and detected results of actions as proposed by the [book of Buzsaki](https://www.amazon.com/Brain-Inside-Out-Gy-C3-B6rgy-Buzs-C3-A1ki-ebook-dp-B07QMY6MQ9/dp/B07QMY6MQ9/ref=mt_other?_encoding=UTF8&me=&qid=)
 
 ## Active Inference
+
+## [Call tree theory)[https://www.ruf.rice.edu/~lngbrain/Farh/col.html]
+
+Each cortical column has 3 group of layers.
+L1,2,3 represents the goal
+L4 is the input from Thalamus.
+L5,6 stores the latent action.
+
+The task arrives to the L1,2,3 of some columns. It spreads to the others.
+From the environment, via the Thalamus, the different part of the current state arrives to the L4 of columns.
+If the task in L1,2,3 can well handle the input, then the column becomes active, and the work starts.
+The L5,6 layers represents the ongoing action while it is not completed or failed.
+The L5 even drives motors or next columns.
+The L6 feeds back to the Thalamus to implement state machine.
+
+How do the detect and motor roles spread among the columns: ?
+
+--------------------------------
+[Brain rythms]
