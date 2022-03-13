@@ -30,8 +30,8 @@ It contains regions of different responsibilities:
 - FC Frontal Cortex: First order motor control, high order behavior parameter recurrent store
 - FP Frontal Pole: Maintains long term goals. Learns culture. Cooperates in society.
 
-Neocortex contains connected modules of different functions.<br>
-Similar functions shall be implemented in the functional module of the Brain, with similar connections.<br>
+The regions have connected modules of different functions.<br>
+It is important, because similar functions shall be implemented in the functional model of the Brain, with similar connections.<br>
 
 ### DLPFC Dorso-Lateral Prefrontal Cortex
 
