@@ -56,7 +56,7 @@ This way they get activated when any of rule hits in which they are part of the 
 Brain modules are connected from direct input toward higher level abstractions.<br>
 E.g. the existing visual pipeline: V1, V2, V4, IT , MT modules.
 
-## Convolutional neural network
+## Convolution neural network
 
-It is a theoretic abstraction in artifical neural networks, used even in self-driving cars.<br>
-They are mimicing the visual abstraction pipeline.
+It is a practical abstraction pipeline in artificial neural networks, used even in self-driving cars.<br>
+They are mimicking the visual abstraction pipeline.
