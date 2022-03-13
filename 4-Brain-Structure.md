@@ -1,36 +1,55 @@
 We don't review each published biological details, just some core facts which are relevant to a functional model. <br>
 
-## Network 
+## Brain structure 
 
-Network consists of neurons.<br>
+Brain is a multi-level hierarchy from single cells to lobes:<br>
+It consists of 2 hemispheres with slightly different functions.
+- left:  Interpret, explain, speak, understand, history
+- right: present, stick to world
 
-Brain structure from single cells to lobes:<br>
+Each hemisphere has more Lobes:
+- Optic: for visual processing
+- Temporal: for hearing and visual-autio integration
+- Lateral: for multi modal integration of inputs
+- Frontal: for action execution.
 
-- Neurons are the fundamental calculation units. 
+## Brain has organs: 
+- Neocortex
+- Thalamus
+- BasalGanglia
+- HippoCampus
+- EntoRhinal cortex
+- Brain stem, 
+- Hypporhalamus 
+
+## Neocortex:
+
+- TC is Temporal cortex: 1st order detect, hi ord modal abstract
+- PC multimodal integrate, recurrent scene 
+- FC 1st order motor control, hi order behavior parameter recurrent store
+- FP long term goals, culture, society
+
+It is composed of modules such<br>
+- DLPFC
+- VLPFC
+- OFC
+- Vn, 
+- An, 
+- PreM, 
+- M1
+
+## Cortical columns
+- 100 neuron forms a minicolumn in Neocortex.
 - Cortical columns 
-- Layers in cortical columns
-- Neocortex is composed of modules such as DLPFC, VLPFC, OFC, Vn, An, PreM, M1, etc.
-- Brain has organs: Neocortex, Thalamus, BasalGanglia, HippoCampus, ERC, Stem, HThal ..  
-- Lobes: 
--- Temporal
--- Optic
--- Lateral
--- Frontal
-- Hemisphere roles: 
-  left:  Interpret, explain, speak, understand, history
-  right: present, stick to world
+- Cortical columns has layers
 
-## Overview
 
-TC 1st order detect, hi ord modal abstract
-PC multimodal integrate, recurrent scene 
-FC 1st order motor control, hi order behavior parameter recurrent store
-FP long term goals, culture, society
+## Hipocampus
 
-ERC grid cells for movement
-DG  learn common part of episodes
-CA3 learn and auto complete unique part of episodes
-CA1 decode completed episode
+- ERC grid cells for movement
+- DG  learn common part of episodes
+- CA3 learn and auto complete unique part of episodes
+- CA1 decode completed episode
 
 
 [NeoCortex]
