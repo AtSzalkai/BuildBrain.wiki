@@ -1,6 +1,3 @@
-Welcome to the BuildBrain wiki!
-This is a wiki book about Building a functional model of a Brain based on latest biological discoveries.
-
 ## Functional model
 Functional model does almost the same job as the original system, but
 - on different substrate
