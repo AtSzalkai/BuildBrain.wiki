@@ -22,28 +22,6 @@ Each hemisphere has more Lobes:
 - Brain stem, 
 - Hypporhalamus 
 
-## Neocortex:
-
-- TC is Temporal cortex: 1st order detect, hi ord modal abstract
-- PC multimodal integrate, recurrent scene 
-- FC 1st order motor control, hi order behavior parameter recurrent store
-- FP long term goals, culture, society
-
-It is composed of modules such<br>
-- DLPFC
-- VLPFC
-- OFC
-- Vn, 
-- An, 
-- PreM, 
-- M1
-
-## Cortical columns
-- 100 neuron forms a minicolumn in Neocortex.
-- Cortical columns 
-- Cortical columns has layers
-
-
 ## Hipocampus
 
 - ERC grid cells for movement
@@ -51,13 +29,45 @@ It is composed of modules such<br>
 - CA3 learn and auto complete unique part of episodes
 - CA1 decode completed episode
 
+## Neocortex:
 
-[NeoCortex]
+- TC Temporal Cortex: 1st order detect, hi ord modal abstract
+- PC Pariteal Cortec: Performs multimodal integration and stores scene in recurrent thalamo-cortical loop.
+- FC Frontal Cortex: First order motor control, high order behavior parameter recurrent store
+- FP Frontal Pole: Maintains long term goals. Learns culture. Cooperates in society.
 
-[Cortical columns]
-Montecastle
-Minicol
-Corcol layers
+Neocortex contains connected modules of different functions.<br>
+Similar functions shall be implemented in the functional module of the Brain, with similar connections.<br>
+
+### DLPFC Dorso-Lateral Prefrontal Cortex
+
+### VLPFC Ventro-Laterial  Prefrontal Cortex
+
+### OFC Orbito Frontal Cortex
+
+### Visual modules
+
+V1 V2 V4 
+
+### Audio modules
+
+A1, A2, A3 
+
+### Motor modules
+
+- Motor Cortex
+- PreMotor Cortex
+- Suplementary Motor Cortex
+
+## Cortical Columns
+
+Montecastle published
+
+- 100 neuron forms a minicolumn in Neocortex.
+- Cortical columns 
+- Cortical columns has layers
+
+## Cortical column layers
   4. input 
   3. near cross ccol conn.    
   2. mid  cross ccol conn. 
