@@ -18,3 +18,11 @@ HC: distributed, sparse, separated, 1 unit active at a time <br>
      = conjunction of all active features <br>
 FC: uses isolated, combinatorial representation, each feature is separate active unit<br>
      recurrent, self maintain<br>
+
+## Bayesian inference
+
+## Inside-out
+
+Brain calculations are based on actions and detected results of actions as proposed by the [book of Buzsaki](https://www.amazon.com/Brain-Inside-Out-Gy-C3-B6rgy-Buzs-C3-A1ki-ebook-dp-B07QMY6MQ9/dp/B07QMY6MQ9/ref=mt_other?_encoding=UTF8&me=&qid=)
+
+## Active Inference
