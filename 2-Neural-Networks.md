@@ -1,7 +1,10 @@
 
 ## Network
 
-From many neurons a lot of different networks can be build with functions.
+From many neurons, different kinds of networks can be build solving different kind of tasks.<br>
+The brain does not process algebraic calculations, additions, multiplication, or any output=f(input).<br>
+It solves such problems just by network associations between layers. <br>
+
 A typical network can have 3 layers:
 - Input
 - Hidden
