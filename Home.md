@@ -1,8 +1,10 @@
-Welcome to the BuildBrain wiki!
+Welcome to the BuildBrain Wiki!
 
-This is a wiki book for developers about a functional model of a Brain based on latest biological discoveries.
+This is a wiki book for developers about a functional model of a Brain, based on 
+- latest biological publications
+- my personal experiments in my 3D world simulation.
+
 You can access the numbered chapters at right ->
-
 
 If you found useful information here, and you would like to support this work,<br>
 you can donate me any small amount via PayPal : atszalkai@gmail.com
