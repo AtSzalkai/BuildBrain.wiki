@@ -22,16 +22,9 @@ Each hemisphere has more Lobes:
 - Brain stem, 
 - Hypporhalamus 
 
-## Hipocampus
+## Neocortex
 
-- ERC grid cells for movement
-- DG  learn common part of episodes
-- CA3 learn and auto complete unique part of episodes
-- CA1 decode completed episode
-
-## Neocortex:
-
-- TC Temporal Cortex: 1st order detect, hi ord modal abstract
+- TC Temporal Cortex: 1st order detect, high order modal abstraction.
 - PC Pariteal Cortec: Performs multimodal integration and stores scene in recurrent thalamo-cortical loop.
 - FC Frontal Cortex: First order motor control, high order behavior parameter recurrent store
 - FP Frontal Pole: Maintains long term goals. Learns culture. Cooperates in society.
@@ -81,19 +74,32 @@ Oi out cell performs OR operation on the hidden IF cells, which activates this c
 
 ## Subcortical modules
 
-### ERC Grid cells
+## Hipocampus
+
+- ERC grid cells for movement
+- DG  learn common part of episodes
+- CA3 learn and auto complete unique part of episodes
+- CA1 decode completed episode
+
+### ERC Entho-Rhynal Cortex, Grid cells
 Grid cells are used in representing location of the animal. <br>
 These cells have bell activation curves around a grid point.<br>
 There are more grid cell groups <br>
 Cells of a group are active on one size grid with one rotation.<br>
 In general, cells of group_i are active by size_i with rotation_i.<br>
 
-### HC Place cells
+### Hipocampus and Place cells
 Grid cells are the input to place cells.<br>
 Place cells detect constellation of grid cells.<br>
 One cell of each group is active on one location of the room.<br>
 The room is covered by constellations of one cell from each group.<br>
+Place cells can even integrate other info, such as weather or social or mental conditions.<br>
 
-Place cells can even integrate other info, such as weather or social or mental conditions.
+## Thalamus
+
+- Direct Pathway: Go
+- Indirect pathway: NoGo
+
+## Thalamo-Cortical loop
 
 
