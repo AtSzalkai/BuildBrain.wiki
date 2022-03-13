@@ -59,7 +59,7 @@ If a pre-synaptic cell is a active a bit ahead of the post synaptic one, then th
 
 ### Error-driven learning
 
-There are lot of differences in the world which is not relevant to action selection. 
+There are a lot of differences in the world which is not relevant to action selection. The agent doesn't need to learn all.
 This method narrows the learning to action relevancy of input patterns.<br>
 - Neural networks predict outcome of inference.
 - Then real outcome is detected and error is calculated between the expected and detected pattern.
