@@ -10,26 +10,28 @@ Important parts are:
 
 ## Function 
 
-- Triggers to a combination of input space
-- Produces output signal
-- Synapses can learns
+- Many neurons share a common input space.<br>
+- A pattern presents on this input space.<br>
+- Each neuron triggers to different input pattern.<br>
+- The neuron output is proportional to the resemblance of the current pattern to its trigger pattern.
+- The top N active neurons represent the pattern for higher levels.
 
-## Learning
+## Learning methods
 
-### Hebbian 
+### Hebbian learning
 
 It is needed to learn the static structure of the world irrelevant to actions.<br>
 Cooperation of neurons lead to learning by Hebbian 'fire together wire together' rule <br> 
 If a pre-synaptic cell is a active a bit ahead of the post synaptic one, then the synapse strengthens.
 
-### Error driven learning
+### Error-driven learning
 
 It is needed to learn the action relevancy of input patterns.<br>
 Neural networks predict outcome of inference. <br>
 Then real outcome is detected and error is calculated between the expected and detected pattern.<br>
 The synapse strengths are updated proportional to the error level.<br>
 
-### Reinforcement
+### Reinforcement learning
 
 The outcome of an action is predicted.<br>
 The action outcome is measured, and compared to the original prediction.<br>
@@ -38,7 +40,7 @@ The dopamine sensitive synapses change weights.<br>
 
 ### Reentrancy
 
-Re-entrancy can very fast store momentary patterns, without any synapse change.<br>
+Re-entrancy can very fast store temporal patterns, without any synapse change.<br>
 
 ## Quorum sensing
 
