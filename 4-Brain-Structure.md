@@ -4,8 +4,8 @@ We don't review each published biological details, just some core facts which ar
 
 Brain is a multi-level hierarchy from single cells to lobes:<br>
 It consists of 2 hemispheres with slightly different functions.
-- left:  Interpret, explain, speak, understand, history
-- right: present, stick to world
+- Left:  Interpret, explain, speak, understand, fabricate history
+- Right: Present, Stick to world
 
 Each hemisphere has more Lobes:
 - Optic: for visual processing
