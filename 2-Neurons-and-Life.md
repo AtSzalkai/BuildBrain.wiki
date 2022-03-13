@@ -40,8 +40,10 @@ The dopamine sensitive synapses change weights.<br>
 
 ### Competitive learning
 
-Competitive learning is combination of Hebbian learning and inhibition. It results e.g. detectors of different shapes.<br>
-When detecting a shape, some neurons are more active then the others. Via lateral inhibitory connections, these neurons suppress the less active ones. The set of remaining active neurons is a population code. This active set represents the current shape. The learning performs adjustment of the detector synapses of the most active detector toward this current shape.
+Competitive learning is combination of Hebbian learning and inhibition. E.g. a network learns different shapes.<br>
+Initially, each neuron has a random set of synapses to the input space.<br>
+When detecting a shape, some neurons are more active then the others.<br> 
+Via lateral inhibitory connections, these neurons suppress the less active ones. The set of remaining active neurons is a population code. This active set represents the current shape. The learning performs adjustment of the detector synapses of the most active detector toward this current shape.
 
 ### Reentrancy
 
