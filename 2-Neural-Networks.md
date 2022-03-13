@@ -1,5 +1,13 @@
 
+## Network
+
 From many neurons a lot of different networks can be build with functions.
+A typical network can have 3 layers:
+- Input
+- Hidden
+- Output
+
+There can be inhibitory interconnection within each layer.
 
 ## Classifier
 
