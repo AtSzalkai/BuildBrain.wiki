@@ -42,7 +42,21 @@ It happens when inhibitatory connection inhibits the post synaptic cell, which w
 By 1st inhibition the 2nd inhibition weakens, and the 3rd cell remains more active.<br>
 BG performs Thalamus activation by disinhibition.
 
+### Network as Rule processor
+
+It a 3 layer network, there is an Input, Hidden and Output layer.<br>
+The synapses of input layer can encode pre-calculations.<br>
+The hidden layer is the trigger, what uses pre-calculations and encode the IF trigger.<br>
+The output layer is the pattern generator, the THEN part of the rules.<br>
+These cells have synapses from Hidden layer, and has low threshold. <br>
+This way they get activated when any of rule hits in which they are part of the output pattern.<br>
+
+## Abstraction pipeline
+
+Brain modules are connected from direct input toward higher level abstractions.<br>
+E.g. the existing visual pipeline: V1, V2, V4, IT , MT modules.
+
 ## Convolutional neural network
 
-## Brain modules and abstraction
-E.g. V1,V2,V4,IT,MT
+It is a theoretic abstraction in artifical neural networks, used even in self-driving cars.<br>
+They are mimicing the visual abstraction pipeline.
