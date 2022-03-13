@@ -37,10 +37,11 @@ If a pre-synaptic cell is a active a bit ahead of the post synaptic one, then th
 
 ### Error-driven learning
 
-It is needed to learn the action relevancy of input patterns.<br>
-Neural networks predict outcome of inference. <br>
-Then real outcome is detected and error is calculated between the expected and detected pattern.<br>
-The synapse strengths are updated proportional to the error level.<br>
+There are lot of differences in the world which is not relevant to action selection. 
+This method narrows the learning to action relevancy of input patterns.<br>
+- Neural networks predict outcome of inference.
+- Then real outcome is detected and error is calculated between the expected and detected pattern.
+- The synapse strengths are updated proportional to the error level.
 
 ### Reinforcement learning
 
@@ -52,9 +53,10 @@ The dopamine sensitive synapses change weights.<br>
 ### Competitive learning
 
 Competitive learning is combination of Hebbian learning and inhibition. E.g. a network learns different shapes.<br>
-Initially, each neuron has a random set of synapses to the input space.<br>
-When detecting a shape, some neurons are more active then the others.<br> 
-Via lateral inhibitory connections, these neurons suppress the less active ones. The set of remaining active neurons is a population code. This active set represents the current shape. The learning performs adjustment of the detector synapses of the most active detector toward this current shape.
+- Initially, each neuron has a random set of synapses to the input space.
+- When detecting a shape, some neurons are more active then the others.
+- Via lateral inhibitory connections, these neurons suppress the less active ones. The set of remaining active neurons is a population code. This active set represents the current shape. 
+- The learning performs adjustment of the detector synapses of the most active detector toward this current shape.
 
 ### Reentrancy
 
