@@ -10,7 +10,7 @@ Such functional brain models among many others:
 - [Act-R](http://act-r.psy.cmu.edu/)
 - [Numenta](https://numenta.com/)
 
-## Principles
+## Neural Network Principles
 
 We will follow the 6 principles [published by Randall C. O'Reiley](https://www.colorado.edu/faculty/oreilly/publications)
 
