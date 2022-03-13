@@ -32,12 +32,13 @@ The synapse strengths are updated proportional to the error level.<br>
 ### Reinforcement
 
 The outcome of an action is predicted.<br>
-The dopamine level is proportional to the prediction error.<br>
-Action reward learning is based on dopamine level.<br> 
+The action outcome is measured, and compared to the original prediction.<br>
+The dopamine level is proportional to the 'surprise': the prediction error.<br>
+The dopamine sensitive synapses change weights.<br> 
 
 ### Reentrancy
 
-Re-entrancy can also form memory.<br>
+Re-entrancy can very fast store momentary patterns, without any synapse change.<br>
 
 ## Quorum sensing
 
