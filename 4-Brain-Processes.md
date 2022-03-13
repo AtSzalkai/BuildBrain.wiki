@@ -1,9 +1,9 @@
-## Psychological functions and implementation with neurons
+## Brain locations of Psychological functions 
 
-- sensory processing and semantic knowledge (posterior cortex)
-- episodic memory (the hippocampus)
-- working memory and executive function (the prefrontal cortex and basal ganglia)
-- reward processing and motivational systems (from the medial frontal cortex down to the brainstem)
+- sensory processing and semantic knowledge is stored in PC (posterior cortex)
+- episodic memory is in HC (hippocampus)
+- working memory and executive function is in the FC (frontal cortex) and BG (basal ganglia)
+- reward processing and motivational systems (from the medial frontal cortex down to the brain stem)
 
 ## Module specific representation
 
