@@ -16,6 +16,29 @@ Important parts are:
 
 ## Learning
 
+### Hebbian 
+
+It is needed to learn the static structure of the world irrelevant to actions.<br>
+Cooperation of neurons lead to learning by Hebbian 'fire together wire together' rule <br> 
+If a pre-synaptic cell is a active a bit ahead of the post synaptic one, then the synapse strengthens.
+
+### Error driven learning
+
+It is needed to learn the action relevancy of input patterns.<br>
+Neural networks predict outcome of inference. <br>
+Then real outcome is detected and error is calculated between the expected and detected pattern.<br>
+The synapse strengths are updated proportional to the error level.<br>
+
+### Reinforcement
+
+The outcome of an action is predicted.<br>
+The dopamine level is proportional to the prediction error.<br>
+Action reward learning is based on dopamine level.<br> 
+
+### Reentrancy
+
+Re-entrancy can also form memory.<br>
+
 ## Quorum sensing
 
 It is an ancient process. The cell produces marker molecule M. <br>
