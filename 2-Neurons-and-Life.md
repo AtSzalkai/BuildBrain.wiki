@@ -2,21 +2,21 @@
 
 For neuron anatomy details, [check Wiki](https://en.wikipedia.org/wiki/Neuron)<br>
 
-## Operation
+## Neural Operation
 
-
-- Dendrite tree defines a pattern in common input space, and collects trigger signals.
-- Cell soma summarizes the inputs, and bursts if its activation potential reached.
-- Axon tree publish the bursts. These axons form a higher level input space.
-- Synapses between the pre-synaptic axons and post synaptic dendrites to connect and implement learning
+- Cell body has a resting potential around -70 mv.
+- Dendrite tree collects trigger signals from other neurons.
+- Cell body summarizes the inputs, and bursts if its activation potential +40 mv reached.
+- Axon tree publish the burst. These axons together form a higher level input space.
+- Synapses between the pre-synaptic axons and post synaptic dendrites connect 2 neurons and take part in learning.
 
 ## Excitation
 
-- Excitatory synapses uses special neuro transmitters to help the post synaptic cell soma to exceed the treshold.
+- Excitatory synapses uses Glutamate or similar neuro-transmitters to help the post synaptic cell body to exceed the treshold.
 
 ## Inhibition
 
-- Excitatory synapses uses GABA and other neuro transmitters to decrease the post synaptic cell soma potential.
+- Excitatory synapses uses GABA or similar neuro-transmitters to decrease the post synaptic cell soma potential.
 
 ## Dendrite types
 
@@ -27,7 +27,8 @@ If distal dendrites prepared the cell for bursting, then for the direct input th
 
 ## Calculation via dendrites
 
-Dendrite tree branches can collect information and the junction can perform OR operation.
+- Dendrite tree branches can collect information and the junction can perform AND or OR operation.<br>
+- One synapse can modulate transmission of an other synapse.
 
 ## Pattern detection 
 
