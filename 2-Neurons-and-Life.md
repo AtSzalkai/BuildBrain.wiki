@@ -1,14 +1,24 @@
 ## Neuron anatomy
 
 For neuron anatomy details, [check Wiki](https://en.wikipedia.org/wiki/Neuron)<br>
-Important parts are:
 
-- Cell body for summarizing inputs
-- Dendrite tree for triggering to pattern in a common input space
-- Axon tree to publish results to form higher level input space
+## Operation
+
+
+- Dendrite tree defines a pattern in common input space, and collects trigger signals.
+- Cell soma summarizes the inputs, and bursts if its activation potential reached.
+- Axon tree publish the bursts. These axons form a higher level input space.
 - Synapses between the pre-synaptic axons and post synaptic dendrites to connect and implement learning
 
-## Function 
+## Excitation
+
+- Excitatory synapses uses special neuro transmitters to help the post synaptic cell soma to exceed the treshold.
+
+## Inhibition
+
+- Excitatory synapses uses GABA and other neuro transmitters to decrease the post synaptic cell soma potential.
+
+## Pattern detection 
 
 - Many neurons share a common input space.<br>
 - A pattern presents on this input space.<br>
