@@ -1,7 +1,15 @@
 
+From many neurons a lot of different networks can be build with functions.
+
+## Classifier
+
+The network associates different output patterns to different input patterns.
+
 ## Auto association
-A part of a pattern is detected, then the network completes the full pattern.
+
+A part of a pattern is detected, then the network completes and recovers the full pattern.
 It speeds up the agent, which then shall not re-detect all the details needed for the decision.
+In the brain, the Hipocampus, and its CA3 area performs such operation.
 
 Each neuron has a dendrite to each other neuron: FCNN.
 
