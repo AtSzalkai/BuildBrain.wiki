@@ -1,8 +1,8 @@
 ## Content
 
-Conscious content is calculated by the neural networks.<br>
-Internal representation of the scene.
-
+Conscious content is calculated by the neural networks.
+It contains an internal representation of the scene.
+The content is subjectively experienced.<br>
 It is a controlled hallucination as proposed by [Anil Seth](https://www.amazon.com/Being-You-New-Science-Consciousness/dp/1524742872)
 
 ## Awareness
