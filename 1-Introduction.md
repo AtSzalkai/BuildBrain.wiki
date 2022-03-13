@@ -17,6 +17,6 @@ We will follow the 6 principles [published by Randall C. O'Reiley](https://www.c
 1. Biological realism
 1. Distributed representation
 1. Inhibitory competition
-1. Bi-directiaonal activation
+1. Bidirectional activation
 1. Hebb learning
 1. Reward based learning
