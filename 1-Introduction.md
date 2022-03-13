@@ -10,7 +10,9 @@ Such functional brain models:
 Act-R
 Numenta
 
-## 6 Principles by R. O'Reiley
+## Principles
+
+We will follow the 6 principles [published by Randall C. O'Reiley](https://www.colorado.edu/faculty/oreilly/publications)
 
 1. Biological realism
 1. Distributed representation
