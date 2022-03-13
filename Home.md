@@ -5,6 +5,7 @@ This is a wiki book for developers about a functional model of a Brain, based on
 - my personal experiments in my 3D world simulation.
 
 As I am a developer also, I made it as compact as possible <br>
+About most of the topics you can study more details following the links.<br>
 You can access the numbered chapters at right ->
 
 If you found useful information here, and you would like to support this work,<br>
