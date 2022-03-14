@@ -1,6 +1,8 @@
 We don't review each published biological details, just some core facts which are relevant to a functional model. <br>
 
 ## Locations in the brain
+
+The academic literature uses the following location names originating from Latin:
 - Lateral: at side.
 - Parietal: at side wall.
 - Frontal: at forehead
@@ -23,6 +25,7 @@ Each hemisphere has more Lobes:
 - Frontal: for action execution.
 
 ## Important Brain organs
+The name of many organs originates from early dissections, and mirrors the shape similarity of the organ to known objects.
 - Neocortex (NC): thinking
 - Thalamus (Thal): relay station from detectors to NC or between NC cortical columns.
 - BasalGanglia (BG): select among competing actions.
