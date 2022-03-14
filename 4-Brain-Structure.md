@@ -9,6 +9,7 @@ The academic literature uses the following location names originating from Latin
 - Ventral: at front-down.
 - Dorsal: at back-up.
 - Orbital: at center.
+
 These tags can be combined just as north-west.
 
 ## Brain structure 
@@ -40,7 +41,8 @@ The neocortex has a size of a napkin unfolded. It contains regions of different 
 - PC Pariteal Cortec: Performs multimodal integration and stores scene in recurrent thalamo-cortical loop.
 - FC Frontal Cortex: First order motor control, high order behavior parameter recurrent store
 - FP Frontal Pole: Maintains long term goals. Learns culture. Cooperates in society.
-The regions have connected modules of different functions.<br>
+
+The regions have connected modules of different functions.
 It is important, because similar functions shall be implemented in the functional model of the Brain, with similar connections.<br>
 
 ### DLPFC Dorso-Lateral Prefrontal Cortex
@@ -65,21 +67,20 @@ A1, A2, A3
 - Around 100 neurons form a Minicolumn in Neocortex.
 - Around 1000 Minicolumns form a Cortical Column.
 - Each Cortical Column has 5-6 layers with similar role in the column.
+
 The intelligence leap of mankind can be connected to the immediate increasing number of the Cortical columns in the Brain.
 
 ## Cortical column layers
-  4. input 
-  3. near cross ccol conn.    
-  2. mid  cross ccol conn. 
-  1. far  cross ccol conn. 
-  5. bg loop and chain next ccol. 
-  6. local thal loop.
-
-Hidden layer a trigger, az IF
-Out layer a pattern gyarto, a THEN.
-Oi out cell performs OR operation on the hidden IF cells, which activates this cell.
+- L4: input from Thalamus
+- L3: near-reange cross-connection to other cortical columns. 
+- L2: medium-range cross-connection to other cortical columns. 
+- L1: far-range cross-connection to other cortical columns.
+- L5: BG loop and chain next cortical columns. 
+- L6: Thalamic recurrent loop if this cortical column.
 
 ## Subcortical modules
+
+These modules lay under the Neocortex, and form more ancient organs, including the [Limbic system](https://en.wikipedia.org/wiki/Limbic_system) system.
 
 ## Hipocampus
 
