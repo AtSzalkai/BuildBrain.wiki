@@ -3,7 +3,6 @@
 For neuron anatomy details, [check Wiki](https://en.wikipedia.org/wiki/Neuron)<br>
 
 ## Neural Operation
-
 - Cell body has a resting potential around -70 mv.
 - Dendrite tree collects trigger signals from other neurons.
 - Cell body summarizes the inputs, and bursts if its activation potential +40 mv reached.
@@ -11,18 +10,15 @@ For neuron anatomy details, [check Wiki](https://en.wikipedia.org/wiki/Neuron)<b
 - Synapses between the pre-synaptic axons and post synaptic dendrites connect 2 neurons and take part in learning.
 
 ## Excitation
-
 - Excitatory synapses uses Glutamate or similar neuro-transmitters to help the post synaptic cell body to exceed the treshold.
 
 ## Inhibition
-
 - Excitatory synapses uses GABA or similar neuro-transmitters to decrease the post synaptic cell soma potential.
 
 ## Dendrite types
-
-There are differences between 2 kind of dentrites:
-- Distal, or context dendrites are far from the the soma, and helps just preparing for the burst.
-- Basal, or direct dendrites are near to soma, and can cause burst.
+There are differences between 2 kind of dendrites:
+- Distal, or context dendrites are far from the the cell body, and help just preparing for the burst.
+- Basal, or direct dendrites are near to cell body, and can cause burst.
 If distal dendrites prepared the cell for bursting, then for the direct input the cell can bursts sooner than the others, and inhibit the other cells.
 
 ## Neuron cell types
@@ -31,10 +27,9 @@ Different cell types has different responsibilities.
 - Stellar: Local quick cheap processing.
 - Glial: Supporting neuron stability.
 
-## Calculation via dendrites
-
-- Dendrite tree branches can collect information and the junction can perform AND or OR operation.<br>
-- One synapse can modulate transmission of an other synapse.
+## Calculation in dendrites
+- Dendrite tree branches can collect information and the junctions can perform AND or OR operations.<br>
+- One synapse can join specially to another synapse, and modulate transmission of that synapse.
 
 ## Pattern detection 
 
@@ -50,21 +45,18 @@ It is an ancient process: the bacteria cell produces marker molecule M. <br>
 If it detects much more molecule M than it produced, then it knows that it is in a great population of its kind.<br>
 In such cases the members of this population starts producing molecule P which can be e.g. a film, an digesting fluid, etc. <br>
 
-Neurons advanced this effect to build computations.<br>
-The molecule M and P can be the same. 
-If enough dendrite reports M, then the axon produces M<br>
+Neurons advanced this effect to build computations. The molecule M and P can be the same. 
+If enough dendrite reports M, then the axon produces M. 
 Due to close synapses, it only effects connected neurons, building a computation network.<br>
 
 ## Learning methods
 
 ### Hebbian learning
-
 It is needed to learn the static structure of the world irrelevant to actions.<br>
 Cooperation of neurons lead to learning by Hebbian 'fire together wire together' rule <br> 
 If a pre-synaptic cell is a active a bit ahead of the post synaptic one, then the synapse strengthens.
 
 ### Error-driven learning
-
 There are a lot of differences in the world which is not relevant to action selection. The agent doesn't need to learn all.
 This method narrows the learning to action relevancy of input patterns.<br>
 - Neural networks predict outcome of inference.
@@ -72,14 +64,12 @@ This method narrows the learning to action relevancy of input patterns.<br>
 - The synapse strengths are updated proportional to the error level.
 
 ### Reinforcement learning
-
 The outcome of an action is predicted.<br>
 The action outcome is measured, and compared to the original prediction.<br>
 The dopamine level is proportional to the 'surprise': the prediction error.<br>
 The dopamine sensitive synapses change weights.<br> 
 
 ### Competitive learning
-
 Competitive learning is combination of Hebbian learning and inhibition. E.g. a network learns different shapes.<br>
 - Initially, each neuron has a random set of synapses to the input space.
 - When detecting a shape, some neurons are more active then the others.
@@ -87,6 +77,5 @@ Competitive learning is combination of Hebbian learning and inhibition. E.g. a n
 - The learning performs adjustment of the detector synapses of the most active detector toward this current shape.
 
 ### Reentrancy
-
 Re-entrancy can very fast store temporal patterns, without any synapse change.<br>
 
