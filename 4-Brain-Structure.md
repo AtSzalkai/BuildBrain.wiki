@@ -22,9 +22,16 @@ Each hemisphere has more Lobes:
 - Brain stem, 
 - Hypporhalamus 
 
+## Locations in the brain
+- Lateral means at side.
+- Ventral means at front down.
+- Dorsal mans at back up.
+- Orbital means at center.
+These tags can be combined just as north-west.
+
 ## Neocortex
 
-It contains regions of different responsibilities:
+The neocortex has a size of a napkin unfolded. It contains regions of different responsibilities:
 - TC Temporal Cortex: 1st order detect, high order modal abstraction.
 - PC Pariteal Cortec: Performs multimodal integration and stores scene in recurrent thalamo-cortical loop.
 - FC Frontal Cortex: First order motor control, high order behavior parameter recurrent store
