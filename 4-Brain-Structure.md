@@ -20,7 +20,7 @@ It consists of 2 hemispheres with slightly different responsibilities.
 
 Each hemisphere has more Lobes:
 - Optic: for visual processing
-- Temporal: for hearing and visual-audio integration
+- [Temporal](https://en.wikipedia.org/wiki/Temporal_lobe): for hearing and visual-audio integration
 - Lateral: for multi modal integration of inputs
 - Frontal: for action execution.
 
