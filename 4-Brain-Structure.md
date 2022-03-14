@@ -52,15 +52,20 @@ It is important, because similar functions shall be implemented in the functiona
 ### OFC Orbito Frontal Cortex
 
 ### Visual modules
-V1 V2 V4 
+
+- V1, V2, V4 modules: Visual abstraction pipelines
+- IT: object recognition
+- MT: movement recognition
+- FFE: face and similar object differentiation
 
 ### Audio modules
-A1, A2, A3 
+
+- A1..A4 modules: Audio abstraction pipelines, utilizing timed processing.
 
 ### Motor modules
-- Motor Cortex
-- PreMotor Cortex
-- Suplementary Motor Cortex
+- Motor Cortex: has pyramid cells with meters long axons to the muscles.
+- PreMotor Cortex: higher level motor coordination.
+- Suplementary Motor Cortex: motor planning extensions of actions.
 
 ## Cortical Columns
 [Montecastle published](http://www.nasonline.org/publications/biographical-memoirs/memoir-pdfs/mountcastle-vernon.pdf) that the neocortex is composed of thousands of cortical columns. These columns has very similar size, internal structure and external connectivity method.
