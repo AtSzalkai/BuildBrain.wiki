@@ -55,11 +55,12 @@ A1, A2, A3
 
 ## Cortical Columns
 
-Montecastle published
+[Montecastle published](http://www.nasonline.org/publications/biographical-memoirs/memoir-pdfs/mountcastle-vernon.pdf) that the neocortex is composed of thousands of cortical columns. These columns has very similar size, internal structure and external connectivity method.
 
-- 100 neuron forms a minicolumn in Neocortex.
-- Cortical columns 
-- Cortical columns has layers
+- Around 100 neurons form a Minicolumn in Neocortex.
+- Around 1000 Minicolumns form a Cortical Column.
+- Each Cortical Column has 5-6 layers with similar role in the column.
+The intelligence leap of mankind can be connected to the immediate increasing number of the Cortical columns in the Brain.
 
 ## Cortical column layers
   4. input 
