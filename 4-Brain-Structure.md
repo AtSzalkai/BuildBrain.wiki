@@ -25,7 +25,7 @@ Each hemisphere has more Lobes:
 - Frontal: for action execution.
 
 ## Important Brain organs
-The name of many organs originates from early dissections, and mirrors the shape similarity of the organ to known objects.
+The name of many organs originate from early dissections, and mirrors the shape similarity of the organ to known a object.
 - Neocortex (NC): thinking
 - Thalamus (Thal): relay station from detectors to NC or between NC cortical columns.
 - BasalGanglia (BG): select among competing actions.
@@ -35,13 +35,11 @@ The name of many organs originates from early dissections, and mirrors the shape
 - Hypothalamus: day-night cycle, arousal, hearth rate, hormones.
 
 ## Neocortex
-
 The neocortex has a size of a napkin unfolded. It contains regions of different responsibilities:
 - TC Temporal Cortex: 1st order detect, high order modal abstraction.
 - PC Pariteal Cortec: Performs multimodal integration and stores scene in recurrent thalamo-cortical loop.
 - FC Frontal Cortex: First order motor control, high order behavior parameter recurrent store
 - FP Frontal Pole: Maintains long term goals. Learns culture. Cooperates in society.
-
 The regions have connected modules of different functions.<br>
 It is important, because similar functions shall be implemented in the functional model of the Brain, with similar connections.<br>
 
@@ -52,23 +50,18 @@ It is important, because similar functions shall be implemented in the functiona
 ### OFC Orbito Frontal Cortex
 
 ### Visual modules
-
 V1 V2 V4 
 
 ### Audio modules
-
 A1, A2, A3 
 
 ### Motor modules
-
 - Motor Cortex
 - PreMotor Cortex
 - Suplementary Motor Cortex
 
 ## Cortical Columns
-
 [Montecastle published](http://www.nasonline.org/publications/biographical-memoirs/memoir-pdfs/mountcastle-vernon.pdf) that the neocortex is composed of thousands of cortical columns. These columns has very similar size, internal structure and external connectivity method.
-
 - Around 100 neurons form a Minicolumn in Neocortex.
 - Around 1000 Minicolumns form a Cortical Column.
 - Each Cortical Column has 5-6 layers with similar role in the column.
