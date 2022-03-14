@@ -25,6 +25,12 @@ There are differences between 2 kind of dentrites:
 - Basal, or direct dendrites are near to soma, and can cause burst.
 If distal dendrites prepared the cell for bursting, then for the direct input the cell can bursts sooner than the others, and inhibit the other cells.
 
+## Neuron cell types
+Different cell types has different responsibilities.
+- Pyramid: Has long and strong axon to send signals far.
+- Stellar: Local quick cheap processing.
+- Glial: Supporting neuron stability.
+
 ## Calculation via dendrites
 
 - Dendrite tree branches can collect information and the junction can perform AND or OR operation.<br>
