@@ -1,33 +1,35 @@
 We don't review each published biological details, just some core facts which are relevant to a functional model. <br>
 
+## Locations in the brain
+- Lateral: at side.
+- Parietal: at side wall.
+- Frontal: at forehead
+- Ventral: at front-down.
+- Dorsal: at back-up.
+- Orbital: at center.
+These tags can be combined just as north-west.
+
 ## Brain structure 
 
 Brain is a multi-level hierarchy from single cells to lobes:<br>
-It consists of 2 hemispheres with slightly different functions.
-- Left:  Interpret, explain, speak, understand, fabricate history
-- Right: Present, Stick to world
+It consists of 2 hemispheres with slightly different responsibilities.
+- Left:  Interpret, explain, speak, understand, fabricate history.
+- Right: Present, Stick to world.
 
 Each hemisphere has more Lobes:
 - Optic: for visual processing
-- Temporal: for hearing and visual-autio integration
+- Temporal: for hearing and visual-audio integration
 - Lateral: for multi modal integration of inputs
 - Frontal: for action execution.
 
 ## Important Brain organs
-- Neocortex
-- Thalamus
-- BasalGanglia
-- HippoCampus
-- EntoRhinal cortex
-- Brain stem, 
-- Hypporhalamus 
-
-## Locations in the brain
-- Lateral means at side.
-- Ventral means at front down.
-- Dorsal mans at back up.
-- Orbital means at center.
-These tags can be combined just as north-west.
+- Neocortex (NC): thinking
+- Thalamus (Thal): relay station from detectors to NC or between NC cortical columns.
+- BasalGanglia (BG): select among competing actions.
+- HippoCampus (HC): episodic memory, world map, internal recorder.
+- EntoRhinal cortex: location tracking with grid, boundary cells.
+- Brain stem: fundamental brain control and connection to body.
+- Hypothalamus: day-night cycle, arousal, hearth rate, hormones.
 
 ## Neocortex
 
