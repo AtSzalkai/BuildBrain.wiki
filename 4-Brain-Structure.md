@@ -76,23 +76,17 @@ It is important, because similar functions shall be implemented in the functiona
 The intelligence leap of mankind can be connected to the immediate increasing number of the Cortical columns in the Brain.
 
 ## Cortical column layers
-- L4: input from Thalamus
-- L3: near-reange cross-connection to other cortical columns. 
-- L2: medium-range cross-connection to other cortical columns. 
+Layers from top to deep:
 - L1: far-range cross-connection to other cortical columns.
-- L5: BG loop and chain next cortical columns. 
+- L2: medium-range cross-connection to other cortical columns. 
+- L3: near-reange cross-connection to other cortical columns. 
+- L4: input from Thalamus-the-relay.
+- L5: BG loop and chain to next cortical columns. 
 - L6: Thalamic recurrent loop if this cortical column.
 
-## Subcortical modules
+## Subcortical organs
 
-These modules lay under the Neocortex, and form more ancient organs, including the [Limbic system](https://en.wikipedia.org/wiki/Limbic_system) system.
-
-## Hipocampus
-
-- ERC grid cells for movement
-- DG  learn common part of episodes
-- CA3 learn and auto complete unique part of episodes
-- CA1 decode completed episode
+These organs lay under the Neocortex, and form more ancient organs, including the [Limbic system](https://en.wikipedia.org/wiki/Limbic_system) system.
 
 ### ERC Entho-Rhynal Cortex, Grid cells
 Grid cells are used in representing location of the animal. <br>
@@ -100,9 +94,16 @@ These cells have bell activation curves around a grid point.<br>
 There are more grid cell groups <br>
 Cells of a group are active on one size grid with one rotation.<br>
 In general, cells of group_i are active by size_i with rotation_i.<br>
+Its grid cells binds location to the NC episode
+
+### Hipocampus
+It is responsible for instantly storing new episodes. It is strongly connected to ERC.
+- DG:  learn common part of episodes, and separates patterns for CA3
+- CA3: auto associator, learn and auto complete unique part of episodes
+- CA1: decode a completed episode for NC
 
 ### Hipocampus and Place cells
-Grid cells are the input to place cells.<br>
+ERC Grid cells are the input to place cells.<br>
 Place cells detect constellation of grid cells.<br>
 One cell of each group is active on one location of the room.<br>
 The room is covered by constellations of one cell from each group.<br>
