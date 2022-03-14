@@ -45,12 +45,6 @@ The neocortex has a size of a napkin unfolded. It contains regions of different 
 The regions have connected modules of different functions.
 It is important, because similar functions shall be implemented in the functional model of the Brain, with similar connections.<br>
 
-### DLPFC Dorso-Lateral Prefrontal Cortex
-
-### VLPFC Ventro-Laterial  Prefrontal Cortex
-
-### OFC Orbito Frontal Cortex
-
 ### Visual modules
 
 - V1, V2, V4 modules: Visual abstraction pipelines
@@ -67,6 +61,23 @@ It is important, because similar functions shall be implemented in the functiona
 - PreMotor Cortex: higher level motor coordination.
 - Suplementary Motor Cortex: motor planning extensions of actions.
 
+### DLPFC: Dorso-Lateral Prefrontal Cortex
+- As frontal, it is about actions.
+- As lateral, it is more logical.
+- As dorsal, it is mainly connected to..
+
+### VLPFC: Ventro-Laterial  Prefrontal Cortex
+- As frontal, it is about actions.
+- As lateral, it is more logical.
+- As ventral, it is mainly connected to..
+
+### OFC: Orbito Frontal Cortex
+- As frontal, it is about actions.
+- As orbital, it is about feelings.
+
+### ACC: Anterior part of the Cyngulate Cortex
+- It is in medial side of the cortex.
+
 ## Cortical Columns
 [Montecastle published](http://www.nasonline.org/publications/biographical-memoirs/memoir-pdfs/mountcastle-vernon.pdf) that the neocortex is composed of thousands of cortical columns. These columns has very similar size, internal structure and external connectivity method.
 - Around 100 neurons form a Minicolumn in Neocortex.
@@ -75,7 +86,7 @@ It is important, because similar functions shall be implemented in the functiona
 
 The intelligence leap of mankind can be connected to the immediate increasing number of the Cortical columns in the Brain.
 
-## Cortical column layers
+### Cortical column layers
 Layers from top to deep:
 - L1: far-range cross-connection to other cortical columns.
 - L2: medium-range cross-connection to other cortical columns. 
@@ -85,7 +96,6 @@ Layers from top to deep:
 - L6: Thalamic recurrent loop if this cortical column.
 
 ## Subcortical organs
-
 These organs lay under the Neocortex, and form more ancient organs, including the [Limbic system](https://en.wikipedia.org/wiki/Limbic_system) system.
 
 ### ERC Entho-Rhynal Cortex, Grid cells
@@ -109,11 +119,16 @@ One cell of each group is active on one location of the room.<br>
 The room is covered by constellations of one cell from each group.<br>
 Place cells can even integrate other info, such as weather or social or mental conditions.<br>
 
-## Thalamus
-
+### Thalamus
 - Direct Pathway: Go
 - Indirect pathway: NoGo
 
-## Thalamo-Cortical loop
+### Thalamo-Cortical loop
+Brain implement computations via cooperation of Thalamus, NC and BG.<br>
+Using the data storage feature of L6-Thal connection, you can imagine NC az an excell sheet.<br>
+The excell cells are the cortical columns, and calculations are the interconnections among them.<br>
+The BG helsp selecting the calculaton with the most promising result.
 
+### Corpus callosum
+It connects the similar organs of the left and right hemisphere of the brain.
 
