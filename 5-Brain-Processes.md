@@ -1,9 +1,19 @@
 ## Brain locations of Psychological functions 
 
-- sensory processing and semantic knowledge is stored in PC (posterior cortex)
-- episodic memory is in HC (hippocampus)
-- working memory and executive function is in the FC (frontal cortex) and BG (basal ganglia)
-- reward processing and motivational systems (from the medial frontal cortex down to the brain stem)
+- Sensory processing and semantic knowledge is stored in PC (posterior cortex)
+- Episodic memory is in HC (hippocampus)
+- Working memory and executive function is in the FC (frontal cortex) and BG (basal ganglia)
+- Reward processing and motivational systems (from the medial frontal cortex down to the brain stem)
+
+## Brain Waves
+
+|Wave|Hz|Function|
+|--|--|--|
+|Delta|1|Slow wave sleep|
+|Theta|5|Learning, memory, spatial navigation|
+|Alpha|10|Network coordination and communication. Dominates modules not in use|
+|Beta|15|Active concentration|
+|Gamma|40|Working Memory, Attention|
 
 ## Module specific representation
 
@@ -43,15 +53,5 @@ In this mode, each cortical column has 3 group of layers.
 - The L5,L6 layers represents the ongoing action while it is not completed or failed.
 - The L5 even drives motors or next columns.
 - The L6 feeds back to the Thalamus to implement state machine.
-
-## Brain Waves
-
-|Wave|Hz|Function|
-|--|--|--|
-|Delta|1|Slow wave sleep|
-|Theta|5|Learning, memory, spatial navigation|
-|Alpha|10||
-|Beta|15|Active concentration|
-|Gamma|40|Working Memory, Attention|
 
 
