@@ -44,6 +44,9 @@ The name of many organs originate from early dissections, and mirrors the shape 
 |Brain stem|BS|Fundamental brain control and connection to body|
 |Hypothalamus|HT|Day-night cycle, arousal, hearth rate, hormones|
 
+![Overview image from Wiki](https://en.wikipedia.org/wiki/File:Blausen_0102_Brain_Motor%26Sensory_(flipped).png)
+
+
 ## Neocortex
 The neocortex has a size of a napkin unfolded. It contains regions of different responsibilities corresponding to the Lobe it resides.
 
