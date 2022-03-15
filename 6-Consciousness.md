@@ -7,7 +7,8 @@ Conscious content is calculated by the neural organs.
 
 It contains an internal representation or anticipation of the coming state of the scene.<br>
 The [Dynamic Core and the Global Workspace Theory](https://www.frontiersin.org/articles/10.3389/fpsyg.2011.00004/full) try to model the creation of this content in the Neocortex.<br>
-Not every neuron participate in the conscious content. The Cerebellum has twice as many neurons as the Cerebrum, but none of its cells ever part of the conscious content. It is dynamically changing which Cerebrum neurons participate in it per moment.
+Not every neuron participate in the conscious content. The Cerebellum has twice as many neurons as the Cerebrum, but none of its cells ever part of the conscious content. People can be conscious without the Cerebellum.<br> 
+It is dynamically changing which Cerebrum neurons participate in it per moment.
 
 ## Subjective Experience
 
