@@ -23,9 +23,10 @@ If distal dendrites prepared the cell for bursting, then for the direct input th
 
 ## Neuron cell types
 Different cell types has different responsibilities.
-- Pyramid: Has long and strong axon to send signals far.
-- Stellar: Local quick cheap processing.
-- Glial: Supporting neuron stability.
+
+|Pyramid|Has long and strong axon to send signals far|
+|Stellar|Local quick cheap processing|
+|Glial|Supporting neuron stability|
 
 ## Calculation in dendrites
 - Dendrite tree branches can collect information and the junctions can perform AND or OR operations.<br>
