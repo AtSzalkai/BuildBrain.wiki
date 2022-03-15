@@ -7,7 +7,7 @@
 
 ## Module specific representation
 
-Based on [puplicatons of Randall C. O'Reiley](https://www.colorado.edu/faculty/oreilly/publications)
+Based on [publications of Randall C. O'Reiley](https://www.colorado.edu/faculty/oreilly/publications)
 Different brain modules uses different representations.<br>
 PC and FC uses the same Cortical Column - Thalamic loop.<br>
 
@@ -28,19 +28,22 @@ Brain calculations are based on actions and detected results of actions as propo
 ## Call tree theory
 Details about [Call tree theory](https://www.ruf.rice.edu/~lngbrain/Farh/col.html)<br>
 
-Each cortical column has 3 group of layers.
-L1,2,3 represents the goal
-L4 is the input from Thalamus.
-L5,6 stores the latent action.
+In this mode, each cortical column has 3 group of layers.
 
-The task arrives to the L1,2,3 of some columns. It spreads to the others.
-From the environment, via the Thalamus, the different part of the current state arrives to the L4 of columns.
-If the task in L1,2,3 can well handle the input, then the column becomes active, and the work starts.
-The L5,6 layers represents the ongoing action while it is not completed or failed.
-The L5 even drives motors or next columns.
-The L6 feeds back to the Thalamus to implement state machine.
+|Group|Function|
+|--|--|
+|L1,L2,L3|Represents the goal|
+|L4|Input from Thalamus|
+|L5,L6|Stores the latent action|
 
-How do the detect and motor roles spread among the columns: ?
+- The task arrives to the L1,2,3 of some columns. 
+- It spreads to the other columns.
+- From the environment, via the Thalamus, the different part of the current state arrives to the L4 of the columns.
+- If the task in L1,L2,L3 can well handle the input, then the column becomes active, and the work starts.
+- The L5,L6 layers represents the ongoing action while it is not completed or failed.
+- The L5 even drives motors or next columns.
+- The L6 feeds back to the Thalamus to implement state machine.
 
---------------------------------
-[Brain rythms]
+## Brain rhythms
+
+
