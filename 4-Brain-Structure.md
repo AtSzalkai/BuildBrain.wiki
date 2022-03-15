@@ -100,12 +100,15 @@ The intelligence leap of mankind can be connected to the immediate increasing nu
 
 ### Cortical column layers
 Layers from top to deep:
-- L1: far-range cross-connection to other cortical columns.
-- L2: medium-range cross-connection to other cortical columns. 
-- L3: near-reange cross-connection to other cortical columns. 
-- L4: input from Thalamus-the-relay.
-- L5: BG loop and chain to next cortical columns. 
-- L6: Thalamic recurrent loop if this cortical column.
+
+|Layer|Function|
+|--|--|
+|L1|Far-range cross-connection to other cortical columns|
+|L2|Medium-range cross-connection to other cortical columns|
+|L3|Near-reange cross-connection to other cortical columns|
+|L4|Input from Thalamus-the-relay|
+|L5|BG loop and chain to next cortical columns|
+|L6|Thalamic recurrent loop if this cortical column|
 
 ## Subcortical organs
 These organs lay under the Neocortex, and form more ancient organs, including the [Limbic system](https://en.wikipedia.org/wiki/Limbic_system) system.
