@@ -26,20 +26,23 @@ Each hemisphere has more Lobes:
 
 |Hemisphere|Function|
 |--|--|
-|Optic: for visual processing|
-|[Temporal](https://en.wikipedia.org/wiki/Temporal_lobe)|for hearing and visual-audio integration|
-|Lateral| for multi modal integration of inputs|
-|Frontal| for action execution|
+|Optic|Visual processing|
+|[Temporal](https://en.wikipedia.org/wiki/Temporal_lobe)|Hearing and visual-audio integration|
+|Lateral|Multi modal integration of detects, store current scene|
+|Frontal|Action planning and execution|
 
 ## Important Brain organs
 The name of many organs originate from early dissections, and mirrors the shape similarity of the organ to known a object.
-- Neocortex (NC): thinking
-- Thalamus (Thal): relay station from detectors to NC or between NC cortical columns.
-- BasalGanglia (BG): select among competing actions.
-- HippoCampus (HC): episodic memory, world map, internal recorder.
-- EntoRhinal cortex: location tracking with grid, boundary cells.
-- Brain stem: fundamental brain control and connection to body.
-- Hypothalamus: day-night cycle, arousal, hearth rate, hormones.
+
+|Organ|Abbreviation|Function|
+|--|--|--|
+|Neocortex|NC|Thinking|
+|Thalamus|Thal|Relay station from detectors to NC or between NC cortical columns|
+|BasalGanglia|BG|Select among competing actions|
+|HippoCampus|HC|Episodic memory, world map, internal recorder|
+|EntoRhinal cortex|ERC|Location tracking with grid, boundary cells|
+|Brain stem|BS|Fundamental brain control and connection to body|
+|Hypothalamus|HT|Day-night cycle, arousal, hearth rate, hormones|
 
 ## Neocortex
 The neocortex has a size of a napkin unfolded. It contains regions of different responsibilities:
