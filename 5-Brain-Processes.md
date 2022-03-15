@@ -15,7 +15,7 @@ PC and FC uses the same Cortical Column - Thalamic loop.<br>
 |--|--|
 |PC|Semantic knowledge accumulated over time overlapping, distributed, embedded in modality spec areas|
 |HC|Distributed, sparse, separated, 1 unit active at a time: the conjunction of all active features|
-|FC|Uses isolated, combinational representation, each feature is separate active unit recurrent, self maintain|
+|FC|Uses isolated, combinational representation.<br> Each feature is separate active unit.<br> The recurrent connection it maintain the data|
 
 ## Bayesian inference
 
