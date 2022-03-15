@@ -1,14 +1,19 @@
-## Content
+## Conscious Process
 
 The mind is what the brain does. The consciousness is not a thing but a process. 
 Conscious content is calculated by the neural organs. 
+
+## Conscious Content
+
 It contains an internal representation of the scene.<br>
 The [Dynamic Core and the Global Workspace Theory](https://www.frontiersin.org/articles/10.3389/fpsyg.2011.00004/full) try to model the creation of this content in the Neocortex.<br>
-Still being debated how this content is subjectively experienced.<br>
+Not every neuron participate in the conscious content. The Cerebellum has twice as many neurons as the Cerebrum, but none of its cells ever part of the conscious content. It is dynamically changing which Cerebrum neurons participate in it per moment.
+
+## Subjective Experience
+
+Still being debated how conscious content is subjectively experienced.<br>
 One approach is the Controlled hallucination as proposed by [Anil Seth](https://www.amazon.com/Being-You-New-Science-Consciousness/dp/1524742872)<br>
 They try to break down the conscious process into components, and explain the components one by one.<br>
-
-Not every neuron participate in the conscious content. The Cerebellum has twice as many neurons as the Cerebrum, but none of its cells ever part of the conscious content. It is dynamically changing which Cerebrum neurons participate in it per moment.
 
 ## Awareness
 
