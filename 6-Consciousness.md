@@ -1,12 +1,14 @@
 ## Content
 
-The consciousness is not a thing but a process.
-Conscious content is calculated by the neural networks. 
+The mind is what the brain does. The consciousness is not a thing but a process. 
+Conscious content is calculated by the neural organs. 
 It contains an internal representation of the scene.<br>
 The [Dynamic Core and the Global Workspace Theory](https://www.frontiersin.org/articles/10.3389/fpsyg.2011.00004/full) try to model the creation of this content in the Neocortex.<br>
 Still being debated how this content is subjectively experienced.<br>
 One approach is the Controlled hallucination as proposed by [Anil Seth](https://www.amazon.com/Being-You-New-Science-Consciousness/dp/1524742872)<br>
-They try to break down the conscious process into components, and explain the components one by one.
+They try to break down the conscious process into components, and explain the components one by one.<br>
+
+Not every neuron participate in the conscious content. The Cerebellum has twice as many neurons as the Cerebrum, but none of its cells ever part of the conscious content. It is dynamically changing which Cerebrum neurons participate in it per moment.
 
 ## Awareness
 
@@ -20,15 +22,19 @@ Increasing levels of awareness:
 
 ## Phenomena
 
-The subjective experience of the content of the consciousness
+It is the subjective experience of the content of the consciousness. I can have objective information about the content of your brain, and mine too, but I have a subjective experience of the content of mine as well.
+
+## Qualia
+
+It is the experience of a property like redness or warmth. Single qualia is not experienced alone, but as a part of a unitary and integrated conscious scene.
 
 ## Consciousness Experience (CE)
 
 CE is not needed for a successful agent.<br>
 
-Material does not understand the concept of information.<br>
-Information emerges from layout of material.<br>
-Processing is blind automatic expression of physical rules.<br>
+Physical world does not understand the concept of information.<br>
+Information emerges from layout of the mater and energy.<br>
+The processing is blind automatic expression of physical rules.<br>
 Specific set of multi-stable material exposed to the physical rules can form information system.<br>
 
 Brain is set of such multi-stable material:<br>
