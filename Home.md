@@ -9,5 +9,7 @@ About most of the topics you can study more details following the links.<br>
 You can access the numbered chapters at right ->
 
 If you found useful information here, and you would like to support this work,<br>
-you can donate me any small amount via PayPal : atszalkai@gmail.com
+you can write me or donate me any small amount via PayPal : atszalkai@gmail.com
+Or find me on [Facebook](https://www.facebook.com/attila.szalkai.16)
+
 
