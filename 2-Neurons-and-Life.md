@@ -22,7 +22,7 @@ There are differences between 2 kind of dendrites:
 If distal dendrites prepared the cell for bursting, then for the direct input the cell can bursts sooner than the others, and inhibit the other cells.
 
 ## Neuron cell types
-Different cell types has different responsibilities.
+Different cell types has different responsibilities. From this long list you can see how many different type of neurons nature found useful.
 
 |  |  |
 |--|--|
