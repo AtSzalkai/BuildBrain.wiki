@@ -44,6 +44,14 @@ In this mode, each cortical column has 3 group of layers.
 - The L5 even drives motors or next columns.
 - The L6 feeds back to the Thalamus to implement state machine.
 
-## Brain rhythms
+## Brain Waves
+
+|Wave|Hz|Function|
+|--|--|--|
+|Delta|1|Slow wave sleep|
+|Theta|5|Learning, memory, spatial navigation|
+|Alpha|10||
+|Beta|15|Active concentration|
+|Gamma|40|Working Memory, Attention|
 
 
