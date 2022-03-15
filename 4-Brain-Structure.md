@@ -44,8 +44,8 @@ The name of many organs originate from early dissections, and mirrors the shape 
 |Brain stem|BS|Fundamental brain control and connection to body|
 |Hypothalamus|HT|Day-night cycle, arousal, hearth rate, hormones|
 
-Overview image from Wiki:
-![](https://upload.wikimedia.org/wikipedia/commons/b/bb/Blausen_0102_Brain_Motor%26Sensory_%28flipped%29.png)
+Overview image from [Wiki Brain page](https://en.wikipedia.org/wiki/Human_brain)
+![](https://upload.wikimedia.org/wikipedia/commons/a/aa/1604_Types_of_Cortical_Areas-02.jpg)
 
 
 ## Neocortex
