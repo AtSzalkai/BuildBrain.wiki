@@ -3,12 +3,15 @@ We don't review each published biological details, just some core facts which ar
 ## Locations in the brain
 
 The academic literature uses the following location names originating from Latin:
-- Lateral: at side.
-- Parietal: at side wall.
-- Frontal: at forehead
-- Ventral: at front-down.
-- Dorsal: at back-up.
-- Orbital: at center.
+
+|Name|At|
+|--|--|
+|Lateral|side|
+|Parietal|side wall|
+|Frontal|forehead|
+|Ventral|front-down|
+|Dorsal|back-up|
+|Orbital|center|
 
 These tags can be combined just as north-west.
 
