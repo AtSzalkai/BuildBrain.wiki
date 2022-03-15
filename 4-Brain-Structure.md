@@ -22,11 +22,15 @@ It consists of 2 hemispheres with slightly different responsibilities.
 - Left:  Interpret, explain, speak, understand, fabricate history.
 - Right: Present, Stick to world.
 
-Each hemisphere contains a half of the Cerebellum and the Lobes of the Cerebrum:
+Each hemisphere contains a half of the Cerebellum and the Lobes of the Cerebrum.
 
-The Cerebellum fine tunes the movement, the momentum and the dynamic balance of the body.
+## Cerebellum
+
+It fine tunes the movement, the momentum and the dynamic balance of the body.
 It has a lot small neural groups to handle many slightly different movement states separately.
 People can live without Cerebellum.
+
+## Lobes of Cerebrum
 
 |Lobe|Function|
 |--|--|
