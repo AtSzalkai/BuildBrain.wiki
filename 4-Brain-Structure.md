@@ -23,10 +23,13 @@ It consists of 2 hemispheres with slightly different responsibilities.
 - Right: Present, Stick to world.
 
 Each hemisphere has more Lobes:
-- Optic: for visual processing
-- [Temporal](https://en.wikipedia.org/wiki/Temporal_lobe): for hearing and visual-audio integration
-- Lateral: for multi modal integration of inputs
-- Frontal: for action execution.
+
+|Hemisphere|Function|
+|--|--|
+|Optic: for visual processing|
+|[Temporal](https://en.wikipedia.org/wiki/Temporal_lobe)|for hearing and visual-audio integration|
+|Lateral| for multi modal integration of inputs|
+|Frontal| for action execution|
 
 ## Important Brain organs
 The name of many organs originate from early dissections, and mirrors the shape similarity of the organ to known a object.
