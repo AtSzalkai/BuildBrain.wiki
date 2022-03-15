@@ -1,7 +1,8 @@
 ## Content
 
 Conscious content is calculated by the neural networks.
-It contains an internal representation of the scene.
+It contains an internal representation of the scene.<br>
+The [Dynamic Core and the Global Workspace Theory](https://www.frontiersin.org/articles/10.3389/fpsyg.2011.00004/full) try to model the creation of this content in the Neocortex.
 The content is subjectively experienced.<br>
 It is a controlled hallucination as proposed by [Anil Seth](https://www.amazon.com/Being-You-New-Science-Consciousness/dp/1524742872)
 
