@@ -6,6 +6,7 @@
 - Reward processing and motivational systems (from the medial frontal cortex down to the brain stem)
 
 ## Brain Waves
+Brain uses different frequencies for specific tasks. Higher frequencies for module local calculations, and slower ones in communication between remote modules.
 
 |Wave|Hz|Function|
 |--|--|--|
