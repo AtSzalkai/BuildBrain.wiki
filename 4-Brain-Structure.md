@@ -1,4 +1,4 @@
-We don't review each published biological details, just some core facts which are relevant to a functional model. <br>
+We don't review each published biological detail, just mention the key roles which are relevant to our functional model. <br>
 
 ## Locations in the brain
 
