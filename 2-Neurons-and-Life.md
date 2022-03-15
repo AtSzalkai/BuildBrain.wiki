@@ -24,6 +24,7 @@ If distal dendrites prepared the cell for bursting, then for the direct input th
 ## Neuron cell types
 Different cell types has different responsibilities.
 
+|  |   |
 |-------|----------|
 |Pyramid|Has long and strong axon to send signals far|
 |Stellar|Local quick cheap processing|
