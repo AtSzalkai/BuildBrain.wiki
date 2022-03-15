@@ -16,6 +16,14 @@ Still being debated how conscious content is subjectively experienced.<br>
 One approach is the Controlled hallucination as proposed by [Anil Seth](https://www.amazon.com/Being-You-New-Science-Consciousness/dp/1524742872)<br>
 They try to break down the conscious process into components, and explain the components one by one.<br>
 
+## Phenomena
+
+It is the subjective experience of the content of the consciousness. I can have objective information about the content of your brain, and mine too, but I have a subjective experience of the content of mine as well.
+
+## Qualia
+
+It is the experience of a property like redness or warmth. Single qualia is not experienced alone, but as a part of a unitary and integrated conscious scene.
+
 ## Awareness
 
 Increasing levels of awareness:
@@ -25,14 +33,6 @@ Increasing levels of awareness:
 - Sleepy awake
 - Awake
 - Ecstasy
-
-## Phenomena
-
-It is the subjective experience of the content of the consciousness. I can have objective information about the content of your brain, and mine too, but I have a subjective experience of the content of mine as well.
-
-## Qualia
-
-It is the experience of a property like redness or warmth. Single qualia is not experienced alone, but as a part of a unitary and integrated conscious scene.
 
 ## Consciousness Experience (CE)
 
