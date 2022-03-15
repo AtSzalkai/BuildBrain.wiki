@@ -59,19 +59,26 @@ It is important, because similar functions shall be implemented in the functiona
 
 ### Visual modules
 
-- V1, V2, V4 modules: Visual abstraction pipelines
-- IT: object recognition
-- MT: movement recognition
-- FFE: face and similar object differentiation
+|Module|Function|
+|--|--|
+|V1, V2, V4|Visual abstraction pipelines|
+|IT|Object recognition|
+|MT|Movement recognition|
+|FFE|Face and similar object differentiation|
 
 ### Audio modules
 
-- A1..A4 modules: Audio abstraction pipelines, utilizing timed processing.
+|Module|Function|
+|--|--|
+|A1..A4|Audio abstraction pipelines, utilizing timed processing|
 
 ### Motor modules
-- Motor Cortex: has pyramid cells with meters long axons to the muscles.
-- PreMotor Cortex: higher level motor coordination.
-- Suplementary Motor Cortex: motor planning extensions of actions.
+
+|Cortex|Function|
+|--|--|
+|Motor|Has pyramid cells with meters long axons to the muscles|
+|PreMotor|Higher level motor coordination|
+|Suplementary|Motor planning extensions of actions|
 
 ### DLPFC: Dorso-Lateral Prefrontal Cortex
 - As frontal, it is about actions.
