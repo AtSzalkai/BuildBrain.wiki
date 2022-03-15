@@ -29,6 +29,16 @@ Different cell types has different responsibilities.
 |Pyramid|Has long and strong axon to send signals far|
 |Stellar|Local quick cheap processing|
 |Glial|Supporting neuron stability|
+|Basket|Interneurons that form a dense plexus of terminals around the soma of target cells, found in the cortex and cerebellum
+|Betz|Large motor neurons|
+|Lugaro|Interneurons of the cerebellum|
+|Medium spiny|Most neurons in the corpus striatum|
+|Purkinje|Huge neurons in the cerebellum, a type of Golgi I multipolar neuron|
+|Renshaw|With both ends linked to alpha motor neurons|
+|Unipolar brush|Interneurons with unique dendrite ending in a brush-like tuft|
+|Granule|A type of Golgi II neuron|
+|Anterior horn|Motoneurons located in the spinal cord|
+|Spindle|Interneurons that connect widely separated areas of the brain. Large cell, long range communication in large brains, fast information processing and transfer along highly specific projections, evolved in relation to emerging social behaviors|
 
 ## Calculation in dendrites
 - Dendrite tree branches can collect information and the junctions can perform AND or OR operations.<br>
