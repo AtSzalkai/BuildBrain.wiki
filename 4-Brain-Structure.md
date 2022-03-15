@@ -130,9 +130,12 @@ Its grid cells binds location to the NC episode
 
 ### Hipocampus
 It is responsible for instantly storing new episodes. It is strongly connected to ERC.
-- DG:  learn common part of episodes, and separates patterns for CA3
-- CA3: auto associator, learn and auto complete unique part of episodes
-- CA1: decode a completed episode for NC
+
+|Module|Function|
+|--|--|
+|DG|Gets the input from ERC. Learn common part of the episodes, and separates patterns for CA3|
+|CA3|Auto-associator, learn and auto complete unique part of episodes|
+|CA1|Decode a completed episode for NC|
 
 ### Hipocampus and Place cells
 ERC Grid cells are the input to place cells.<br>
