@@ -41,8 +41,19 @@ Bayesian Theory helps selecting which event H is the most probable cause of the 
 ## Inside-out
 
 Brain calculations are based on actions and detected results of actions as proposed by the [book of Buzsaki](https://www.amazon.com/Brain-Inside-Out-Gy-C3-B6rgy-Buzs-C3-A1ki-ebook-dp-B07QMY6MQ9/dp/B07QMY6MQ9/ref=mt_other?_encoding=UTF8&me=&qid=)
+The earliest task of neurons was initiating movements by activating muscles.
+In more advanced agents the movement respects sensory data, but it is only second in the line.
+In the sensory stream there are twice as many axons from top downward to sensors than bottom up from sensors to abstract areas.
+This means that the brain 
+* predict what it will detect
+* then compare the detect with the prediction
+* calculate error (or surprise) level
+* update the predictor network proportionally to the error
 
 ## Active Inference
+
+The brain takes into account the rotation and movement of its sensors, when predicting the next detect.
+Sometimes it shifts the internal image with the level of head rotation.
 
 ## Call tree theory
 Details about [Call tree theory](https://www.ruf.rice.edu/~lngbrain/Farh/col.html)<br>
