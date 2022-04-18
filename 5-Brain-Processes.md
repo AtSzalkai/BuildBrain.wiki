@@ -28,7 +28,15 @@ PC and FC uses the same Cortical Column - Thalamic loop.<br>
 |HC|Distributed, sparse, separated, 1 unit active at a time: the conjunction of all active features|
 |FC|Uses isolated, combinational representation.<br> Each feature is separate active unit.<br> The recurrent connection it maintain the data|
 
-## Bayesian inference
+## Bayesian Inference
+
+Bayesian Theory helps selecting which H event is the most probable cause of the D detect.
+* P(H) is probability of event H.
+* P(H|D) connects 2 events: is conditional probability of event H, given event D is sure.
+* P(H|D) is the Posterior:  probability of H hypothesis given the data D: if D sure how sure is H. 
+* P(D|H) is the Likelihood: probability of Data given Hypothesis: H happened, how surely D is detected.
+* P(H|D) = P(D|H)P(H)/P(D) : how sure H happened if D is detected.
+* After detecting D, the algorithm loops and finds the most probable H external event.
 
 ## Inside-out
 
