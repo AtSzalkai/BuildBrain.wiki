@@ -30,13 +30,14 @@ PC and FC uses the same Cortical Column - Thalamic loop.<br>
 
 ## Bayesian Inference
 
-Bayesian Theory helps selecting which H event is the most probable cause of the D detect.
-* P(H) is probability of event H.
-* P(H|D) connects 2 events: is conditional probability of event H, given event D is sure.
-* P(H|D) is the Posterior:  probability of H hypothesis given the data D: if D sure how sure is H. 
+The detection system is noisy and ambivalent. The agent must find out what is the most probable cause of its detection.<br>
+Bayesian Theory helps selecting which event H is the most probable cause of the detect D.
+* P(H) means probability of event H.
+* P(H|D) connects 2 events: it means conditional probability of event H, given event D is sure.<br>
+* Here, it is also the Posterior probability of H hypothesis given the data D: if D sure how sure is H. 
 * P(D|H) is the Likelihood: probability of Data given Hypothesis: H happened, how surely D is detected.
-* P(H|D) = P(D|H)P(H)/P(D) : how sure H happened if D is detected.
-* After detecting D, the algorithm loops and finds the most probable H external event.
+* P(H|D) = P(D|H)*P(H)/P(D) is the formula if we know how surely H causes D; then detecting D how sure was H the cause. 
+* This way, after detecting D, an algorithm can loop through H external events, and find the most probable one.
 
 ## Inside-out
 
