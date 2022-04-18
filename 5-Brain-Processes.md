@@ -55,4 +55,11 @@ In this mode, each cortical column has 3 group of layers.
 - The L5 even drives motors or next columns.
 - The L6 feeds back to the Thalamus to implement state machine.
 
+## Function of the Thalamo-Cortical loop
+
+The Thalamo-Cortical-BasalGanglia system is Virtual Machine which is running Natural Intelligence engine:
+- Cortical L6 layer loop provides permanent registers
+- Each cortical layer performs calculations using association maps.
+- L5 layers binds dynamically output of modules to inputs of other modules, implementing a calculation pipe.
+- Basal Ganglia selects the winner assumptions.
 
