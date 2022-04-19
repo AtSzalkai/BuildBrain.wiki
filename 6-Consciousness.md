@@ -1,7 +1,10 @@
 ## Conscious Process
 
 The mind is what the brain does. The consciousness is not a thing but a process. 
-Conscious content is calculated by the neural organs. 
+Conscious content is calculated by the neural organs.<br>
+The consciousness is not equivalent to intelligence. Instead they are independent properties of an agent.<br>
+Intelligence is about being smart, like some programs as well.<br>
+Consciousness is about staying alive, like some snails as well.   
 
 ## Conscious Content
 
