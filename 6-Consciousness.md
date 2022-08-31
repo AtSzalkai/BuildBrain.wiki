@@ -25,7 +25,7 @@ It is the subjective experience of the content of the consciousness. I can have 
 
 ## Qualia
 
-It is the experience of a property like redness or warmth. Single qualia is not experienced alone, but as a part of a unitary and integrated conscious scene.
+The bits of the phenomenal scene are the qualia. It is the experience of a property like redness, sweetness, pain or warmth. Single qualia is not experienced alone, but as a part of a unitary and integrated conscious scene.
 
 ## Awareness
 
