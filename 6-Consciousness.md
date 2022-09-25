@@ -2,8 +2,8 @@ Consciousness is a physical process, our type of it requires special computing n
 
 There are at least 2 kinds of qualities. (Details: https://www.youtube.com/watch?v=1SL-j1XoDm)
 - The primary qualities do not require observer. Just as the existence of the stars and planets.
-- The secondary qualityes reuires an observer, like the colors, which are generated from physical spectral distributions.
-Consciousness is such a secondary quality.
+- The secondary qualityes are fabrications of our senses, thus reuires an observer, like colors, which are generated from physical spectral distributions.
+Consciousness is such a fabricated quality.
 
 ## Conscious Process
 
