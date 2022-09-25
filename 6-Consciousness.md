@@ -1,6 +1,7 @@
-Consciousness is a physical process, our type of it requires special computing nodes like neurons, and special recurring connections among them. Similarly a star is a very special process with special components and structure.<br>
+Consciousness is a physical process, our type requires special construct: computing neurons, and recurring connections.<br> 
+A star is also a special construct with special components, structure and effect.<br>
 
-There are at least 2 kinds of qualities. (Details: https://www.youtube.com/watch?v=1SL-j1XoDm)
+There are more kinds of qualities. (See https://www.youtube.com/watch?v=1SL-j1XoDm)
 - The primary qualities do not require observer. Just as the existence of the stars and planets.
 - The secondary qualityes are fabrications of our senses, thus reuires an observer, like colors, which are generated from physical spectral distributions.
 Consciousness is such a fabricated quality.
