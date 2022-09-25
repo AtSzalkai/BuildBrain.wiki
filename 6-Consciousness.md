@@ -1,3 +1,10 @@
+Consciousness is a physical process, our type of it requires special computing nodes like neurons, and special recurring connections among them. Similarly a star is a very special process with special components and structure.<br>
+
+There are at least 2 kinds of reality.
+- The objective relaity does not require observer. Just as the existence of the stars and planets.
+- The detected reality reuires an observer, like the colors, which are generated from physical spectral distributions.
+Consciousness is such a detected reality.
+
 ## Conscious Process
 
 The mind is what the brain does. The consciousness is not a thing but a process. 
