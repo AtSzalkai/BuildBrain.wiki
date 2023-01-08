@@ -65,15 +65,15 @@ A specific cooperation between the neurons is necessary for CE to rise.<br>
 
 Some parts of NC works unconsciously.<br>
 NC has visual, audio, somato, tactile, propioceptive detector areas.<br>
-These parts votes for alternative interpretation of the detected object.<br>
-These alternatives are agreed between the modules in an attraktor method.<br>
-The best supported agreement inhibits the others, and just that enters the CE in Parietal lobe associative area.<br>
+These modules votes for alternative interpretations of the object being detected.<br>
+The alternatives are debated between the modules, forming an attractor.<br>
+The best supported agreement inhibits the others, and just that interpretation enters the CE in Parietal lobe associative area.<br>
 
 PFC learns, sustains and updates the current unified interpretation of the world.<br>
 Motor actions are executed using this information: where to step or bend or grab.<br>
 These steps would work even without CE; The conscious experience is not needed. <br>
 CE looks to be a byproduct, because evolution somehow could not work out an alternative. <br>
 
-However, the neurons which takes part in the CE, do not differ in anatomy from those which never participates in CE.
+However, the neurons which take part in the CE, do not differ in anatomy from those which never participates in CE.
 Therefore, they do not implement specific physical effect. This fact supports the statement that for the CE only the calculation method counts, not the substrate.
 
