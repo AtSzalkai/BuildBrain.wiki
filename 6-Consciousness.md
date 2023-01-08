@@ -17,7 +17,7 @@ Consciousness is about staying alive, like some snails as well.
 ## Conscious Content
 
 It contains an internal representation or anticipation of the coming state of the scene.<br>
-The [Dynamic Core and the Global Workspace Theory](https://www.frontiersin.org/articles/10.3389/fpsyg.2011.00004/full) try to model the creation of this content in the Neocortex.<br>
+The [Dynamic Core and the Global Workspace Theory](https://www.frontiersin.org/articles/10.3389/fpsyg.2011.00004/full) try to model the creation of this content in the Neocortex(NC).<br>
 Not every neuron participate in the conscious content. The Cerebellum has twice as many neurons as the Cerebrum, but none of its cells ever part of the conscious content. People can be conscious without the Cerebellum.<br> 
 It is dynamically changing which Cerebrum neurons participate in it per moment.
 
@@ -63,7 +63,7 @@ However, neural activation itself is not enough to rise CE.<br>
 The activation of some brain areas are not part of the CE.<br>
 A specific cooperation between the neurons is necessary for CE to rise.<br>
 
-Some parts of Neocortex works unconsciously.<br>
+Some parts of NC works unconsciously.<br>
 NC has visual, audio, somato, tactile, propioceptive detector areas.<br>
 These parts votes for alternative interpretation of the detected object.<br>
 These alternatives are agreed between the modules in an attraktor method.<br>
@@ -71,15 +71,9 @@ The best supported agreement inhibits the others, and just that enters the CE in
 
 PFC learns, sustains and updates the current unified interpretation of the world.<br>
 Motor actions are executed using this information: where to step or bend or grab.<br>
+These steps would work even without CE; The conscious experience is not needed. <br>
+CE looks to be a byproduct, because evolution somehow could not work out an alternative. <br>
 
-These steps would work even without CE.<br>
-The conscious experience is not needed. <br>
-It must be a byproduct, because evolution somehow could not work out alternative. <br>
-
-What can this specific cooperation be?<br>
-Assume brain state is S1, next state is S2.<br>
-New S2 state is function of S1 state, like a Markov machine: S2 = Phi(S1).<br>
-
-As the material in any static state does nothing, the physic creates S2.<br>
-Is it the change itself that generates the CE?<br>
+However, the neurons which takes part in the CE, do not differ in anatomy from those which never participates in CE.
+Therefore, they do not implement specific physical effect. This fact supports the statement that for the CE only the calculation method counts, not the substrate.
 
