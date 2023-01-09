@@ -16,10 +16,10 @@ Consciousness is about staying alive, like some snails as well.
 
 ## Conscious Content
 
-It contains an internal representation or anticipation of the coming state of the scene.<br>
-The [Dynamic Core and the Global Workspace Theory](https://www.frontiersin.org/articles/10.3389/fpsyg.2011.00004/full) try to model the creation of this content in the Neocortex(NC).<br>
-Not every neuron participate in the conscious content. The Cerebellum has twice as many neurons as the Cerebrum, but none of its cells ever part of the conscious content. People can be conscious without the Cerebellum.<br> 
-It is dynamically changing which Cerebrum neurons participate in it per moment.
+The conscious content contains an internal representation and anticipation of the coming state of the scene.<br>
+E.g. the [Dynamic Core and the Global Workspace Theory](https://www.frontiersin.org/articles/10.3389/fpsyg.2011.00004/full) models the creation of this content in the Neocortex(NC).<br>
+However, not every neuron participate in the conscious content. E.g. the Cerebellum has twice as many neurons as the Cerebrum, but none of its neurons are ever part of the representation of the conscious content. Even, people can be conscious without having Cerebellum.<br> 
+It is dynamically changing which Cerebrum neurons participate per moment.
 
 ## Subjective Experience
 
