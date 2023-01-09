@@ -34,9 +34,9 @@ The consciousness is not equivalent to intelligence. Instead they are independen
 The conscious content contains an internal representation and anticipation of the coming state of the scene.<br>
 E.g. the [Dynamic Core and the Global Workspace Theory](https://www.frontiersin.org/articles/10.3389/fpsyg.2011.00004/full) models the creation of this content in the Neocortex(NC). However, not every neuron participate in the conscious content. E.g. the Cerebellum has twice as many neurons as the Cerebrum, but none of its neurons are ever part of the representation of the conscious content. Even, people can be conscious without having Cerebellum. It is dynamically changing which Cerebrum neurons participate per moment.
 
-## Subjective Experience
+## Subjective Experience(SE)
 
-It differs from tha objective facts, and requires an observer agent. 
+SE differs from the objective facts, and requires an observer agent. 
 E.g. objectively the planet is spinning around without any observer. However, experiencing a beutifull sunset on the surface is a subjective experience.
 Still it is being debated how conscious content is subjectively experienced. One approach is the Controlled hallucination as proposed by [Anil Seth](https://www.amazon.com/Being-You-New-Science-Consciousness/dp/1524742872)
 Researchers try to break down the conscious process into components, and study the components separately.<br>
