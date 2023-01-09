@@ -77,3 +77,7 @@ CE looks to be a byproduct, because evolution somehow could not work out an alte
 However, the neurons which take part in the CE, do not differ in anatomy from those which never participates in CE.
 Therefore, they do not implement specific physical effect. This fact supports the statement that for the CE only the calculation method counts, not the substrate.
 
+## Books & Articles
+
+* [The Hidden Spring, A Journey to the Source of Consciousness](https://www.amazon.com/Hidden-Spring-Journey-Source-Consciousness-ebook/dp/B08FKPV1WR/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=&sr=)
+
