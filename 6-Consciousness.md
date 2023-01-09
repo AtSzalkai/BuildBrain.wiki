@@ -21,8 +21,7 @@ The level of consciousness is connected to the actual level of awareness. The le
 Building blocks of the physical world do not understand the concept of information. Information emerges from the structure of the particles.
 The information processing is just a blind automatic expression of physical rules. Specific set of multi-stable material exposed to the physical rules can form an information processing system.<br>
 
-Brain is just a composition of such multi-stable material: Neurons and synapses behaves specifically just because they are exposed to the physical rules.
-The set of active neurons represent the current state. The synapses perform the operation of taking the next state.
+Brain is just a composition of such multi-stable material blocks: neurons and synapses behave specifically just because their components are exposed to the physical rules. The activation states of neurons together represent the current state. The synapses perform the operation of taking the next state.
 
 ## Conscious Process
 
