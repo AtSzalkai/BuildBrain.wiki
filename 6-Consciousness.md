@@ -47,15 +47,13 @@ Increasing levels of awareness:
 
 ## Consciousness Experience (CE)
 
-CE is not needed for a successful agent.<br>
+CE is Agent's experience of the Conscious Content. However, it is not needed for a successful agent.<br>
 
-Physical world does not understand the concept of information.<br>
-Information emerges from layout of the mater and energy.<br>
-The processing is blind automatic expression of physical rules.<br>
-Specific set of multi-stable material exposed to the physical rules can form information system.<br>
+Building blocks of the physical world do not understand the concept of information. Information emerges from the structure of the particles.<br>
+The information processing is just a blind automatic expression of physical rules.<br>
+Specific set of multi-stable material exposed to the physical rules can form an information processing system.<br>
 
-Brain is set of such multi-stable material:<br>
-Neurons, and synapses among them exposed to physical rules.<br>
+Brain is just a composition of such multi-stable material: Neurons and synapses behaves specifically just because they are exposed to the physical rules.<br>
 The set of active neurons represent the current state.<br>
 The synapses perform the operation of taking the next state.<br>
 
