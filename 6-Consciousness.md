@@ -18,7 +18,7 @@ The level of consciousness is connected to the actual level of awareness. The le
 
 ## Information processing
 
-Building blocks of the physical world do not understand the concept of information. Information emerges from the structure of the particles.<br>
+Building blocks of the physical world do not understand the concept of information. Information emerges from the structure of the particles.
 The information processing is just a blind automatic expression of physical rules. Specific set of multi-stable material exposed to the physical rules can form an information processing system.<br>
 
 Brain is just a composition of such multi-stable material: Neurons and synapses behaves specifically just because they are exposed to the physical rules.
@@ -39,9 +39,10 @@ E.g. the [Dynamic Core and the Global Workspace Theory](https://www.frontiersin.
 Still being debated how conscious content is subjectively experienced. One approach is the Controlled hallucination as proposed by [Anil Seth](https://www.amazon.com/Being-You-New-Science-Consciousness/dp/1524742872)
 They try to break down the conscious process into components, and explain the components one by one.<br>
 
-## Phenomena
+## Phenomena: Subjective Experience
 
-It is the subjective experience of the content of the consciousness. I can have objective information about the content of your brain, and mine too, but I have a subjective experience of the content of mine as well.
+It is a subjective experience of any content. It is relative to an agent. E.g. objectively the planet is spinning around. Seeng a sunset is a subjective experience on the planet.
+I can have objective information about the content of your brain, and mine too, but I have a subjective experience of the content of mine as well. 
 
 ## Qualia
 
