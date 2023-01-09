@@ -19,21 +19,21 @@ The level of consciousness is connected to the actual level of awareness. The le
 ## Conscious Process
 
 The mind is what the brain does. The consciousness is not a thing but a process. 
-Conscious content is calculated by the neural organs.<br>
-The consciousness is not equivalent to intelligence. Instead they are independent properties of an agent.<br>
-Intelligence is about being smart, like some programs as well.<br>
+Conscious content is calculated by the neural organs.
+The consciousness is not equivalent to intelligence. Instead they are independent properties of an agent.
+Intelligence is about being smart, like some programs as well.
 Consciousness is about staying alive, like some snails as well.   
 
 ## Conscious Content
 
 The conscious content contains an internal representation and anticipation of the coming state of the scene.<br>
-E.g. the [Dynamic Core and the Global Workspace Theory](https://www.frontiersin.org/articles/10.3389/fpsyg.2011.00004/full) models the creation of this content in the Neocortex(NC).<br>
+E.g. the [Dynamic Core and the Global Workspace Theory](https://www.frontiersin.org/articles/10.3389/fpsyg.2011.00004/full) models the creation of this content in the Neocortex(NC).
 However, not every neuron participate in the conscious content. E.g. the Cerebellum has twice as many neurons as the Cerebrum, but none of its neurons are ever part of the representation of the conscious content. Even, people can be conscious without having Cerebellum.<br> 
 It is dynamically changing which Cerebrum neurons participate per moment.
 
 ## Subjective Experience
 
-Still being debated how conscious content is subjectively experienced.<br>
+Still being debated how conscious content is subjectively experienced.
 One approach is the Controlled hallucination as proposed by [Anil Seth](https://www.amazon.com/Being-You-New-Science-Consciousness/dp/1524742872)<br>
 They try to break down the conscious process into components, and explain the components one by one.<br>
 
@@ -45,21 +45,25 @@ It is the subjective experience of the content of the consciousness. I can have 
 
 The bits of the phenomenal scene are the qualia. It is the experience of a property like redness, sweetness, pain or warmth. Single qualia is not experienced alone, but as a part of a unitary and integrated conscious scene.
 
-## Consciousness Experience (CE)
-
-CE is Agent's experience of the Conscious Content. However, it is not needed for a successful agent.<br>
+## Information processing
 
 Building blocks of the physical world do not understand the concept of information. Information emerges from the structure of the particles.<br>
 The information processing is just a blind automatic expression of physical rules.
 Specific set of multi-stable material exposed to the physical rules can form an information processing system.<br>
 
 Brain is just a composition of such multi-stable material: Neurons and synapses behaves specifically just because they are exposed to the physical rules.
-The set of active neurons represent the current state.
-The synapses perform the operation of taking the next state.
+The set of active neurons represent the current state. The synapses perform the operation of taking the next state.
 
-However, neural activation itself is not enough to rise CE.
+## Consciousness Experience (CE)
+
+CE is Agent's experience of the Conscious Content. However, it looks to be not needed for a successful agent.
+Has CE any selective advantage?<br>
+
+CE must be part of the physical world. Why? The physical world is causally closed. No external thing can have affect on it. If CE was not physical, then it could not have affect on the agent's motor neurons, therefore it could not report about CE.<br>
+
+Neural activation itself is not enough to rise CE.
 The activation of some brain areas are not part of the CE.
-A specific cooperation between the neurons is necessary for CE to rise.<br>
+A specific cooperation or protocol between the neurons might be necessary for CE to rise.<br>
 
 Some parts of the NC works unconsciously. It has visual, audio, somato, tactile, propioceptive detector modules.
 - The modules assign to the currently detected object different probablities: being this or that. 
@@ -69,7 +73,7 @@ Some parts of the NC works unconsciously. It has visual, audio, somato, tactile,
 
 The Prefrontal cortex (PFC) learns, sustains and updates the current unified interpretation of the world.
 Motor actions are executed using this information: where to step or bend or grab.
-These steps would work even without CE; The conscious experience is not needed. 
+These steps would work even without CE; The CE is not needed to do the job.
 CE looks to be a byproduct, because evolution somehow could not work out an alternative. <br>
 
 However, the neurons which take part in the CE, do not differ in anatomy from those which never participates in CE.
