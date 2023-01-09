@@ -16,25 +16,27 @@ The level of consciousness is connected to the actual level of awareness. The le
 - Awake
 - Ecstasy
 
+## Information processing
+
+Building blocks of the physical world do not understand the concept of information. Information emerges from the structure of the particles.<br>
+The information processing is just a blind automatic expression of physical rules. Specific set of multi-stable material exposed to the physical rules can form an information processing system.<br>
+
+Brain is just a composition of such multi-stable material: Neurons and synapses behaves specifically just because they are exposed to the physical rules.
+The set of active neurons represent the current state. The synapses perform the operation of taking the next state.
+
 ## Conscious Process
 
-The mind is what the brain does. The consciousness is not a thing but a process. 
-Conscious content is calculated by the neural organs.
-The consciousness is not equivalent to intelligence. Instead they are independent properties of an agent.
-Intelligence is about being smart, like some programs as well.
-Consciousness is about staying alive, like some snails as well.   
+The mind is what the brain does. The consciousness is not a thing but a process.  Conscious content is calculated by the neural organs.
+The consciousness is not equivalent to intelligence. Instead they are independent properties of an agent. Intelligence is about being smart, like some programs as well. Consciousness is about staying alive, like some snails as well.   
 
 ## Conscious Content
 
 The conscious content contains an internal representation and anticipation of the coming state of the scene.<br>
-E.g. the [Dynamic Core and the Global Workspace Theory](https://www.frontiersin.org/articles/10.3389/fpsyg.2011.00004/full) models the creation of this content in the Neocortex(NC).
-However, not every neuron participate in the conscious content. E.g. the Cerebellum has twice as many neurons as the Cerebrum, but none of its neurons are ever part of the representation of the conscious content. Even, people can be conscious without having Cerebellum.<br> 
-It is dynamically changing which Cerebrum neurons participate per moment.
+E.g. the [Dynamic Core and the Global Workspace Theory](https://www.frontiersin.org/articles/10.3389/fpsyg.2011.00004/full) models the creation of this content in the Neocortex(NC). However, not every neuron participate in the conscious content. E.g. the Cerebellum has twice as many neurons as the Cerebrum, but none of its neurons are ever part of the representation of the conscious content. Even, people can be conscious without having Cerebellum. It is dynamically changing which Cerebrum neurons participate per moment.
 
 ## Subjective Experience
 
-Still being debated how conscious content is subjectively experienced.
-One approach is the Controlled hallucination as proposed by [Anil Seth](https://www.amazon.com/Being-You-New-Science-Consciousness/dp/1524742872)<br>
+Still being debated how conscious content is subjectively experienced. One approach is the Controlled hallucination as proposed by [Anil Seth](https://www.amazon.com/Being-You-New-Science-Consciousness/dp/1524742872)
 They try to break down the conscious process into components, and explain the components one by one.<br>
 
 ## Phenomena
@@ -45,25 +47,12 @@ It is the subjective experience of the content of the consciousness. I can have 
 
 The bits of the phenomenal scene are the qualia. It is the experience of a property like redness, sweetness, pain or warmth. Single qualia is not experienced alone, but as a part of a unitary and integrated conscious scene.
 
-## Information processing
-
-Building blocks of the physical world do not understand the concept of information. Information emerges from the structure of the particles.<br>
-The information processing is just a blind automatic expression of physical rules.
-Specific set of multi-stable material exposed to the physical rules can form an information processing system.<br>
-
-Brain is just a composition of such multi-stable material: Neurons and synapses behaves specifically just because they are exposed to the physical rules.
-The set of active neurons represent the current state. The synapses perform the operation of taking the next state.
-
 ## Consciousness Experience (CE)
 
 CE is Agent's experience of the Conscious Content. However, it looks to be not needed for a successful agent.
-Has CE any selective advantage?<br>
+Has CE any selective advantage? CE must be part of the physical world. Why? The physical world is causally closed. No external thing can have affect on it. If CE was not physical, then it could not have affect on the agent's motor neurons, therefore it could not report about CE.<br>
 
-CE must be part of the physical world. Why? The physical world is causally closed. No external thing can have affect on it. If CE was not physical, then it could not have affect on the agent's motor neurons, therefore it could not report about CE.<br>
-
-Neural activation itself is not enough to rise CE.
-The activation of some brain areas are not part of the CE.
-A specific cooperation or protocol between the neurons might be necessary for CE to rise.<br>
+Neural activation itself is not enough to rise CE. The activation of some brain areas are not part of the CE. A specific cooperation or protocol between the neurons might be necessary for CE to rise.<br>
 
 Some parts of the NC works unconsciously. It has visual, audio, somato, tactile, propioceptive detector modules.
 - The modules assign to the currently detected object different probablities: being this or that. 
@@ -83,5 +72,6 @@ Therefore, they do not implement specific physical effect. This fact supports th
 
 * [Wider Than the Sky: A Revolutionary View of Consciousness](https://www.amazon.com/Wider-Than-Sky-Revolutionary-Consciousness-ebook/dp/B002RI9M20/ref=sr_1_2)
 * [Feeling & Knowing: Making Minds Conscious](https://www.amazon.com/Feeling-Knowing-Making-Minds-Conscious-ebook/dp/B089S83W3R/ref=sr_1_1)
+* [Being You](https://www.amazon.com/Being-You-New-Science-Consciousness/dp/1524742872)
 * [The Hidden Spring, A Journey to the Source of Consciousness](https://www.amazon.com/Hidden-Spring-Journey-Source-Consciousness-ebook/dp/B08FKPV1WR/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=&sr=)
 
