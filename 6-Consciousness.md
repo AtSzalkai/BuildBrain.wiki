@@ -6,6 +6,16 @@ There are more kinds of qualities. (See https://www.youtube.com/watch?v=1SL-j1Xo
 - The secondary qualityes are fabrications of our senses, thus reuires an observer, like colors, which are generated from physical spectral distributions.
 Consciousness is such a fabricated quality.
 
+## Awareness
+
+The level of consciousness is connected to the actual level of awareness. The levels of awareness in increasing order:
+- Anesthesia
+- Deep sleep
+- Rapid eye movement sleep
+- Sleepy awake
+- Awake
+- Ecstasy
+
 ## Conscious Process
 
 The mind is what the brain does. The consciousness is not a thing but a process. 
@@ -35,41 +45,31 @@ It is the subjective experience of the content of the consciousness. I can have 
 
 The bits of the phenomenal scene are the qualia. It is the experience of a property like redness, sweetness, pain or warmth. Single qualia is not experienced alone, but as a part of a unitary and integrated conscious scene.
 
-## Awareness
-
-Increasing levels of awareness:
-- Anesthesia
-- Deep sleep
-- Rapid eye movement sleep
-- Sleepy awake
-- Awake
-- Ecstasy
-
 ## Consciousness Experience (CE)
 
 CE is Agent's experience of the Conscious Content. However, it is not needed for a successful agent.<br>
 
 Building blocks of the physical world do not understand the concept of information. Information emerges from the structure of the particles.<br>
-The information processing is just a blind automatic expression of physical rules.<br>
+The information processing is just a blind automatic expression of physical rules.
 Specific set of multi-stable material exposed to the physical rules can form an information processing system.<br>
 
-Brain is just a composition of such multi-stable material: Neurons and synapses behaves specifically just because they are exposed to the physical rules.<br>
-The set of active neurons represent the current state.<br>
-The synapses perform the operation of taking the next state.<br>
+Brain is just a composition of such multi-stable material: Neurons and synapses behaves specifically just because they are exposed to the physical rules.
+The set of active neurons represent the current state.
+The synapses perform the operation of taking the next state.
 
-However, neural activation itself is not enough to rise CE.<br>
-The activation of some brain areas are not part of the CE.<br>
+However, neural activation itself is not enough to rise CE.
+The activation of some brain areas are not part of the CE.
 A specific cooperation between the neurons is necessary for CE to rise.<br>
 
-Some parts of NC works unconsciously.<br>
-NC has visual, audio, somato, tactile, propioceptive detector areas.<br>
-These modules votes for alternative interpretations of the object being detected.<br>
-The alternatives are debated between the modules, forming an attractor.<br>
-The best supported agreement inhibits the others, and just that interpretation enters the CE in Parietal lobe associative area.<br>
+Some parts of the NC works unconsciously. It has visual, audio, somato, tactile, propioceptive detector modules.
+- The modules assign to the currently detected object different probablities: being this or that. 
+- The probablities are continously negotiated between the modules in an attractor process.
+- The alternative with the highest agreement inhibits the other alternatives. 
+- The winning interpretation enters the CE in Parietal lobe associative area.<br>
 
-PFC learns, sustains and updates the current unified interpretation of the world.<br>
-Motor actions are executed using this information: where to step or bend or grab.<br>
-These steps would work even without CE; The conscious experience is not needed. <br>
+The Prefrontal cortex (PFC) learns, sustains and updates the current unified interpretation of the world.
+Motor actions are executed using this information: where to step or bend or grab.
+These steps would work even without CE; The conscious experience is not needed. 
 CE looks to be a byproduct, because evolution somehow could not work out an alternative. <br>
 
 However, the neurons which take part in the CE, do not differ in anatomy from those which never participates in CE.
