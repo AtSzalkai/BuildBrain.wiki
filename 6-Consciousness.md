@@ -36,12 +36,12 @@ E.g. the [Dynamic Core and the Global Workspace Theory](https://www.frontiersin.
 
 ## Subjective Experience
 
-Still being debated how conscious content is subjectively experienced. One approach is the Controlled hallucination as proposed by [Anil Seth](https://www.amazon.com/Being-You-New-Science-Consciousness/dp/1524742872)
-They try to break down the conscious process into components, and explain the components one by one.<br>
+It differs from tha objective facts, and requires an observer agent. 
+E.g. objectively the planet is spinning around without any observer. However, experiencing a beutifull sunset on the surface is a subjective experience.
+Still it is being debated how conscious content is subjectively experienced. One approach is the Controlled hallucination as proposed by [Anil Seth](https://www.amazon.com/Being-You-New-Science-Consciousness/dp/1524742872)
+Researchers try to break down the conscious process into components, and study the components separately.<br>
 
-## Phenomena: Subjective Experience
-
-It is a subjective experience of any content. It is relative to an agent. E.g. objectively the planet is spinning around. Seeng a sunset is a subjective experience on the planet.
+Phenomena is the subjective experience of any content. It is relative to an agent. 
 I can have objective information about the content of your brain, and mine too, but I have a subjective experience of the content of mine as well. 
 
 ## Qualia
