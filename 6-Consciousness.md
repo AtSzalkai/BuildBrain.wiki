@@ -79,5 +79,7 @@ Therefore, they do not implement specific physical effect. This fact supports th
 
 ## Books & Articles
 
+* [Wider Than the Sky: A Revolutionary View of Consciousness](https://www.amazon.com/Wider-Than-Sky-Revolutionary-Consciousness-ebook/dp/B002RI9M20/ref=sr_1_2)
+* [Feeling & Knowing: Making Minds Conscious](https://www.amazon.com/Feeling-Knowing-Making-Minds-Conscious-ebook/dp/B089S83W3R/ref=sr_1_1)
 * [The Hidden Spring, A Journey to the Source of Consciousness](https://www.amazon.com/Hidden-Spring-Journey-Source-Consciousness-ebook/dp/B08FKPV1WR/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=&sr=)
 
