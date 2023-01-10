@@ -31,7 +31,7 @@ Some parts of the NC works unconsciously. It has visual, audio, somato, tactile,
 - The object with the highest agreement level inhibits the other alternatives. 
 - The winning object enters the CE.<br>
 
-The brain has to store a complete scene, because e.g. the shadow of a Tiger and a grass movement around it are different detection, but supports the detection of the same life-threating Tiger.
+The brain has to store a complete scene, because e.g. the shadow of a Tiger and a grass movement around it are different object detections, but supports the confirmation of the same life-threating Tiger object.
 
 The Prefrontal cortex (PFC) learns, sustains and updates the current unified interpretation of the world.
 Motor actions are executed using this information: where to step or bend or grab.
