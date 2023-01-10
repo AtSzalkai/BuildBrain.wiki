@@ -25,11 +25,13 @@ Brain is just a composition of such multi-stable material blocks: neurons and sy
 
 ## Unconscious Preprocess 
 
-Some parts of the NC works unconsciously. It has visual, audio, somato, tactile, propioceptive detector modules.
-- The modules assign to the currently detected object different probablities: being this or that. 
-- The probablities are continously negotiated between the modules in an attractor process.
-- The alternative with the highest agreement inhibits the other alternatives. 
-- The winning interpretation enters the CE in Parietal lobe associative area.<br>
+Some parts of the NC works unconsciously. It has visual, audio, somato, tactile, propioceptive associator modules.
+- The modules associate to stored patterns with different similarity levels. 
+- These levels are continously negotiated between the modules in an attractor process in Parietal lobe associative area.
+- The object with the highest agreement level inhibits the other alternatives. 
+- The winning object enters the CE.<br>
+
+The brain has to store a complete scene, because e.g. the shadow of a Tiger and a grass movement around it are different detection, but supports the detection of the same life-threating Tiger.
 
 The Prefrontal cortex (PFC) learns, sustains and updates the current unified interpretation of the world.
 Motor actions are executed using this information: where to step or bend or grab.
