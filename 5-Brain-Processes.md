@@ -82,3 +82,14 @@ The Thalamo-Cortical-BasalGanglia system is Virtual Machine which is running Nat
 - L5 layers binds dynamically output of modules to inputs of other modules, implementing a calculation pipe.
 - Basal Ganglia selects the winner assumptions.
 
+## Subcortical survivor engine
+
+The animals with much smaller NC can also act and survive.
+Thalamo-Cortical loop might work as memory of 
+- Patterns
+- Structure from patterns at locations
+- Sequence of patterns
+
+The Subcortical Area (including the limbic system) can drive an animal even without NC. However, with NC the animal can 
+- store patterns, structures and sequences.
+- enter these into the subcortical areas for using them as action parameters (preparatory set)
