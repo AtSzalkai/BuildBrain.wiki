@@ -75,6 +75,6 @@ Therefore, they do not implement specific physical effect. This fact supports th
 * [Wider Than the Sky: A Revolutionary View of Consciousness](https://www.amazon.com/Wider-Than-Sky-Revolutionary-Consciousness-ebook/dp/B002RI9M20)
 * [Feeling & Knowing: Making Minds Conscious](https://www.amazon.com/Feeling-Knowing-Making-Minds-Conscious-ebook/dp/B089S83W3R)
 * [A Thousand Brains: A New Theory of Intelligence](https://www.amazon.com/Thousand-Brains-New-Theory-Intelligence-ebook/dp/B08CDYR545)
-* [Being You](https://www.amazon.com/Being-You-New-Science-Consciousness/dp/1524742872)
+* [Being You: A New Science of Consciousness](https://www.amazon.com/Being-You-New-Science-Consciousness/dp/1524742872)
 * [The Hidden Spring, A Journey to the Source of Consciousness](https://www.amazon.com/Hidden-Spring-Journey-Source-Consciousness-ebook/dp/B08FKPV1WR)
 
