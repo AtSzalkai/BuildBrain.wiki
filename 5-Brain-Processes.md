@@ -87,8 +87,10 @@ The Thalamo-Cortical-BasalGanglia system is Virtual Machine which is running Nat
 The animals with much smaller NC can also act and survive.
 Thalamo-Cortical loop might work as memory of 
 - Patterns
-- Structure from patterns at locations
-- Sequence of patterns
+- Structure from patterns at locations (with Thalamic association with other object parts) 
+- Sequence of patterns (with Thalamic association of state with next)
+
+The Basal Ganglia(BG) can help selecting the specific memory item from NC.<br>
 
 The Subcortical Area (including the limbic system) can drive an animal even without NC. However, with NC the animal can 
 - store patterns, structures and sequences.
