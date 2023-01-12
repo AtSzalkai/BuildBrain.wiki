@@ -58,6 +58,7 @@ Overview image from [Wiki Brain page](https://en.wikipedia.org/wiki/Human_brain)
 
 ## Neocortex
 The neocortex has a size of a napkin unfolded. It contains regions of different responsibilities corresponding to the Lobe it resides.
+The Cognitive Neuroscience studies the processes of the NC.
 
 |Cortex|Abbrev|Function|
 |--|--|--|
@@ -131,6 +132,7 @@ Layers from top to deep:
 
 ## Subcortical organs
 These organs lay under the Neocortex, and form more ancient organs, including the [Limbic system](https://en.wikipedia.org/wiki/Limbic_system) system.
+The Affective Neuroscience studies the behaviour of these areas.
 
 ### ERC Entho-Rhynal Cortex, Grid cells
 Grid cells are used in representing location of the animal. <br>
