@@ -41,11 +41,11 @@ Different [neuron types](https://en.wikipedia.org/wiki/Neuron) has different pro
 |Spindle|Interneurons that connect widely separated areas of the brain. Large cell, long range communication in large brains, fast information processing and transfer along highly specific projections, evolved in relation to emerging social behaviors|
 
 ## Calculation in dendrites
-- Dendrite tree branches can collect information and the junctions can perform AND or OR operations.<br>
+- Dendrites connect to axons or dendrites of other neurons via synapses, and collect the activation states.
+- Dendrite can form a tree which have branches. The junctions can perform AND or OR operations on the input signals.
 - One synapse can join specially to another synapse, and modulate transmission of that synapse.
 
 ## Pattern detection 
-
 - Many neurons share a common input space.<br>
 - A pattern presents on this input space.<br>
 - Each neuron triggers to different input pattern.<br>
