@@ -2,6 +2,22 @@
 
 For neuron anatomy details, [check Wiki](https://en.wikipedia.org/wiki/Neuron)<br>
 
+## Quorum sensing: Origin of Neurons
+It is an ancient process: the bacteria cell produces marker molecule M. <br>
+If it detects much more molecule M than it produced, then it knows that it is in a great population of its kind.<br>
+In such cases the members of this population starts producing molecule P which can be e.g. a film, an digesting fluid, etc. <br>
+
+Neurons advanced this effect to build computations:
+- The molecule M and P can be the same. If enough dendrite reports M, then the axon produces M. 
+- Grew axons, dendrites and connecting synapses. This way the transmitter only effects connected neurons, building a computation network.<br>
+
+Neurons can detect different hormons like 
+- Serotonin: signals achieved goal
+- Dopamin: signals good step toward the goal
+
+
+
+
 ## Neural Operation
 - Cell body has a resting potential around -70 mv.
 - Dendrite tree collects trigger signals from other neurons.
@@ -22,7 +38,7 @@ There are differences between 2 kind of dendrites:
 If distal dendrites prepared the cell for bursting, then for the direct input the cell can bursts sooner than the others, and inhibit the other cells.
 
 ## Neuron types
-Different [neuron types](https://en.wikipedia.org/wiki/Neuron) has different processing specifics. From this long list you can see how many different types of neurons the nature found useful.
+Different neuron types have different processing specifics. From this long list you can see how many different types of neurons the nature found useful.
 
 |  |  |
 |--|--|
@@ -51,16 +67,6 @@ Different [neuron types](https://en.wikipedia.org/wiki/Neuron) has different pro
 - Each neuron triggers to different input pattern.<br>
 - The neuron output is proportional to the resemblance of the current pattern to its trigger pattern.
 - The top N active neurons represent the pattern for higher levels.
-
-## Quorum sensing: Origin of Neurons
-
-It is an ancient process: the bacteria cell produces marker molecule M. <br>
-If it detects much more molecule M than it produced, then it knows that it is in a great population of its kind.<br>
-In such cases the members of this population starts producing molecule P which can be e.g. a film, an digesting fluid, etc. <br>
-
-Neurons advanced this effect to build computations. The molecule M and P can be the same. 
-If enough dendrite reports M, then the axon produces M. 
-Due to close synapses, it only effects connected neurons, building a computation network.<br>
 
 ## Learning methods
 
