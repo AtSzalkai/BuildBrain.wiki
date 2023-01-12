@@ -21,8 +21,8 @@ There are differences between 2 kind of dendrites:
 - Basal, or direct dendrites are near to cell body, and can cause burst.
 If distal dendrites prepared the cell for bursting, then for the direct input the cell can bursts sooner than the others, and inhibit the other cells.
 
-## Neuron cell types
-Different cell types has different responsibilities. From this long list you can see how many different type of neurons nature found useful.
+## Neuron types
+Different [neuron types](https://en.wikipedia.org/wiki/Neuron) has different processing specifics. From this long list you can see how many different types of neurons the nature found useful.
 
 |  |  |
 |--|--|
