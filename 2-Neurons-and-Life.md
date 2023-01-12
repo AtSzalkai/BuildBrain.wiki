@@ -28,6 +28,9 @@ Neurons can detect different [Hormons](https://en.wikipedia.org/wiki/Hormone) li
 ## Inhibition
 - Excitatory synapses uses GABA or similar neuro-transmitters to decrease the post synaptic cell soma potential.
 
+## Disinhibition 
+- The inhibitor neuron B is inhibited by C, therefore B cannot inhibit A, which lets A's activation win.
+
 ## Dendrite types
 There are differences between 2 kind of dendrites:
 - Distal, or context dendrites are far from the the cell body, and help just preparing for the burst.
