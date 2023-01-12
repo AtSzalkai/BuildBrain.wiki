@@ -11,18 +11,15 @@ Neurons advanced this effect to build computations:
 - The molecule M and P can be the same. If enough dendrite reports M, then the axon produces M. 
 - Grew axons, dendrites and connecting synapses. This way the transmitter only effects connected neurons, building a computation network.<br>
 
-Neurons can detect different hormons like 
+Neurons can detect different [Hormons](https://en.wikipedia.org/wiki/Hormone) like 
 - Serotonin: signals achieved goal
 - Dopamin: signals good step toward the goal
 
-
-
-
 ## Neural Operation
-- Cell body has a resting potential around -70 mv.
+- Cell body and axon base has a resting potential around -70 mv.
 - Dendrite tree collects trigger signals from other neurons.
-- Cell body summarizes the inputs, and bursts if its activation potential +40 mv reached.
-- Axon tree publish the burst. These axons together form a higher level input space.
+- Axon base summarizes the inputs, and bursts if its activation potential +40 mv reached.
+- Axon body publish the burst. These axons together encode a transformation of the original input.
 - Synapses between the pre-synaptic axons and post synaptic dendrites connect 2 neurons and take part in learning.
 
 ## Excitation
