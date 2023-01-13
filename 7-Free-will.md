@@ -9,3 +9,4 @@ A thought experiment:
 - The next time arrives, it selects action B and succeeds.
 
 The robot decided to behave a specific way in a situation, and it could execute the decision, therefore it will have the illusion that it has free will.
+Animals and human beings, when their brain is working by the physical rules, might also develop this illusion.
