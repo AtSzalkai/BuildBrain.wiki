@@ -50,9 +50,9 @@ Types of the content:
 - Phenomenal: like hearing, smelling, seeing.
 - Reflective: knowing that one hears, smells, sees.   
 
-The [Dynamic Core and the Global Workspace Theory](https://www.frontiersin.org/articles/10.3389/fpsyg.2011.00004/full) models the creation of this content in the Neocortex(NC). However, not every neuron participate in the conscious content. E.g. the Cerebellum has twice as many neurons as the Cerebrum, but none of its neurons are ever part of the representation of the conscious content. Even, people can be conscious without having 
-- Cerebellum. It is dynamically changing which Cerebrum neurons participate per moment.
-- NeoCortex. They show signs of consciousness like animals, but lacks visual/audio contant and cannot speak about that.
+The [Dynamic Core and the Global Workspace Theory](https://www.frontiersin.org/articles/10.3389/fpsyg.2011.00004/full) models the creation of this content in the Neocortex(NC). However, not every neuron participate in the conscious content. Even, people can be conscious without having 
+- Cerebellum: It has twice as many neurons as the Cerebrum, but none of its neurons are ever part of the representation of the conscious content.
+- NeoCortex: It is dynamically changing which neurons participate per moment. They show signs of consciousness like animals, but lacks visual/audio contant and cannot speak about that.
 
 ## Subjective Experience(SE)
 
