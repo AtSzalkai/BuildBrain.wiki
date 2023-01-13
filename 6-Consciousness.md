@@ -1,8 +1,8 @@
-Consciousness is a physical process. The biological type requires a special construct: computing neurons, and recurring connections.
-Some analogies: 
-- Star has special components, structure and a unique functional behavior.<br>
-- Unarranged movement of atoms in gas with a speed is callend heath.
-- Arranged movement of atoms in gas with same speed is called wind.
+Consciousness is a physical process. The biological type requires a special construct: computing neurons, and recurring connections in a big number. Components cooperating in a big number forms a statistical new behaviour, a synergy. Some examples:
+- A set of atoms with unconstrained movement is called Gas.
+- Unarranged movement of atoms in gas with a speed is callend Heath.
+- Arranged movement of atoms in gas with same speed is called Wind.
+- Star has special components, structure and a unique functional behavior.
 
 There are more kinds of qualities. (See https://www.youtube.com/watch?v=1SL-j1XoDm)
 - The primary qualities do not require observer. Just as the existence of the stars and planets.
