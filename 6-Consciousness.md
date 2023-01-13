@@ -41,7 +41,10 @@ CE looks to be a byproduct, because evolution somehow could not work out an alte
 ## Conscious Process
 
 The mind is what the brain does. The consciousness is not a thing but a process.  Conscious content is calculated by the neural organs.
-The consciousness is not equivalent to intelligence. Instead they are independent properties of an agent. Intelligence is about being smart, like some programs as well. Consciousness is about staying alive, like some snails as well.   
+The consciousness is not equivalent to intelligence. Instead they are independent properties of an agent. Intelligence is about being smart, like some programs as well. Consciousness is about staying alive, like some snails as well.<br>
+Types of consciousness:
+- Phenomenal: like hearing, smelling, seeing.
+- Reflective: knowing that one hears, smells, sees.   
 
 ## Conscious Content
 
