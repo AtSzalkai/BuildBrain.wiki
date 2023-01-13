@@ -1,4 +1,4 @@
-Consciousness is a physical process. The biological type requires a special construct: computing neurons, and recurring connections.<br> 
+Consciousness is a physical process. The biological type requires a special construct: computing neurons, and recurring connections.
 Some analogies: 
 - Star has special components, structure and a unique functional behavior.<br>
 - Unarranged movement of atoms in gas with a speed is callend heath.
@@ -9,6 +9,27 @@ There are more kinds of qualities. (See https://www.youtube.com/watch?v=1SL-j1Xo
 - The secondary qualityes are fabrications of our senses, thus reuires an observer, like colors, which are generated from physical spectral distributions.
 Consciousness Experience (CE) is such a fabricated quality.
 
+## Information processing
+
+Building blocks of the physical world do not understand the concept of information. Information emerges from the structure of the particles.
+The information processing is just a blind automatic expression of physical rules. Specific set of multi-stable material exposed to the physical rules can form an information processing system.<br>
+
+Brain is just a composition of such multi-stable material blocks: neurons and synapses behave specifically just because their components are exposed to the physical rules. The activation states of neurons together represent the current state. The synapses perform the operation of taking the next state.
+
+## Subjective Experience(SE)
+
+SE differs from the objective facts, and requires an observer agent. 
+E.g. objectively the planet is spinning around without any observer. However, experiencing a beutifull sunset on the surface is a subjective experience.
+Still it is being debated how conscious content is subjectively experienced. One approach is the Controlled hallucination as proposed by [Anil Seth](https://www.amazon.com/Being-You-New-Science-Consciousness/dp/1524742872)
+Researchers try to break down the conscious process into components, and study the components separately.<br>
+
+Phenomena is the subjective experience of any content. It is relative to an agent. 
+I can have objective information about the content of your brain, and mine too, but I have a subjective experience of the content of mine as well. 
+
+## Qualia
+
+The bits of the phenomenal scene are the qualia. It is the experience of a property like redness, sweetness, pain or warmth. Single qualia is not experienced alone, but as a part of a unitary and integrated conscious scene.
+
 ## Awareness
 
 The level of consciousness is connected to the actual level of awareness. The levels of awareness in increasing order:
@@ -18,13 +39,6 @@ The level of consciousness is connected to the actual level of awareness. The le
 - Sleepy awake
 - Awake
 - Ecstasy
-
-## Information processing
-
-Building blocks of the physical world do not understand the concept of information. Information emerges from the structure of the particles.
-The information processing is just a blind automatic expression of physical rules. Specific set of multi-stable material exposed to the physical rules can form an information processing system.<br>
-
-Brain is just a composition of such multi-stable material blocks: neurons and synapses behave specifically just because their components are exposed to the physical rules. The activation states of neurons together represent the current state. The synapses perform the operation of taking the next state.
 
 ## Unconscious Preprocess 
 
@@ -56,20 +70,6 @@ Types of the content:
 The [Dynamic Core and the Global Workspace Theory](https://www.frontiersin.org/articles/10.3389/fpsyg.2011.00004/full) models the creation of this content in the Neocortex(NC). However, not every neuron participate in the conscious content. Even, people can be conscious without having 
 - Cerebellum: It has twice as many neurons as the Cerebrum, but none of its neurons are ever part of the representation of the conscious content.
 - NeoCortex: It is dynamically changing which neurons participate per moment. They show signs of consciousness like animals, but lacks visual/audio contant and cannot speak about that.
-
-## Subjective Experience(SE)
-
-SE differs from the objective facts, and requires an observer agent. 
-E.g. objectively the planet is spinning around without any observer. However, experiencing a beutifull sunset on the surface is a subjective experience.
-Still it is being debated how conscious content is subjectively experienced. One approach is the Controlled hallucination as proposed by [Anil Seth](https://www.amazon.com/Being-You-New-Science-Consciousness/dp/1524742872)
-Researchers try to break down the conscious process into components, and study the components separately.<br>
-
-Phenomena is the subjective experience of any content. It is relative to an agent. 
-I can have objective information about the content of your brain, and mine too, but I have a subjective experience of the content of mine as well. 
-
-## Qualia
-
-The bits of the phenomenal scene are the qualia. It is the experience of a property like redness, sweetness, pain or warmth. Single qualia is not experienced alone, but as a part of a unitary and integrated conscious scene.
 
 ## Consciousness Experience (CE)
 
