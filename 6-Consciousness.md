@@ -41,15 +41,16 @@ CE looks to be a byproduct, because evolution somehow could not work out an alte
 ## Conscious Process
 
 The mind is what the brain does. The consciousness is not a thing but a process.  Conscious content is calculated by the neural organs.
-The consciousness is not equivalent to intelligence. Instead they are independent properties of an agent. Intelligence is about being smart, like some programs as well. Consciousness is about staying alive, like some snails as well.<br>
-Types of consciousness:
-- Phenomenal: like hearing, smelling, seeing.
-- Reflective: knowing that one hears, smells, sees.   
+The consciousness is not equivalent to intelligence. Instead they are independent properties of an agent. Intelligence is about being smart, like some programs as well. Consciousness is about staying alive, like some snails as well.
 
 ## Conscious Content
 
 The conscious content contains an internal representation and anticipation of the coming state of the scene.<br>
-E.g. the [Dynamic Core and the Global Workspace Theory](https://www.frontiersin.org/articles/10.3389/fpsyg.2011.00004/full) models the creation of this content in the Neocortex(NC). However, not every neuron participate in the conscious content. E.g. the Cerebellum has twice as many neurons as the Cerebrum, but none of its neurons are ever part of the representation of the conscious content. Even, people can be conscious without having Cerebellum. It is dynamically changing which Cerebrum neurons participate per moment.
+Types of the content:
+- Phenomenal: like hearing, smelling, seeing.
+- Reflective: knowing that one hears, smells, sees.   
+
+The [Dynamic Core and the Global Workspace Theory](https://www.frontiersin.org/articles/10.3389/fpsyg.2011.00004/full) models the creation of this content in the Neocortex(NC). However, not every neuron participate in the conscious content. E.g. the Cerebellum has twice as many neurons as the Cerebrum, but none of its neurons are ever part of the representation of the conscious content. Even, people can be conscious without having Cerebellum. It is dynamically changing which Cerebrum neurons participate per moment.
 
 ## Subjective Experience(SE)
 
