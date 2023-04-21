@@ -1,3 +1,7 @@
+## Life
+
+Life is a special constellation of matter. The physical laws causes molecule forming, movement and reconfiguration. In living matter these laws causes the structure to perform self-correction and replication.
+
 ## Neuron anatomy
 
 For neuron anatomy details, [check Wiki](https://en.wikipedia.org/wiki/Neuron)<br>
