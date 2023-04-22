@@ -5,7 +5,7 @@ If the matter has a special constellation, these laws cause the structure to per
 There is a border between the system and the environment. The border can be seen as a [Markov-blanket](https://en.wikipedia.org/wiki/Markov_blanket).
 The system from subjective point of view answers the challenges of the environment. It models the environment and predicts the changes. The actions require energy. There are 2 types of energy: heat and free energy. It needs free energy.
 
-
+![](https://github.com/AtSzalkai/BuildBrain/blob/main/bacterial.jpg)
 
 ## Neuron anatomy
 
