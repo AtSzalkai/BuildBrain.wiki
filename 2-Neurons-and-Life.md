@@ -1,6 +1,8 @@
 ## Life
 
-Life is a special constellation of matter. The physical laws causes molecule forming, movement and reconfiguration. In living matter these laws cause the structure to perform self-correction and replication. There is a border between the system and the environment. It can be seen as a Markov-blanket. The system from subjective point of view answers the challenges of the environment. It models the environment and predicts the changes. The actions require energy. There are 2 types of energy: heat and free energy. It needs free energy.
+The physical laws causes molecule forming, movement and reconfiguration. If the matter has a special constellation, these laws cause the structure to perform self-correction and replication.<br>
+There is a border between the system and the environment. The border can be seen as a [Markov-blanket](https://en.wikipedia.org/wiki/Markov_blanket).
+The system from subjective point of view answers the challenges of the environment. It models the environment and predicts the changes. The actions require energy. There are 2 types of energy: heat and free energy. It needs free energy.
 
 ## Neuron anatomy
 
