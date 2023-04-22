@@ -19,15 +19,17 @@ Neurons advanced this effect to build computations:
 - Grew axons, dendrites and connecting synapses. This way the transmitter only effects connected neurons, building a computation network.<br>
 
 Neurons can detect different [Hormons](https://en.wikipedia.org/wiki/Hormone) like 
-- Serotonin: signals achieved goal
-- Dopamin: signals good step toward the goal
+- Serotonin: it signals achieved goal
+- Dopamin: it signals good step toward a goal
 
 ## Neural Operation
 - Cell body and axon base has a resting potential (-70 mV.)
 - Dendrite tree collects trigger signals from other neurons to the axon base.
 - Axon base bursts if its activation potential reached.(+40 mV) 
-- Axon body publish the burst. 
+- Axon body publish the burst along.
 - More axons together encode an output vector, which is a transformation of the original input vector.
+
+## Learning
 - The axons meet with other dendrites at a synapse. 
 - The connectivity of the synapse can change, depending on activation of the pre-synaptic axon and the post-synaptic dendrite. It results in learning.
 
