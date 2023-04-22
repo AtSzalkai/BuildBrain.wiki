@@ -23,11 +23,13 @@ Neurons can detect different [Hormons](https://en.wikipedia.org/wiki/Hormone) li
 - Dopamin: signals good step toward the goal
 
 ## Neural Operation
-- Cell body and axon base has a resting potential around -70 mv.
-- Dendrite tree collects trigger signals from other neurons.
-- Axon base summarizes the inputs, and bursts if its activation potential +40 mv reached.
-- Axon body publish the burst. These axons together encode a transformation of the original input.
-- Synapses between the pre-synaptic axons and post synaptic dendrites connect 2 neurons and take part in learning.
+- Cell body and axon base has a resting potential (-70 mV.)
+- Dendrite tree collects trigger signals from other neurons to the axon base.
+- Axon base bursts if its activation potential reached.(+40 mV) 
+- Axon body publish the burst. 
+- More axons together encode an output vector, which is a transformation of the original input vector.
+- The axons meet with other dendrites at a synapse. 
+- The connectivity of the synapse can change, depending on activation of the pre-synaptic axon and the post-synaptic dendrite. It results in learning.
 
 ## Excitation
 - Excitatory synapses uses Glutamate or similar neuro-transmitters to help the post synaptic cell body to exceed the treshold.
