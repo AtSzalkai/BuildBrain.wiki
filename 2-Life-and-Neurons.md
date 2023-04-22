@@ -112,3 +112,10 @@ Competitive learning is combination of Hebbian learning and inhibition. E.g. a n
 ### Reentrancy
 Re-entrancy can very fast store temporal patterns, without any synapse change.<br>
 
+### Predictive coding
+
+The brain implements hierarchical [Predictive coding](https://en.wikipedia.org/wiki/Predictive_coding)
+Each layer creates competing predictions to its input, then the synapses of the winner prediction is reinforced.
+This way the brain has a working internal model about the world, and can predict the next state.
+This is needed as a preparatory set for the agent's movement.
+It has to jump not where the prey is, but where it will be.
