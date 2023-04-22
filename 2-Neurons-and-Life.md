@@ -1,9 +1,10 @@
 ## Life
 
 The physical laws cause molecule movement, collision, reactions and reconfiguration. 
-If the matter has a special constellation, these laws cause the structure to perform self-correction and replication.<br>
-There is a border between the system and the environment. The border can be seen as a [Markov-blanket](https://en.wikipedia.org/wiki/Markov_blanket).
-The system from subjective point of view answers the challenges of the environment. It models the environment and predicts the changes. The actions require energy. There are 2 types of energy: heat and free energy. It needs free energy.
+If the matter has a special constellation with a boundary, these laws cause the structure to perform self-correction and replication.<br>
+The boundary between the system and its environment acts as a [Markov-blanket](https://en.wikipedia.org/wiki/Markov_blanket) enabling inward information and outward actions.
+Therefor the system has a subjective point of view. It answers the challenges of the environment. More complex systems model more details of the environment and predicts the changes. <br>
+The internal processing and outward actions require energy. There are 2 types of energy: heat and usable free energy. The free energy can be used for the actions.
 
 ![](https://github.com/AtSzalkai/BuildBrain/blob/main/bacterial.jpg)
 
