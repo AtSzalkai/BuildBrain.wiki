@@ -9,6 +9,7 @@ A basic network has 3 layers:
 - Input
 - Hidden
 - Output
+
 The hidden layers can learn the hidden invariant regularities of the input.
 
 There can be inhibitory interconnection within each layer.
