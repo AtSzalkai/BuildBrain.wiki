@@ -119,3 +119,12 @@ Re-entrancy can very fast store temporal patterns, without any synapse change.<b
 - This way the brain has a working internal model about the world, and can predict the next state.
 - This prediction is needed as a preparatory set for the agent's movement muscles.
 - It has to jump not where the prey is, but where it will be.
+
+### Episodes, Objects, Places and Map
+
+- In a predictive hierarchy, there is an Input layer, an Output layer, and many Hidden layers in between.
+- The input is an Episode
+- The hidden layers encode common factors between the episodes, such as repeating Objects and Places.
+- The movement between the Places defines a repeatedly experienced graph which is the world Map.
+
+
