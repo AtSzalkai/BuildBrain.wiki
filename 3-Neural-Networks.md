@@ -58,9 +58,11 @@ Neurons which are
 Inhibition has a lot of functions in the Brain
 - It balances the excitation tzunami
 - Most salient pattern matches surpress less salients.
-- Win top N
-> Feedback inhibit by output level
-> Feedfwd inhibit to keep cool.
+- Enables selecting the most active neurons.
+
+Inhibition types:
+- Feedback: inhibits the network in case of high output level.
+- Feed forward: prevents over-activation by the monitoring the input.
 
 ## Disihibition
 It happens when inhibitatory connection inhibits the post synaptic cell, which would inhibit a 3rd cell. <br>
