@@ -55,14 +55,14 @@ Neurons which are
 
 ## Inhibition
 
-Inhibition has a lot of functions in the Brain
-- It balances the excitation tzunami
+The neural networks work in the thin edge between the under- and over-activation.
+- Inhibition balances the excitation tzunami
 - Most salient pattern matches surpress less salients.
 - Enables selecting the most active neurons.
 
 Inhibition types:
 - Feedback: inhibits the network in case of high output level.
-- Feed forward: prevents over-activation by the monitoring the input.
+- Feed forward: prevents over-activation ahead, by monitoring the input.
 
 ## Disihibition
 It happens when inhibitatory connection inhibits the post synaptic cell, which would inhibit a 3rd cell. <br>
