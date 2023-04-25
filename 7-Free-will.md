@@ -2,9 +2,10 @@
 
 A thought experiment:
 - The thinking of a robot is strictly governed by physical rules and algorithms in a CPU.
-- This robot does action A in a situation to achieve a goal. 
-- Finally, action A does not work well, even causes problems. 
-- A basic algorithm changes the policy caused the robot selecting action A, to select action B.
+- The action selection policy P of the robot, in situ S for goal G, selects A. 
+- The robot perfroms action A and changes the world. 
+- The robot evaluates the result, and finds it bad. 
+- The learning algorithm in robot changes the policy P to P' to select action B instead.
 - Then it stores the decision to select action B in same situation for same goal.
 - The next time arrives, it selects action B and succeeds.
 
