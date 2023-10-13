@@ -45,7 +45,7 @@ Recurrency can be
 - Horizontal: among cooperating modules
 - Vertical: via the abstraction pipeline
 
-As it can accumulate detectory information from multiple modalities and spots, therefore it is a quick way of storing the current scene without need of learning it.<br>
+As it can accumulate detectory information from multiple modalities and spots, it is a quick way of storing the current scene without need of learning it.<br>
 
 ## Multiple constraint satisfaction
 
