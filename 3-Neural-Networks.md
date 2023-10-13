@@ -38,11 +38,12 @@ It can learn assigning separate neuron to different combinations of the same inp
 
 ## Recurency
 
-When neuron A has dendrite to axon of neuron B and B to A also, it is recurrency.<br>
+When neuron A has dendrite to axon of neuron B and B has one to axon of neuron A also, they form recurrenct network.<br>
 Without extra input, an initial activation can be maintained for a while.<br>
-It can be 
-- horizontal among cooperating modules
-- vertical via the abstraction pipeline
+Re-entrant network therefore can very fast store temporal patterns, without any synapse change.<br>
+Recurrency can be 
+- Horizontal: among cooperating modules
+- Vertical: via the abstraction pipeline
 
 ## Memory
 
@@ -90,9 +91,6 @@ The hidden layer has the triggers, what uses the pre-calculations and encode the
 The output layer is the pattern generator, the THEN part of the rules.<br>
 The output cells have synapses from Hidden layer, and has low threshold. <br>
 This way they get activated when any of rule hits in which they are part of the output pattern.<br>
-
-### Reentrancy
-Re-entrancy can very fast store temporal patterns, without any synapse change.<br>
 
 ### Predictive coding
 
