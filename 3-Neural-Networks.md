@@ -49,8 +49,8 @@ As it can accumulate detectory information from multiple modalities and spots, i
 
 ## Multiple constraint satisfaction
 
-Neurons which are active at once, learn to excite each other, representing a constellation.
-Neurons which cannot be active at once, might represent alternatives, and learns to inhibit each other.
+Neurons which are active at once, learn to excite each other, representing a constellation.<br>
+Neurons which cannot be active at once, might represent alternatives, and learns to inhibit each other.<br>
 When a new detect arrives, one constellation can win and supress the alternative constellations via mutual inhibition.
 
 ## Inhibition
