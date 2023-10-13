@@ -45,10 +45,7 @@ Recurrency can be
 - Horizontal: among cooperating modules
 - Vertical: via the abstraction pipeline
 
-## Memory
-
-One benefit of recurrent connections in neural network is to maintain information.<br>
-It is a quick way of learning without synaps change.<br>
+As it can accumulate detectory information from multiple modalities and spots, therefore it is a quick way of storing the current scene without need of learning it.<br>
 
 ## Multiple constraint satisfaction
 
