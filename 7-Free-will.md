@@ -1,6 +1,6 @@
 ## Is free will an illusion?
 
-A thought experiment:
+In this thought experiment a procedural robot believes it has free will and in a way it does so:
 - The thinking of a robot is strictly governed by physical rules and algorithms in a CPU.
 - The action selection policy P of the robot, in situ S for goal G, selects A. 
 - The robot perfroms action A and changes the world. 
