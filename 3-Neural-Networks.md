@@ -53,17 +53,6 @@ Neurons which are active at once, learn to excite each other, representing a con
 Neurons which cannot be active at once, might represent alternatives, and learns to inhibit each other.<br>
 When a new detect arrives, one constellation can win and supress the alternative constellations via mutual inhibition.
 
-## Inhibition
-
-The neural networks work in the thin edge between the under- and over-activation.
-- Inhibition balances the excitation tzunami
-- Most salient pattern matches surpress less salients.
-- Enables selecting the most active neurons.
-
-Inhibition types:
-- Feedback: inhibits the network in case of high output level.
-- Feed forward: prevents over-activation ahead, by monitoring the input.
-
 ## Disihibition
 It happens when inhibitatory connection inhibits the post synaptic cell, which would inhibit a 3rd cell. <br>
 By 1st inhibition the 2nd inhibition weakens, and the 3rd cell remains more active.<br>
