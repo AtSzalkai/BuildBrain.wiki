@@ -54,9 +54,12 @@ Neurons which cannot be active at once, might represent alternatives, and learns
 When a new detect arrives, one constellation can win and supress the alternative constellations via mutual inhibition.
 
 ## Disihibition
-It happens when inhibitatory connection inhibits the post synaptic cell, which would inhibit a 3rd cell. <br>
+
+It is inhibition of inhibition. It happens when inhibitatory connection inhibits the post synaptic cell, which would inhibit a next cell. <br>
 By 1st inhibition the 2nd inhibition weakens, and the 3rd cell remains more active.<br>
-BG performs Thalamus activation by disinhibition.
+Like neuron A's inhibitor neuron B is inhibited by neuron C, the B cannot inhibit A, which does not surpress neuron A's activation.<br>
+
+For example in Basal Ganglia the Thalamus activation is controlled by disinhibition.<br>
 
 ## Abstraction pipeline
 
