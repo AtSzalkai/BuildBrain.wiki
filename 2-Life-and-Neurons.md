@@ -29,8 +29,13 @@ Neurons can detect different [Hormons](https://en.wikipedia.org/wiki/Hormone) li
 - More axons together encode an output vector, which is a transformation of the original input vector.
 
 ## Learning
-- The axons meet with other dendrites at a synapse. 
-- The connectivity of the synapse can change, depending on activation of the pre-synaptic axon and the post-synaptic dendrite. It results in learning.
+- The pre-synaptic neuron's axon connects at a synapse to an axon of the post-synapctic neuron.<br>
+- The strength of the synapse can change, it is the learning. 
+- The change can depending on activation of the pre-synaptic neuron's axon (x) and the activation post-synaptic neuron (y).
+
+One fundamental method of the change is the Hebb rule: 'Fire together, wire together'.
+Its further depends on timing. A refined version is the delta rule: dw = (x'y' - xy)e   
+Here x' and y' are the experienced, while x and y are the expected activation.
 
 ## Excitation
 - Excitatory synapses uses Glutamate or similar neuro-transmitters to help the post synaptic cell body to exceed the treshold.
