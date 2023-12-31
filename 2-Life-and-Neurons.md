@@ -28,15 +28,6 @@ Neurons can detect different [Hormons](https://en.wikipedia.org/wiki/Hormone) li
 - Axon body publish the burst along.
 - More axons together encode an output vector, which is a transformation of the original input vector.
 
-## Learning
-- The pre-synaptic neuron's axon connects at a synapse to an axon of the post-synapctic neuron.<br>
-- The strength of the synapse can change, it is the learning. 
-- The change can depending on activation of the pre-synaptic neuron's axon (x) and the activation post-synaptic neuron (y).
-
-One fundamental method of the change is the Hebb rule: 'Fire together, wire together'.
-Its further depends on timing. A refined version is the delta rule: dw = (x'y' - xy)e   
-Here x' and y' are the experienced, while x and y are the expected activation.
-
 ## Excitation
 - Excitatory synapses uses Glutamate or similar neuro-transmitters to help the post synaptic cell body to exceed the treshold.
 
@@ -90,7 +81,15 @@ Different neuron types have different processing specifics. From this long list 
 - The neuron output is proportional to the resemblance of the current pattern to its trigger pattern.
 - The top N active neurons represent the pattern for higher levels.
 
-## Learning methods
+## Learning
+
+- The pre-synaptic neuron's axon connects at a synapse to an axon of the post-synapctic neuron.<br>
+- The strength of the synapse can change, it is the learning. 
+- The change can depending on activation of the pre-synaptic neuron's axon (x) and the activation post-synaptic neuron (y).
+
+One method of the change is uses the Hebb rule: 'Fire together, wire together'.
+Its further depends on timing. A refined version is the delta rule: dw = (x'y' - xy)e   
+Here x' and y' are the experienced, while x and y are the expected activation.
 
 ### Hebbian learning
 It is needed to learn the static structure of the world irrelevant to actions.<br>
