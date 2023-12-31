@@ -55,7 +55,7 @@ When a new detect arrives, one constellation can win and supress the alternative
 
 ## Disihibition
 
-It is inhibition of inhibition. It happens when inhibitatory connection inhibits the post synaptic cell, which would inhibit a next cell. <br>
+It is inhibition of inhibition. An inhibitor connection inhibits the post synaptic cell, which would inhibit a 3rd cell.
 By 1st inhibition the 2nd inhibition weakens, and the 3rd cell remains more active.<br>
 Like neuron A's inhibitor neuron B is inhibited by neuron C, the B cannot inhibit A, which does not surpress neuron A's activation.<br>
 
