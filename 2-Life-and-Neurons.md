@@ -36,10 +36,17 @@ Neurons can detect different [Hormons](https://en.wikipedia.org/wiki/Hormone) li
 - Excitatory synapses uses Glutamate or similar neuro-transmitters to help the post synaptic cell body to exceed the treshold.
 
 ## Inhibition
-- Excitatory synapses uses GABA or similar neuro-transmitters to decrease the post synaptic cell soma potential.
 
-## Disinhibition 
-- The inhibitor neuron B is inhibited by C, therefore B cannot inhibit A, which lets A's activation win.
+The neural networks work in the thin edge between the under- and over-activation.
+- Inhibition balances the excitation tzunami
+- Most salient pattern matches surpress less salients.
+- Enables selecting the most active neurons.
+
+Inhibition types:
+- Feedback: inhibits the network in case of high output level.
+- Feed forward: prevents over-activation ahead, by monitoring the input.
+
+- Excitatory synapses uses GABA or similar neuro-transmitters to decrease the post synaptic cell soma potential.
 
 ## Dendrite types
 There are differences between 2 kind of dendrites:
