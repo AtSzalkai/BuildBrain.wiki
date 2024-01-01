@@ -108,13 +108,18 @@ This method narrows the learning to action relevancy of input patterns.<br>
 - The synapse strengths are updated proportional to the error level.
 
 ### Reinforcement learning
-- The network associates from input pattern to action result.<br>
-- The agent performs the action
-- The outcome is measured, and compared to the prediction.<br>
+- The agent has action result predicting associator network modules.
+- The agent select the action with best associated result.
+- The agent performs that action.
+- The outcome is measured, and compared to the prediction.
 - The difference of prediction from the action outcome is the surprise, or prediction error.
-- The dopamine level is proportional to the surprise
-- The dopamine sensitive synapses change their weights in order to decrease next prediction errors.<br> 
+- The winning action module will learn by changing weights in order to decrease next prediction errors.
 - This saves energy for the agent, and gives evolutionary advantage for survival.
+
+In animals
+- The dopamine level is proportional to the surprise.
+- The dopamine sensitive synapses change their weights. 
+
 
 ### Unified learning formula
 The refined version is the delta rule: dw = (x'y' - xy)e   
