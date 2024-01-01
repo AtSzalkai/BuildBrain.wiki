@@ -111,7 +111,7 @@ It is important, because similar functions shall be implemented in the functiona
 - It is in medial side of the cortex.
 
 ## Cortical Columns
-[Montecastle published](http://www.nasonline.org/publications/biographical-memoirs/memoir-pdfs/mountcastle-vernon.pdf) that the neocortex is composed of thousands of cortical columns. These columns has very similar size, internal structure and external connectivity method.
+Among others, [Montecastle published](http://www.nasonline.org/publications/biographical-memoirs/memoir-pdfs/mountcastle-vernon.pdf) that the neocortex is composed of thousands of cortical columns. These columns has very similar size, internal structure and external connectivity method.
 - Around 100 neurons form a Minicolumn in Neocortex.
 - Around 1000 Minicolumns form a Cortical Column.
 - Each Cortical Column has 5-6 layers with similar role in the column.
@@ -119,7 +119,7 @@ It is important, because similar functions shall be implemented in the functiona
 The intelligence leap of mankind can be connected to the immediate increasing number of the Cortical columns in the Brain.
 
 ### Cortical column layers
-Layers from top to deep:
+The human cortical column is composed of 6 layers. The layers from surface to deep are numbered:
 
 |Layer|Function|
 |--|--|
