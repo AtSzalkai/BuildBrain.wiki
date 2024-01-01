@@ -52,7 +52,7 @@ If distal dendrites prepared the cell for bursting, then for the direct input th
 ## Neuron types
 Different neuron types have different processing specifics. From this long list you can see how many different types of neurons the nature found useful.
 
-|  |  |
+|Type|Function|
 |--|--|
 |Pyramid|Has long and strong axon to send signals far|
 |Stellar|Local quick cheap processing|
@@ -92,7 +92,7 @@ It further depends on timing. If a pre-synaptic cell is a active a bit ahead of 
 There are 2 forms of synaps change
 
 ### Long term potentiation (LTP)
-LTP increases synapse strength if pre-synaptic neuron activates (sooner) than the postsynaptic one.
+LTP increases synapse strength if pre-synaptic neuron activates _sooner_ than the postsynaptic one. 'Post hoc, ergo procter hoc'
 
 ### Long Term Depression (LTD)
-LTP decreases synapse strength if pre-synaptic neuron activates _later_ than the postsynaptic one.
+LTP decreases synapse strength if pre-synaptic neuron activates _later_ than the postsynaptic one: the post- one does not need the pre- one's signal.
