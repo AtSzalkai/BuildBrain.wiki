@@ -73,7 +73,9 @@ They are mimicking the visual abstraction pipeline.
 ## Learning in networks
 
 ### Competitive learning: existing constellations in the world
-Competitive learning is combination of Hebbian learning and inhibition. E.g. a network learns different shapes.<br>
+Competitive learning is 
+- _unsupervised_ learning: no error signal.
+- combination of Hebbian learning and inhibition. E.g. a network learns different shapes.<br>
 - Initially, each neuron has a random set of synapses to the input space.
 - When detecting a shape, some neurons are more active then the others.
 - Via lateral inhibitory connections, these neurons suppress the less active ones. The set of remaining active neurons is a population code. This active set represents the current shape. 
@@ -82,7 +84,9 @@ Competitive learning is combination of Hebbian learning and inhibition. E.g. a n
 ### Error-driven learning: constellations relevant for action selection
 Hebbian learning is less powerful than learning method that gain from error signals.<br>
 Also, there are a lot of differences in the world which is not relevant to action selection. The agent doesn't need to learn all.
-This method narrows the learning to action relevancy of input patterns.<br>
+This method 
+- is a _supervised_ learning, given a right output to compare the actual output with.
+- narrows the learning to action relevancy of input patterns.<br>
 - Neural networks predict outcome of inference.
 - Then real outcome is detected and error is calculated between the expected and detected pattern.
 - The synapse strengths are updated proportional to the error level.
