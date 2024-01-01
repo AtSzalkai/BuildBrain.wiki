@@ -24,15 +24,14 @@ Neurons can detect different [Hormons](https://en.wikipedia.org/wiki/Hormone) li
 ## Neural Operation
 - Cell body and axon base has a resting potential (-70 mV.)
 - Dendrite tree collects trigger signals from other neurons to the axon base.
-- Axon base bursts if its activation potential reached.(+40 mV) 
+- Axon base bursts if its activation (depolarization) potential reached.(+40 mV) 
 - Axon body publish the burst along.
 - More axons together encode an output vector, which is a transformation of the original input vector.
 
 ## Excitation
-- Excitatory synapses uses Glutamate or similar neuro-transmitters to help the post synaptic cell body to exceed the treshold.
+Excitatory synapses uses Glutamate or similar neuro-transmitters to help the post-synaptic cell body to exceed the treshold.
 
 ## Inhibition
-
 The neural networks work in the thin edge between the under- and over-activation.
 - Inhibition balances the excitation tzunami
 - Most salient pattern matches surpress less salients.
@@ -92,8 +91,8 @@ Cooperation of neurons lead to learning by Hebbian 'fire together wire together'
 It further depends on timing. If a pre-synaptic cell is a active a bit ahead of the post synaptic one, then the synapse strengthens.
 There are 2 forms of synaps change
 
-### Long term potentiation
-It requires simultaneous pre- and postsynaptic depolarization for its induction
+### Long term potentiation (LTP)
+LTP increases synapse strength if pre-synaptic neuron activates (sooner) than the postsynaptic one.
 
-### Long Term Depression
-
+### Long Term Depression (LTD)
+LTP decreases synapse strength if pre-synaptic neuron activates _later_ than the postsynaptic one.
