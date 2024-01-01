@@ -1,4 +1,12 @@
-## Is free will an illusion?
+## What is free will?
+
+### Is it independent from physics?
+
+In this case the universe is not casually closed. State changes can happen without predecessor physical event.
+The will of a supernatural agent influences the natural world.
+There are no reproducible experiments confirming such an affect.
+
+### Is it an illusion?
 
 In this thought experiment a procedural robot believes it has free will and in a way it does so:
 - The thinking of a robot is strictly governed by physical rules and algorithms in a CPU.
