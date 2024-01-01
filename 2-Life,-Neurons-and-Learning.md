@@ -82,7 +82,6 @@ Different neuron types have different processing specifics. From this long list 
 - The top N active neurons represent the pattern for higher levels.
 
 ## Learning
-
 - The pre-synaptic neuron's axon connects at a synapse to an axon of the post-synapctic neuron.<br>
 - The strength of the synapse can change, it is the learning. 
 - The change can depending on activation of the pre-synaptic neuron's axon (x) and the activation post-synaptic neuron (y).
@@ -90,37 +89,5 @@ Different neuron types have different processing specifics. From this long list 
 ### Hebbian learning: the fundamental process
 It is needed to learn the static structure of the world irrelevant to actions.<br>
 Cooperation of neurons lead to learning by Hebbian 'fire together wire together' rule <br> 
-Its further depends on timing. 
-If a pre-synaptic cell is a active a bit ahead of the post synaptic one, then the synapse strengthens.
+It further depends on timing. If a pre-synaptic cell is a active a bit ahead of the post synaptic one, then the synapse strengthens.
 
-### Competitive learning: existing constellations in the world
-Competitive learning is combination of Hebbian learning and inhibition. E.g. a network learns different shapes.<br>
-- Initially, each neuron has a random set of synapses to the input space.
-- When detecting a shape, some neurons are more active then the others.
-- Via lateral inhibitory connections, these neurons suppress the less active ones. The set of remaining active neurons is a population code. This active set represents the current shape. 
-- The learning performs adjustment of the detector synapses of the most active detector toward this current shape.
-
-### Error-driven learning: constellations relevant for action selection
-There are a lot of differences in the world which is not relevant to action selection. The agent doesn't need to learn all.
-This method narrows the learning to action relevancy of input patterns.<br>
-- Neural networks predict outcome of inference.
-- Then real outcome is detected and error is calculated between the expected and detected pattern.
-- The synapse strengths are updated proportional to the error level.
-
-### Reinforcement learning
-- The agent has action result predicting associator network modules.
-- The agent select the action with best associated result.
-- The agent performs that action.
-- The outcome is measured, and compared to the prediction.
-- The difference of prediction from the action outcome is the surprise, or prediction error.
-- The winning action module will learn by changing weights in order to decrease next prediction errors.
-- This saves energy for the agent, and gives evolutionary advantage for survival.
-
-In animals
-- The dopamine level is proportional to the surprise.
-- The dopamine sensitive synapses change their weights. 
-
-
-### Unified learning formula
-The refined version is the delta rule: dw = (x'y' - xy)e   
-Here x' and y' are the experienced, while x and y are the expected activation pre and post synaptic activations, e is the learning speed.
