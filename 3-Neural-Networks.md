@@ -1,7 +1,8 @@
 
-## Network
+## Neural network (NN)
 
-From many neurons, different purpose networks can be built.<br>
+A NN is a set of neurons connected to each other. From many neurons, different purpose networks can build up.<br>
+The NN associates from input patterns to output patterns.
 The brain does not process algebraic calculations directly: additions, multiplication, or any output=f(input).<br>
 It solves such problems by applying associations between many neural layers. <br>
 
@@ -11,19 +12,29 @@ A basic network has 3 layers:
 - Output
 
 The hidden layers can learn the hidden invariant regularities of the input.
-
 There can be inhibitory interconnection within each layer.
 
-## Classifier
+## Classifier NN
 
-The network associates different output patterns to different input patterns.
+The NN associates from input pattern in order to classify the input into categories.<br> 
+E.g. this is a dog, a cat, a fork, a stone.
+Later layers can decide what to do with that info.
 
-## Auto association
+## Recurent NN
 
+When neuron A has dendrite to axon of neuron B and B has one to axon of neuron A also, they form recurrenct network.<br>
+Without extra input, an initial activation can be maintained for a while.<br>
+Re-entrant network therefore can very fast store temporal patterns, without any synapse change.<br>
+Recurrency can be 
+- Horizontal: among cooperating modules
+- Vertical: via the abstraction pipeline
+
+As it can accumulate detectory information from multiple modalities and spots, it is a quick way of storing the current scene without need of learning it.<br>
+
+## Auto associator NN
 A part of a pattern is detected, then the network completes and recovers the full pattern.
 It speeds up the agent, which then shall not re-detect all the details needed for the decision.
 In the brain, the Hipocampus, and its CA3 area performs such operation.
-
 Each neuron has a dendrite to each other neuron: FCNN.
 
 ## Pattern separation
@@ -36,38 +47,22 @@ It can learn assigning separate neuron to different combinations of the same inp
 * input:  red, blue, rectangle, circle, 
 * output: redRectangle, blueRectangle, redCircle, blueCircle
 
-## Recurency
-
-When neuron A has dendrite to axon of neuron B and B has one to axon of neuron A also, they form recurrenct network.<br>
-Without extra input, an initial activation can be maintained for a while.<br>
-Re-entrant network therefore can very fast store temporal patterns, without any synapse change.<br>
-Recurrency can be 
-- Horizontal: among cooperating modules
-- Vertical: via the abstraction pipeline
-
-As it can accumulate detectory information from multiple modalities and spots, it is a quick way of storing the current scene without need of learning it.<br>
-
 ## Multiple constraint satisfaction
-
 Neurons which are active at once, learn to excite each other, representing a constellation.<br>
 Neurons which cannot be active at once, might represent alternatives, and learns to inhibit each other.<br>
 When a new detect arrives, one constellation can win and supress the alternative constellations via mutual inhibition.
 
 ## Disihibition
-
 It is inhibition of inhibition. An inhibitor connection inhibits the post synaptic cell, which would inhibit a 3rd cell.
 By 1st inhibition the 2nd inhibition weakens, and the 3rd cell remains more active.<br>
 Like neuron A's inhibitor neuron B is inhibited by neuron C, the B cannot inhibit A, which does not surpress neuron A's activation.<br>
-
 For example in Basal Ganglia the Thalamus activation is controlled by disinhibition.<br>
 
 ## Abstraction pipeline
-
 Brain modules are connected from direct input toward higher level abstractions.<br>
 E.g. the existing visual pipeline: V1, V2, V4, IT , MT modules.
 
 ## Convolution neural network
-
 It is a practical abstraction pipeline in artificial neural networks, used even in self-driving cars.<br>
 They are mimicking the visual abstraction pipeline.
 
