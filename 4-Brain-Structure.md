@@ -126,9 +126,9 @@ The human cortical column is composed of 6 layers. The layers from surface to de
 |L1|Far-range cross-connection to other cortical columns|
 |L2|Medium-range cross-connection to other cortical columns|
 |L3|Near-reange cross-connection to other cortical columns|
-|L4|Input from Thalamus-the-relay|
-|L5|BG loop and chain the output to next cortical columns forming a computational pipeline|
-|L6|Thalamic recurrent loop back to this cortical column to form a small FSM handling time dimension|
+|L4|Input from Thalamus-the-relay, stellar cells|
+|L5|BG loop and chain the output to next cortical columns forming a computational pipeline, pyramid cells|
+|L6|Thalamic recurrent loop back to this cortical column to form a small FSM handling time dimension, pyramid cells|
 
 ## Subcortical organs
 These organs lay under the Neocortex, and form more ancient organs, including the [Limbic system](https://en.wikipedia.org/wiki/Limbic_system) system.
