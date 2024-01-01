@@ -32,10 +32,10 @@ Recurrency can be
 As it can accumulate detectory information from multiple modalities and spots, it is a quick way of storing the current scene without need of learning it.<br>
 
 ## Auto associator NN
-A part of a pattern is detected, then the network completes and recovers the full pattern.
-It speeds up the agent, which then shall not re-detect all the details needed for the decision.
-In the brain, the Hipocampus, and its CA3 area performs such operation.
-Each neuron has a dendrite to each other neuron: FCNN.
+A part of a pattern is detected, then the network completes and recovers the full pattern.<br>
+It speeds up the agent, which then shall not re-detect all the details needed for the decision.<br>
+In the brain, the Hipocampus, and its CA3 area performs such operation.<br>
+Each neuron has a dendrite to each other neuron in a Fully connected NN (FCNN).
 
 ## Pattern separation
 Pattern auto completion does not work well to patterns with high overlap.
