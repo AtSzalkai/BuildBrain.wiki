@@ -83,10 +83,9 @@ It is important, because similar functions shall be implemented in the functiona
 
 |Module|Function|
 |--|--|
-|A1..A4|Audio abstraction pipelines, utilizing timed processing|
+|A1..A4|Audio abstraction pipeline, utilizing timed processing|
 
 ### Motor modules
-
 |Cortex|Function|
 |--|--|
 |Motor|Has pyramid cells with meters long axons to the muscles|
@@ -134,7 +133,7 @@ The human cortical column is composed of 6 layers. The layers from surface to de
 These organs lay under the Neocortex, and form more ancient organs, including the [Limbic system](https://en.wikipedia.org/wiki/Limbic_system) system.
 The Affective Neuroscience studies the behaviour of these areas.
 
-### ERC Entho-Rhynal Cortex, Grid cells
+### ERC: Entho-Rhynal Cortex, Grid cells
 Grid cells are used in representing location of the animal. <br>
 These cells have bell activation curves around a grid point.<br>
 There are more grid cell groups <br>
@@ -142,14 +141,14 @@ Cells of a group are active on one size grid with one rotation.<br>
 In general, cells of group_i are active by size_i with rotation_i.<br>
 Its grid cells binds location to the NC episode
 
-### Hipocampus
-It is responsible for instantly storing new episodes. It is strongly connected to ERC.
-
-|Module|Function|
+### HC: Hippocampus
+It is responsible for instantly storing new episodes, using pattern separation to avoid memory interference.<br>
+It gets input from ERC, auto-complete the pattern from memory, and send output back via ERC.
+|HC Module|Function|
 |--|--|
 |DG|Gets the input from ERC. Learn common part of the episodes, and separates patterns for CA3|
 |CA3|Auto-associator, learn and auto complete unique part of episodes|
-|CA1|Decode a completed episode for NC|
+|CA1|Decode a completed episode and send to NC via ERC|
 
 ### Hipocampus and Place cells
 ERC Grid cells are the input to place cells.<br>
