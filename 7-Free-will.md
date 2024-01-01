@@ -19,3 +19,7 @@ In this thought experiment a procedural robot believes it has free will and in a
 
 The robot _decided_ to behave a specific way in a situation, and it could execute the decision, therefore it will have the illusion that it has free will.<br>
 Animals and human beings, when their brain is working by the physical rules, might also develop the illusion of free will.
+
+## Books & Articles
+
+* [Being You: A New Science of Consciousness](https://www.amazon.com/Being-You-New-Science-Consciousness/dp/1524742872) Chapter 11.
