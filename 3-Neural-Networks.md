@@ -84,6 +84,7 @@ With the example of a network learning different shapes:
 - The set of remaining active neurons is a population code. 
 - This active set represents the current shape toward the system.
 - The learning performs adjustment of the detector synapses of the most active detector toward this current shape.
+See [Wiki](https://en.wikipedia.org/wiki/Competitive_learning)
 
 ### Error-driven learning: constellations relevant for action selection
 Hebbian learning is less powerful than learning method that gain from error signals.<br>
@@ -92,6 +93,7 @@ Also, there are a lot of differences in the world which is not relevant to actio
 - Neural networks predict outcome of inference.
 - Then real outcome is detected and error is calculated between the expected and detected pattern.
 - The synapse strengths are updated proportional to the error level.
+See [Wiki](https://en.wikipedia.org/wiki/Error-driven_learning)
 
 ### Reinforcement learning
 - It narrows the learning to action relevancy of input patterns.
