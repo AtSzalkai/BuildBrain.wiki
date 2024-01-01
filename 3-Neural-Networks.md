@@ -80,7 +80,8 @@ Competitive learning is combination of Hebbian learning and inhibition. E.g. a n
 - The learning performs adjustment of the detector synapses of the most active detector toward this current shape.
 
 ### Error-driven learning: constellations relevant for action selection
-There are a lot of differences in the world which is not relevant to action selection. The agent doesn't need to learn all.
+Hebbian learning is less powerful than learning method that gain from error signals.<br>
+Also, there are a lot of differences in the world which is not relevant to action selection. The agent doesn't need to learn all.
 This method narrows the learning to action relevancy of input patterns.<br>
 - Neural networks predict outcome of inference.
 - Then real outcome is detected and error is calculated between the expected and detected pattern.
