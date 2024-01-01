@@ -90,4 +90,10 @@ Different neuron types have different processing specifics. From this long list 
 It is needed to learn the static structure of the world irrelevant to actions.<br>
 Cooperation of neurons lead to learning by Hebbian 'fire together wire together' rule <br> 
 It further depends on timing. If a pre-synaptic cell is a active a bit ahead of the post synaptic one, then the synapse strengthens.
+There are 2 forms of synaps change
+
+### Long term potentiation
+It requires simultaneous pre- and postsynaptic depolarization for its induction
+
+### Long Term Depression
 
