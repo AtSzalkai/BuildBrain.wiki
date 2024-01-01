@@ -87,13 +87,10 @@ Different neuron types have different processing specifics. From this long list 
 - The strength of the synapse can change, it is the learning. 
 - The change can depending on activation of the pre-synaptic neuron's axon (x) and the activation post-synaptic neuron (y).
 
-One method of the change is uses the Hebb rule: 'Fire together, wire together'.
-Its further depends on timing. A refined version is the delta rule: dw = (x'y' - xy)e   
-Here x' and y' are the experienced, while x and y are the expected activation.
-
 ### Hebbian learning
 It is needed to learn the static structure of the world irrelevant to actions.<br>
 Cooperation of neurons lead to learning by Hebbian 'fire together wire together' rule <br> 
+Its further depends on timing. 
 If a pre-synaptic cell is a active a bit ahead of the post synaptic one, then the synapse strengthens.
 
 ### Error-driven learning
@@ -108,6 +105,10 @@ The outcome of an action is predicted.<br>
 The action outcome is measured, and compared to the original prediction.<br>
 The dopamine level is proportional to the 'surprise': the prediction error.<br>
 The dopamine sensitive synapses change weights.<br> 
+
+### Unified version of above
+A refined version is the delta rule: dw = (x'y' - xy)e   
+Here x' and y' are the experienced, while x and y are the expected activation pre and post synaptic activations, e is the learning speed.
 
 ### Competitive learning
 Competitive learning is combination of Hebbian learning and inhibition. E.g. a network learns different shapes.<br>
