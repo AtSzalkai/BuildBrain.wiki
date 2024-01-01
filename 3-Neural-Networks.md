@@ -14,13 +14,15 @@ A basic network has 3 layers:
 The hidden layers can learn the hidden invariant regularities of the input.
 There can be inhibitory interconnection within each layer.
 
-## Classifier NN
+## Types of networks
+
+### Classifier NN
 
 The NN associates from input pattern in order to classify the input into categories.<br> 
 E.g. this is a dog, a cat, a fork, a stone.
 Later layers can decide what to do with that info.
 
-## Recurent NN
+### Recurent NN
 
 When neuron A has dendrite to axon of neuron B and B has one to axon of neuron A also, they form recurrenct network.<br>
 Without extra input, an initial activation can be maintained for a while.<br>
@@ -31,13 +33,15 @@ Recurrency can be
 
 As it can accumulate detectory information from multiple modalities and spots, it is a quick way of storing the current scene without need of learning it.<br>
 
-## Auto associator NN
+### Auto associator NN
 A part of a pattern is detected, then the network completes and recovers the full pattern.<br>
 It speeds up the agent, which then shall not re-detect all the details needed for the decision.<br>
 In the brain, the Hipocampus, and its CA3 area performs such operation.<br>
 Each neuron has a dendrite to each other neuron in a Fully connected NN (FCNN).
 
-## Pattern separation
+## Network processes
+
+### Pattern separation
 Pattern auto completion does not work well to patterns with high overlap.
 This interference shall be avoided.
 
@@ -47,22 +51,22 @@ It can learn assigning separate neuron to different combinations of the same inp
 * input:  red, blue, rectangle, circle, 
 * output: redRectangle, blueRectangle, redCircle, blueCircle
 
-## Multiple constraint satisfaction
+### Multiple constraint satisfaction
 Neurons which are active at once, learn to excite each other, representing a constellation.<br>
 Neurons which cannot be active at once, might represent alternatives, and learns to inhibit each other.<br>
 When a new detect arrives, one constellation can win and supress the alternative constellations via mutual inhibition.
 
-## Disihibition
+### Disihibition
 It is inhibition of inhibition. An inhibitor connection inhibits the post synaptic cell, which would inhibit a 3rd cell.
 By 1st inhibition the 2nd inhibition weakens, and the 3rd cell remains more active.<br>
 Like neuron A's inhibitor neuron B is inhibited by neuron C, the B cannot inhibit A, which does not surpress neuron A's activation.<br>
 For example in Basal Ganglia the Thalamus activation is controlled by disinhibition.<br>
 
-## Abstraction pipeline
+### Abstraction pipeline
 Brain modules are connected from direct input toward higher level abstractions.<br>
 E.g. the existing visual pipeline: V1, V2, V4, IT , MT modules.
 
-## Convolution neural network
+### Convolution neural network
 It is a practical abstraction pipeline in artificial neural networks, used even in self-driving cars.<br>
 They are mimicking the visual abstraction pipeline.
 
