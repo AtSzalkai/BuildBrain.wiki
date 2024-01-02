@@ -158,8 +158,18 @@ The room is covered by constellations of one cell from each group.<br>
 Place cells can even integrate other info, such as weather or social or mental conditions.<br>
 
 ### Thalamus
-- Direct Pathway: Go
-- Indirect pathway: NoGo
+- Inputs from all parts of the cortex and subcortical areas. 
+- Exists similarly in animals with much smaller neocortex than human one.
+
+It works with cerebral cortex to create feedback by 
+- passing info from NC column to other NC column L4 neurons.
+- with integration occuring both in the thalamic and cortical centers.
+Info flow is mediated by action of its supragranular cells, 
+while additional info from external/internal environment is integrated by Thalamus.
+
+It takes part in decision making as implements two pathways:
+- Direct Pathway (Go) supports continuing an action.
+- Indirect pathway (NoGo) stopping the action.
 
 ### Thalamo-Cortical loop
 Brain implement computations via cooperation of Thalamus, NC and BG.<br>
