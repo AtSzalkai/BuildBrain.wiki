@@ -181,29 +181,25 @@ It takes part in decision making as implements two pathways:
 - Direct Pathway (Go) supports continuing an action.
 - Indirect pathway (NoGo) stopping the action.
 
-### Thalamo-Cortical loops
+### Thalamo-Cortical-BG loops
 Brain implement computations via cooperation of Thalamus, NC and BG.<br>
 Using the data storage feature of L6-Thal connection, you can imagine NC az an excell sheet.<br>
 The excell cells are the cortical columns, and calculations are the interconnections among them.<br>
 The BG helsp selecting the calculaton with the most promising result.
 
-NC-BG-Thal loops
-
+The NC-BG-Thalamic loops:
 |Organ|1|2|3|4|5|
 |--|--|--|--|--|--|
-|NC|Motor|OculoMot|PFC|OrbitoFrontal|Cingulate|
-|BG|Putam|Cuadate|Cuadate|Cuadate|VStrat|
+|NC|Motor|OculoMotor|PFC|OrbitoFrontal|Cingulate|
+|BG|Putamen|Cuadate|Cuadate|Cuadate|VStrat|
 |Thalamus|VL|VA/MD|VAMD|VAMD|MD|
 
 BG controls the NC action selection
-- include cognitive abstract in higher-level cognitive PFC
-- OFC encodes REWARD associated with possible stimulus outcomes
-  BG drive updating of these representations by of contingencies in the env. 
-- ACC encodes COST (time, effort, uncertainty) of motor actions, 
-  BG help control updating these costs. 
-> BG role more abstract frontal areas as controlling working memory updating
-
+- Includes cognitive abstract modules from higher-level cognitive PFC.
+- OFC encodes REWARD associated with possible stimulus outcomes. BG drive updating of these representations by of contingencies in the env. 
+- ACC encodes COST (time, effort, uncertainty) of motor actions, BG help control updating these costs. 
+- BG connects to more abstract frontal areas as controlling working memory updating
 
 ### Corpus callosum
 It connects the similar organs of the left and right hemisphere of the brain.
-
+For eppileptic patients it was surgically cut in the past.
