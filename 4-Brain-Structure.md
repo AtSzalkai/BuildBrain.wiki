@@ -78,9 +78,11 @@ NC modules have a characteristic depending on their locations.
 |Front-back|motor, action, timing|detect, integrate|
 |Dorsal-ventral|where,location,how|what, object|
 
+### Functional NC modules
+Their function also depends on which part of which subcortical organ they are connected to, such as Thalamus or BG.<br>
+If you create agents, they need similar modules.
 
 ### Visual modules
-
 |Module|Function|
 |--|--|
 |V1, V2, V4|Visual abstraction pipelines|
@@ -89,7 +91,6 @@ NC modules have a characteristic depending on their locations.
 |FFE|Face and similar object differentiation|
 
 ### Audio modules
-
 |Module|Function|
 |--|--|
 |A1..A4|Audio abstraction pipeline, utilizing timed processing|
@@ -104,12 +105,12 @@ NC modules have a characteristic depending on their locations.
 ### DLPFC: Dorso-Lateral Prefrontal Cortex
 - As frontal, it is about actions.
 - As lateral, it is more logical.
-- As dorsal, it is mainly connected to..
+- As dorsal, it is mainly connected to dorsal part of Thalamus.
 
 ### VLPFC: Ventro-Laterial  Prefrontal Cortex
 - As frontal, it is about actions.
 - As lateral, it is more logical.
-- As ventral, it is mainly connected to..
+- As ventral, it is mainly connected to ventral part of Thalamus.
 
 ### OFC: Orbito Frontal Cortex
 - As frontal, it is about actions.
@@ -180,11 +181,28 @@ It takes part in decision making as implements two pathways:
 - Direct Pathway (Go) supports continuing an action.
 - Indirect pathway (NoGo) stopping the action.
 
-### Thalamo-Cortical loop
+### Thalamo-Cortical loops
 Brain implement computations via cooperation of Thalamus, NC and BG.<br>
 Using the data storage feature of L6-Thal connection, you can imagine NC az an excell sheet.<br>
 The excell cells are the cortical columns, and calculations are the interconnections among them.<br>
 The BG helsp selecting the calculaton with the most promising result.
+
+NC-BG-Thal loops
+
+|Organ|1|2|3|4|5|
+|--|--|--|--|--|--|
+|NC|Motor|OculoMot|PFC|OrbitoFrontal|Cingulate|
+|BG|Putam|Cuadate|Cuadate|Cuadate|VStrat|
+|Thalamus|VL|VA/MD|VAMD|VAMD|MD|
+
+BG controls the NC action selection
+- include cognitive abstract in higher-level cognitive PFC
+- OFC encodes REWARD associated with possible stimulus outcomes
+  BG drive updating of these representations by of contingencies in the env. 
+- ACC encodes COST (time, effort, uncertainty) of motor actions, 
+  BG help control updating these costs. 
+> BG role more abstract frontal areas as controlling working memory updating
+
 
 ### Corpus callosum
 It connects the similar organs of the left and right hemisphere of the brain.
