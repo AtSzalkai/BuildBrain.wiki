@@ -88,7 +88,7 @@ If you create agents, they need similar modules.
 |V1, V2, V4|Visual abstraction pipelines|
 |IT|Object recognition|
 |MT|Movement recognition|
-|FFE|Face and similar object differentiation|
+|FFE|Differentiates between faces or any similar looking objects|
 
 ### Audio modules
 |Module|Function|
