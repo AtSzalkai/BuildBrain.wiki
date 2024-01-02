@@ -4,7 +4,7 @@ There are hundreds of pages about brain mechanisms, we tried to pick the relevan
 This book intends to give an overview of the whole, not digging too deep into each available scientific details.<br>
 
 ## Functional model
-Functional model does almost the same job as the original system, but
+The functional model of a system does almost the same job as the original one, but
 - can be run on different substrate
 - can perform the same calculations even different way
 
