@@ -71,11 +71,12 @@ The regions have connected modules of different functions.<br>
 It is important, because similar functions shall be implemented in the functional model of the Brain, with similar connections.<br>
 
 ### Location dependant characteristics
-
-|Axis|Function
+NC modules have a characteristic depending on their locations.
+|Axis|Function|
 |--|--|
 |Medial-|Hot, motivation |
 |-lateral|Cold, logic|
+|--|--|
 |Dorsal-|motor,where,how|
 |-ventral|detect,what|
 
