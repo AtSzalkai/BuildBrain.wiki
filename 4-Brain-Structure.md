@@ -67,8 +67,18 @@ The Cognitive Neuroscience studies the processes of the NC.
 |Frontal|FC|First order motor control, high order behavior parameter recurrent store|
 |Frontal Pole|FP|Maintains long term goals. Learns culture. Cooperates in society|
 
-The regions have connected modules of different functions.
+The regions have connected modules of different functions.<br>
 It is important, because similar functions shall be implemented in the functional model of the Brain, with similar connections.<br>
+
+### Location dependant characteristics
+
+|Axis|Function
+|--|--|
+|Medial-|Hot, motivation |
+|-lateral|Cold, logic|
+|Dorsal-|motor,where,how|
+|-ventral|detect,what|
+
 
 ### Visual modules
 
