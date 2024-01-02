@@ -72,13 +72,11 @@ It is important, because similar functions shall be implemented in the functiona
 
 ### Location dependant characteristics
 NC modules have a characteristic depending on their locations.
-|Axis|Function|
-|--|--|
-|Medial-|Hot, motivation |
-|-lateral|Cold, logic|
-|--|--|
-|Dorsal-|motor,where,how|
-|-ventral|detect,what|
+|Axis|Nature|Nature|
+|--|--|--|
+|Medial-lateral|Hot, motivation|Cold, logic|
+|Upper-lower|detect, integrate|motor, action, timing|
+|Dorsal-ventral|where,how|what|
 
 
 ### Visual modules
