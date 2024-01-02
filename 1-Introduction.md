@@ -1,6 +1,7 @@
-I think it is as important to write enough details as not writing too much.<br>
-There are hundreds of pages in this topic, however when developing a model, that cannot be kept in mind at once.<br>
-This book more intends helping to overview the whole than digging deep into many scientific details.
+Our goal is developing a model for building artificial agent.<br>
+It is as important to write enough details as not writing too much.<br>
+There are hundreds of pages about brain mechanisms, we tried to pick the relevant details from them.<br>
+This book intends to give an overview of the whole, not digging too deep into each available scientific details.<br>
 
 ## Functional model
 Functional model does almost the same job as the original system, but
