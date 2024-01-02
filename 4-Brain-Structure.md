@@ -75,8 +75,8 @@ NC modules have a characteristic depending on their locations.
 |Axis|Nature|Nature|
 |--|--|--|
 |Medial-lateral|Hot, motivation|Cold, logic|
-|Upper-lower|detect, integrate|motor, action, timing|
-|Dorsal-ventral|where,how|what|
+|Front-back|motor, action, timing|detect, integrate|
+|Dorsal-ventral|where,location,how|what, object|
 
 
 ### Visual modules
