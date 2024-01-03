@@ -72,6 +72,7 @@ They are mimicking the visual abstraction pipeline.
 
 ## Synchron in networks
 
+The syncronous cooperation enables neurons to fire at once, achieve target activation, and helps learning.
 There are some known brain timer signal frequences.
 [Neural_oscillation](https://en.wikipedia.org/wiki/Neural_oscillation)
 |Name|Function|Hz|Amplitude|
