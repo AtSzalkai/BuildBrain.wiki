@@ -70,6 +70,19 @@ E.g. the existing visual pipeline: V1, V2, V4, IT , MT modules.
 It is a practical abstraction pipeline in artificial neural networks, used even in self-driving cars.<br>
 They are mimicking the visual abstraction pipeline.
 
+## Synchron in networks
+
+There are some known brain timer signal frequences.
+[Neural_oscillation](https://en.wikipedia.org/wiki/Neural_oscillation)
+|Name|Function|Hz|Amplitude|
+|--|--|--|--|
+|Gamma|Stress|30-40||
+|Beta|Alert, working|13-30|lowest|
+|Alpha|Relax, eyes closed|8-12|low|
+|Theta|Free flow|4-7|high|
+|Delta|Sleep|0.1-3|highest|
+
+
 ## Learning in networks
 
 ### Competitive learning: existing constellations in the world
