@@ -77,8 +77,8 @@ There are some known brain timer signal frequences.
 [Neural_oscillation](https://en.wikipedia.org/wiki/Neural_oscillation)
 |Name|Function|Hz|Amplitude|
 |--|--|--|--|
-|Gamma|Stress|30-40||
-|Beta|Alert, working|13-30|lowest|
+|Gamma|Stress|30-40|smaller|
+|Beta|Alert, working|13-30|small|
 |Alpha|Relax, eyes closed|8-12|low|
 |Theta|Free flow|4-7|high|
 |Delta|Sleep|0.1-3|highest|
