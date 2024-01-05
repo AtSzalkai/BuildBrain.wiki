@@ -39,6 +39,12 @@ It speeds up the agent, which then shall not re-detect all the details needed fo
 In the brain, the Hipocampus, and its CA3 area performs such operation.<br>
 Each neuron has a dendrite to each other neuron in a Fully connected NN (FCNN).
 
+### Convolutional NN (CNN)
+
+In CNN, repeated detectors are applied periodically in more dimensions to the input.
+More layers of such detectors enable higher level interpretation, such as image recognition.
+See [Wiki](https://en.wikipedia.org/wiki/Convolutional_neural_network)
+
 ## Network processes
 
 ### Pattern separation
@@ -127,7 +133,7 @@ In animals
 
 ### Unified learning formula
 The refined version is the delta rule: dw = (x'y' - xy)e   
-Here x' and y' are the experienced, while x and y are the expected activation pre and post synaptic activations, e is the learning speed.
+Here x' and y' are the experienced, while x and y are the expected pre and post synaptic activations, e is the learning speed mutliplier, less than 1.
 
 ## Network as Rule processor
 
