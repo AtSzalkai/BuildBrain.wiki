@@ -49,6 +49,7 @@ There are more kinds of layers:
 |Convolution|Feature detector such / - O shapes|
 |Pool|Summarizes the result of close (e.g. 2x2) convolution blocks|
 |Fully connected|Classic network with connection from each input to each output cells|
+
 See [Wiki](https://en.wikipedia.org/wiki/Convolutional_neural_network)
 
 ## Network processes
