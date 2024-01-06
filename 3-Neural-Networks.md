@@ -39,10 +39,16 @@ It speeds up the agent, which then shall not re-detect all the details needed fo
 In the brain, the Hipocampus, and its CA3 area performs such operation.<br>
 Each neuron has a dendrite to each other neuron in a Fully connected NN (FCNN).
 
-### Convolutional NN (CNN)
+### Convolutional NN
 
-In CNN, repeated detectors are applied periodically in more dimensions to the input.
+In CNN, multiple feature detectors are repeated in more dimensions to the input.
 More layers of such detectors enable higher level interpretation, such as image recognition.
+There are more kinds of layers:
+|Type|Function|
+|--|--|
+|Convolution|Feature detector such / - O shapes|
+|Pool|Summarizes the result of close (e.g. 2x2) convolution blocks|
+|Fully connected|Classic network with connection from each input to each output cells|
 See [Wiki](https://en.wikipedia.org/wiki/Convolutional_neural_network)
 
 ## Network processes
