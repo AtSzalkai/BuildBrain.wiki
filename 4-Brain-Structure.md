@@ -144,16 +144,29 @@ These organs lay under the Neocortex, and form more ancient organs, including th
 The Affective Neuroscience studies the behaviour of these areas.
 
 ### ERC: Entho-Rhynal Cortex, Grid cells
-Grid cells are used in representing location of the animal. <br>
-These cells have bell activation curves around a grid point.<br>
+ERC collects the location relevant info: its structure and boundaries. <br>
+It has among all:
+- Grid cells binds location to the NC episode
+- Boundary cells
+
+### Grid cells 
+- are used in representing location of the animal.
+- have bell activation curves around a grid point.
+
 There are more grid cell groups <br>
 Cells of a group are active on one size grid with one rotation.<br>
 In general, cells of group_i are active by size_i with rotation_i.<br>
-Its grid cells binds location to the NC episode
 
 ### HC: Hippocampus
-It is responsible for instantly storing new episodes, using pattern separation to avoid memory interference.<br>
-It gets input from ERC, auto-complete the pattern from memory, and send output back via ERC.
+HC is responsible for instantly storing new episodes.<br> 
+- gets input from the ERC
+- applies pattern separation in DG to avoid interference among similar events <br>
+- stores the pattern in CA3
+- auto-completes the pattern in CA3
+- reconstruct original pattern from the internal format in CA1
+- send output back via ERC.
+- rest of the brain activated by ERC to remember the original memory.
+
 |HC Module|Function|
 |--|--|
 |DG|Gets the input from ERC. Learn common part of the episodes, and separates patterns for CA3|
