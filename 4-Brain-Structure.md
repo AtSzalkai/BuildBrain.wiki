@@ -155,7 +155,15 @@ It has among all:
 
 There are more grid cell groups <br>
 Cells of a group are active on one size grid with one rotation.<br>
+
 In general, cells of group_i are active by size_i with rotation_i.<br>
+
+### Place cells
+ERC Grid cells are the input to place cells.<br>
+Place cells detect constellation of grid cells.<br>
+One cell of each group is active on one location of the room.<br>
+The room is covered by constellations of one cell from each group.<br>
+Place cells can even integrate other info, such as weather or social or mental conditions.<br>
 
 ### HC: Hippocampus
 HC is responsible for instantly storing new episodes.<br> 
@@ -172,13 +180,6 @@ HC is responsible for instantly storing new episodes.<br>
 |DG|Gets the input from ERC. Learn common part of the episodes, and separates patterns for CA3|
 |CA3|Auto-associator, learn and auto complete unique part of episodes|
 |CA1|Decode a completed episode and send to NC via ERC|
-
-### Hipocampus and Place cells
-ERC Grid cells are the input to place cells.<br>
-Place cells detect constellation of grid cells.<br>
-One cell of each group is active on one location of the room.<br>
-The room is covered by constellations of one cell from each group.<br>
-Place cells can even integrate other info, such as weather or social or mental conditions.<br>
 
 ### Thalamus
 - Inputs from all parts of the cortex and subcortical areas. 
