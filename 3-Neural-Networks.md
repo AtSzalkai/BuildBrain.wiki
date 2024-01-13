@@ -138,9 +138,17 @@ In animals
 - The dopamine level is proportional to the surprise.
 - The dopamine sensitive synapses change their weights. 
 
-### Unified learning formula
-The refined version is the delta rule: dw = (x'y' - xy)e   
-Here x' and y' are the experienced, while x and y are the expected pre and post synaptic activations, e is the learning speed mutliplier, less than 1.
+### Learning formulas
+
+x: pre-synaptic activation<br>
+y: post-synaptic activation.<br>
+w: weight (or strength) of the synapse. <br>
+dw: chane of w (synapse strength). <br>
+e is the learning speed mutliplier, less than 1.<br>
+
+- Hebbian learning: dw = e*y*(x-w) <br>
+- Constrastive version is the delta rule: dw = (x'y' - xy)e <br> 
+  x' and y': experienced, while x and y are the expected activations.
 
 ## Network as Rule processor
 
