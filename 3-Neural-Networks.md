@@ -144,11 +144,11 @@ x: pre-synaptic activation<br>
 y: post-synaptic activation.<br>
 w: weight (or strength) of the synapse. <br>
 dw: chane of w (synapse strength). <br>
-e is the learning speed mutliplier, less than 1.<br>
-
-- Hebbian learning: dw = e*y*(x-w) <br>
-- Constrastive version is the delta rule: dw = (x'y' - xy)e <br> 
-  x' and y': experienced, while x and y are the expected activations.
+e: learning speed, less than 1.<br>
+- Hebbian learning: dw = e * y * (x-w) <br>
+- Constrastive version is the delta rule: dw = (x'y' - xy) * e <br> 
+  x' y': experienced activations <Br>
+  x  y : are the expected activations.
 
 ## Network as Rule processor
 
