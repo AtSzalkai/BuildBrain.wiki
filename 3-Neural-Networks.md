@@ -140,15 +140,14 @@ In animals
 
 ### Learning formulas
 
-x: pre-synaptic activation<br>
-y: post-synaptic activation.<br>
+x: target pre-synaptic activation<br>
+y: target post-synaptic activation.<br>
 w: weight (or strength) of the synapse. <br>
 dw: chane of w (synapse strength). <br>
 e: learning speed, less than 1.<br>
 - Hebbian learning: dw = e * y * (x-w) <br>
-- Constrastive version is the delta rule: dw = (x' * y' - x * y) * e <br> 
-  x' y': experienced activations <Br>
-  x  y : expected activations.
+- Constrastive version is the delta rule: dw = (x * y - x' * y') * e <br> 
+  x' y': expected or predicted activations.<br>
 
 ## Network as Rule processor
 
