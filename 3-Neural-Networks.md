@@ -146,9 +146,9 @@ w: weight (or strength) of the synapse. <br>
 dw: chane of w (synapse strength). <br>
 e: learning speed, less than 1.<br>
 - Hebbian learning: dw = e * y * (x-w) <br>
-- Constrastive version is the delta rule: dw = (x'y' - xy) * e <br> 
+- Constrastive version is the delta rule: dw = (x' * y' - x * y) * e <br> 
   x' y': experienced activations <Br>
-  x  y : are the expected activations.
+  x  y : expected activations.
 
 ## Network as Rule processor
 
