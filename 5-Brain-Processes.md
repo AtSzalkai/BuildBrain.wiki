@@ -43,7 +43,7 @@ Bayesian Theory helps selecting which event H is the most probable cause of the 
 Brain calculations are based on actions and the detected results of these actions, as proposed by the [book of Buzsaki](https://www.amazon.com/Brain-Inside-Out-Gy-C3-B6rgy-Buzs-C3-A1ki-ebook-dp-B07QMY6MQ9/dp/B07QMY6MQ9/ref=mt_other?_encoding=UTF8&me=&qid=).
 The earliest task in evolution history of neurons was to initiate movements, by activating the muscles.
 In more advanced agents, the movement is improved by sensory data. But the detection plays only secondary role.
-This conclusion is supported by the fact, that in the sensory stream there are twice as many axons from hisher layers downward to sensors, than from bottom up from the sensors to the higher abstract areas.
+This conclusion is supported by the fact, that in the sensory stream there are twice as many axons from the higher abstract layers downward to sensors, than from bottom up from the sensors to the higher abstract areas.
 This means that the brain 
 * predict what it will detect
 * then compare the detect with the prediction
