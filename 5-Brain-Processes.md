@@ -38,12 +38,12 @@ Bayesian Theory helps selecting which event H is the most probable cause of the 
 * P(H|D) = P(D|H)*P(H)/P(D) is the formula if we know how surely H causes D; then detecting D how sure was H the cause. 
 * This way, after detecting D, an algorithm can loop through H external events, and find the most probable one.
 
-## Inside-out
+## The inside-out approach
 
-Brain calculations are based on actions and detected results of actions as proposed by the [book of Buzsaki](https://www.amazon.com/Brain-Inside-Out-Gy-C3-B6rgy-Buzs-C3-A1ki-ebook-dp-B07QMY6MQ9/dp/B07QMY6MQ9/ref=mt_other?_encoding=UTF8&me=&qid=)
-The earliest task of neurons was initiating movements by activating muscles.
-In more advanced agents the movement respects sensory data, but it is only second in the line.
-In the sensory stream there are twice as many axons from top downward to sensors than bottom up from sensors to abstract areas.
+Brain calculations are based on actions and the detected results of these actions, as proposed by the [book of Buzsaki].(https://www.amazon.com/Brain-Inside-Out-Gy-C3-B6rgy-Buzs-C3-A1ki-ebook-dp-B07QMY6MQ9/dp/B07QMY6MQ9/ref=mt_other?_encoding=UTF8&me=&qid=)
+The earliest task in evolution history of neurons was to initiate movements, by activating the muscles.
+In more advanced agents, the movement is improved by sensory data. But the detection plays only secondary role.
+This conclusion is supported by the fact, that in the sensory stream there are twice as many axons from hisher layers downward to sensors, than from bottom up from the sensors to the higher abstract areas.
 This means that the brain 
 * predict what it will detect
 * then compare the detect with the prediction
