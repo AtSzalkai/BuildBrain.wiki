@@ -294,3 +294,110 @@ Yes, you will recognize that the object is missing when you turn back. This abil
 - **Gradual Changes:** If an object is slowly removed while you’re not looking, it might not trigger an immediate response.  
 
 Overall, the brain is **very good at detecting sudden, unexpected changes**, but attention and memory strength play a crucial role! 🚀
+
+> How do brain stores the current situation?
+
+The human brain stores information about the current situation through a complex network of neural connections. Let’s explore how this process works:
+
+Circuitry for Contextual Memory Retrieval:
+The brain contains specialized circuitry that retrieves memories appropriate for the current context. This circuitry spans long distances within the brain and involves communication between specific brain structures.
+One critical pathway involves the following brain regions:
+
+Ventral Hippocampus (vHPC): Located in the lower part of the brain, the ventral hippocampus plays a role in memory formation and context-based memory retrieval.
+
+Prefrontal Cortex (mPFC): The prefrontal cortex is thought to be a coordinator, helping integrate information and guide decision-making.
+
+Dorsal Hippocampus (dHPC): Near the top of the brain, the dorsal hippocampus is also involved in memory processes.
+Information flows from vHPC to mPFC and then back to dHPC, allowing the brain to select relevant memories based on the current situation1.
+
+Synaptic Changes:
+Memory storage in the brain involves changing the physical properties of neural connections called synapses.
+Neurons communicate with each other through an electrochemical system. When we experience something, synapses between neurons adapt and strengthen.
+These changes occur through processes like long-term potentiation (LTP) and long-term depression (LTD), which modify synaptic strength.
+Essentially, the brain reshapes itself with each new memory, creating unique patterns of connectivity2.
+
+Engram Cells:
+Engram cells are groups of brain cells that change and hold information based on specific experiences.
+These cells allow us to recall past experiences later.
+Researchers have used genetic techniques and optogenetics to monitor the formation of new connections between engram cells, revealing molecular mechanisms mediated by synaptic proteins3.
+
+Dynamic Process:
+Memory is not static; it continually unfolds.
+Initial details of an experience take shape in memory, and the brain’s representation of that information evolves over time.
+Factors like attention, emotional significance, and repetition influence memory storage and retrieval4.
+
+In summary, the brain’s ability to store information about the current situation involves intricate neural networks, synaptic changes, and dynamic processes. Understanding these mechanisms has implications for various brain disorders that affect memory1.
+
+> How does the brain represent the surrounding objects with locations?
+
+
+The Where of What: How Brains Represent Thousands of Objects
+
+Neuroscientists have long sought to understand how the brain represents various objects. While specific brain areas, such as the fusiform face area (FFA) for recognizing faces and the parahippocampal place area (PPA) for places, have been identified, it’s not feasible to have dedicated hubs for all the thousands of object categories we recognize. Instead, the brain organizes concepts along a continuous map.
+
+Here’s how it works:
+
+Continuous Mapping:
+The brain arranges a vast range of categories based on different qualities, such as whether they are moving or still, biological or artificial.
+Areas representing similar concepts (e.g., cars and motorcycles, animals and humans) tend to be close together, while disparate categories are farther apart.
+This efficient arrangement minimizes the length of neural connections, optimizing energy usage1.
+
+Richer Picture of Brain Geography:
+Unlike earlier studies that matched single categories with specific regions (like faces and the FFA), these new maps provide a more comprehensive view.
+Imagine the brain as a mountain range, with peaks representing how strongly different parts respond to specific concepts. The FFA is like Everest—it fires most strongly for faces and is readily identifiable.
+However, the brain’s organization isn’t a neat wave of categories; it’s more like a messy palette, with consistent patterns across individuals1.
+
+In summary, the brain’s representation of surrounding objects involves intricate mappings, efficient organization, and continuous gradients—far beyond what earlier studies revealed.
+
+> Prediction in neural network
+
+A neural network predicts by processing input data through multiple layers of interconnected nodes (neurons). Here’s a simplified overview of how it works:
+
+1. **Input Layer**: The data is fed into the network through the input layer, where each node corresponds to a feature of the input.
+
+2. **Hidden Layers**: The input is passed through one or more hidden layers. Each neuron in these layers performs a weighted sum of its inputs, applies an activation function (like ReLU or sigmoid), and passes the result to the next layer. This process helps the network learn complex patterns and relationships.
+
+3. **Output Layer**: After processing through the hidden layers, the final output layer produces the prediction. For classification tasks, it might output probabilities for different classes; for regression tasks, it produces a continuous value.
+
+4. **Training**: The network learns by adjusting the weights based on the error of its predictions compared to the actual outcomes (using a method like backpropagation). This process involves minimizing a loss function over many iterations, allowing the model to improve its predictions over time.
+
+5. **Inference**: Once trained, the neural network can take new, unseen data and produce predictions based on the patterns it has learned.
+
+By combining these steps, neural networks can effectively model complex relationships in data and make accurate predictions.	
+
+_____________________________________________________
+[Defauult Mode Network]
+
+https://www.youtube.com/watch?v=vX0yPnRCNHA
+
+The default mode network (DMN) in the human brain is a set of interconnected brain regions that become active when the brain is at rest and not focused on the external environment. This network is most active during introspection, daydreaming, or when the mind is wandering. Here's a breakdown of its main roles:
+
+### 1. **Self-Referential Thinking**
+   - The DMN is involved in thinking about oneself, such as reflecting on past experiences, imagining future events, and understanding one's emotions and actions.
+   - This includes processes like recalling autobiographical memories and evaluating personal traits.
+
+### 2. **Social Cognition**
+   - It plays a role in understanding others' thoughts and emotions, known as "theory of mind."
+   - This is crucial for empathy and predicting others' behavior in social situations.
+
+### 3. **Mind-Wandering**
+   - The DMN is active during spontaneous thought processes, such as daydreaming or letting one's thoughts flow freely.
+   - These moments are thought to support creativity and problem-solving by allowing the mind to explore ideas unconstrained.
+
+### 4. **Future Planning and Imagination**
+   - The DMN helps simulate possible future scenarios, aiding in decision-making and preparation for potential challenges.
+   - It allows the brain to "rehearse" actions or strategies mentally before carrying them out.
+
+### 5. **Integration of Information**
+   - The network integrates information from various sensory and cognitive processes to form a cohesive sense of self and understanding of the world.
+
+### Key Brain Regions in the DMN:
+   - **Medial prefrontal cortex (mPFC):** Associated with self-referential processing.
+   - **Posterior cingulate cortex (PCC) and precuneus:** Linked to awareness and memory.
+   - **Angular gyrus:** Involved in conceptual and contextual understanding.
+   - **Hippocampus:** Plays a role in memory retrieval and imagining future events.
+
+### Importance of the DMN:
+The DMN is not just a "resting" state; it is essential for maintaining our sense of self and enabling complex cognitive and social functions. Dysregulation of the DMN has been implicated in various mental health conditions, such as depression, anxiety, and Alzheimer's disease. Understanding its function is crucial for exploring the brain's role in both health and disease.
+
+
