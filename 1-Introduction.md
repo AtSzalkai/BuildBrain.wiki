@@ -3,6 +3,8 @@ It is as important to write enough details as not writing too much.<br>
 There are hundreds of pages about brain mechanisms, we tried to pick the relevant details from them.<br>
 This book intends to give an overview of the whole, not digging too deep into each available scientific details.<br>
 
+In the Appendix, I present some discussions with AI to support my researches.<br>
+
 ## Functional model
 The functional model of a system does almost the same job as the original one, but
 - can be run on different substrate
